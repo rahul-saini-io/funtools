@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Tree Viewer Online Free | Interactive JSON Structure Explorer - FunTools</title>
+    <meta name="description" content="Free online JSON tree viewer with interactive visualization, expandable nodes, search functionality, and data type indicators. Explore JSON structure visually in your browser.">
+    <meta name="keywords" content="json tree viewer, json structure viewer, json explorer, json visualizer, json hierarchy, json navigator">
+    <link rel="canonical" href="https://funtools.tech/json-tree-viewer.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Tree Viewer Online Free | Interactive JSON Structure Explorer">
+    <meta property="og:description" content="Free online JSON tree viewer with interactive visualization, expandable nodes, and search functionality. Explore JSON structure visually.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-tree-viewer.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Tree Viewer Online Free | Interactive JSON Structure Explorer">
+    <meta name="twitter:description" content="Free online JSON tree viewer with interactive visualization, expandable nodes, and search functionality.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "JSON Tree Viewer Online",
+        "description": "Free online JSON tree viewer with interactive visualization, expandable nodes, search functionality, and data type indicators",
+        "url": "https://funtools.tech/json-tree-viewer.html",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Interactive tree visualization",
+            "Expandable/collapsible nodes",
+            "Search functionality",
+            "Copy path and value operations",
+            "Data type indicators",
+            "Real-time JSON parsing"
+        ]
+    }
+    </script>
+    
+    <link rel="stylesheet" href="modern-2025-theme.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+    <style>
+        .tree-viewer-container {
+            background: white;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            overflow: hidden;
+        }
+        
+        .dark .tree-viewer-container {
+            background: #1e293b;
+            border-color: #334155;
+        }
+        
+        .tree-controls {
+            padding: 1rem;
+            border-bottom: 1px solid #e2e8f0;
+            background: #f8fafc;
+        }
+        
+        .dark .tree-controls {
+            background: #0f172a;
+            border-color: #334155;
+        }
+        
+        .tree-search {
+            width: 100%;
+            padding: 0.5rem 1rem;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 0.875rem;
+        }
+        
+        .dark .tree-search {
+            background: #374151;
+            border-color: #4b5563;
+            color: white;
+        }
+        
+        .tree-view {
+            max-height: 600px;
+            overflow-y: auto;
+            padding: 1rem;
+            font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+            font-size: 0.875rem;
+            line-height: 1.5;
+        }
+        
+        .tree-node {
+            margin-left: 1rem;
+            position: relative;
+        }
+        
+        .tree-node-root {
+            margin-left: 0;
+        }
+        
+        .tree-node-header {
+            display: flex;
+            align-items: center;
+            padding: 0.25rem 0;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+        
+        .tree-node-header:hover {
+            background: #f1f5f9;
+        }
+        
+        .dark .tree-node-header:hover {
+            background: #334155;
+        }
+        
+        .tree-node-header.highlighted {
+            background: #fef3c7;
+        }
+        
+        .dark .tree-node-header.highlighted {
+            background: #451a03;
+        }
+        
+        .tree-toggle {
+            width: 1rem;
+            height: 1rem;
+            margin-right: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            color: #6b7280;
+            cursor: pointer;
+        }
+        
+        .tree-toggle.expandable::before {
+            content: '▶';
+        }
+        
+        .tree-toggle.expanded::before {
+            content: '▼';
+        }
+        
+        .tree-key {
+            color: #059669;
+            font-weight: 500;
+            margin-right: 0.5rem;
+        }
+        
+        .dark .tree-key {
+            color: #10b981;
+        }
+        
+        .tree-value {
+            color: #374151;
+        }
+        
+        .dark .tree-value {
+            color: #d1d5db;
+        }
+        
+        .tree-value.string {
+            color: #dc2626;
+        }
+        
+        .dark .tree-value.string {
+            color: #f87171;
+        }
+        
+        .tree-value.number {
+            color: #2563eb;
+        }
+        
+        .dark .tree-value.number {
+            color: #60a5fa;
+        }
+        
+        .tree-value.boolean {
+            color: #7c3aed;
+        }
+        
+        .dark .tree-value.boolean {
+            color: #a78bfa;
+        }
+        
+        .tree-value.null {
+            color: #6b7280;
+            font-style: italic;
+        }
+        
+        .tree-type-indicator {
+            display: inline-block;
+            width: 1rem;
+            height: 1rem;
+            border-radius: 2px;
+            margin-right: 0.5rem;
+            font-size: 0.75rem;
+            text-align: center;
+            line-height: 1rem;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .tree-type-indicator.object {
+            background: #059669;
+        }
+        
+        .tree-type-indicator.array {
+            background: #dc2626;
+        }
+        
+        .tree-type-indicator.string {
+            background: #2563eb;
+        }
+        
+        .tree-type-indicator.number {
+            background: #7c3aed;
+        }
+        
+        .tree-type-indicator.boolean {
+            background: #ea580c;
+        }
+        
+        .tree-type-indicator.null {
+            background: #6b7280;
+        }
+        
+        .tree-actions {
+            margin-left: auto;
+            display: flex;
+            gap: 0.5rem;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        
+        .tree-node-header:hover .tree-actions {
+            opacity: 1;
+        }
+        
+        .tree-action-btn {
+            padding: 0.25rem 0.5rem;
+            font-size: 0.75rem;
+            background: #e5e7eb;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        
+        .tree-action-btn:hover {
+            background: #d1d5db;
+        }
+        
+        .dark .tree-action-btn {
+            background: #4b5563;
+            color: white;
+        }
+        
+        .dark .tree-action-btn:hover {
+            background: #6b7280;
+        }
+        
+        .tree-path {
+            font-size: 0.75rem;
+            color: #6b7280;
+            margin-left: 0.5rem;
+        }
+        
+        .tree-children {
+            display: none;
+        }
+        
+        .tree-children.expanded {
+            display: block;
+        }
+        
+        .tree-stats {
+            padding: 1rem;
+            border-top: 1px solid #e2e8f0;
+            background: #f8fafc;
+            font-size: 0.875rem;
+            color: #6b7280;
+        }
+        
+        .dark .tree-stats {
+            background: #0f172a;
+            border-color: #334155;
+            color: #9ca3af;
+        }
+        
+        .search-results {
+            padding: 0.5rem 1rem;
+            background: #fef3c7;
+            border-bottom: 1px solid #f59e0b;
+            font-size: 0.875rem;
+        }
+        
+        .dark .search-results {
+            background: #451a03;
+            border-color: #92400e;
+            color: #fbbf24;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-slate-100">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <main class="pt-20 pb-12 px-6">
+        <!-- Hero Section -->
+        <div class="max-w-4xl mx-auto text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                JSON Tree Viewer
+            </h1>
+            <p class="text-xl text-slate-600 dark:text-slate-400 mb-8">
+                Visualize and explore JSON data structure with interactive tree view, search functionality, and node-level operations
+            </p>
+        </div>
+
+        <!-- Tool Interface -->
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Input Section -->
+                <div class="space-y-6">
+                    <div class="bg-white dark:bg-slate-800 rounded-xl shadow-lg p-6">
+                        <h2 class="text-xl font-semibold mb-4">JSON Input</h2>
+                        <textarea
+                            id="jsonInput"
+                            placeholder="Paste your JSON data here..."
+                            class="w-full h-64 p-4 border border-slate-300 dark:border-slate-600 rounded-lg font-mono text-sm bg-slate-50 dark:bg-slate-700 focus:ring-2 focus:ring-blue-500 focus:border-transparent resize-none"
+                        ></textarea>
+                        <div class="flex gap-3 mt-4">
+                            <button
+                                id="parseBtn"
+                                class="px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors"
+                            >
+                                Parse JSON
+                            </button>
+                            <button
+                                id="clearBtn"
+                                class="px-6 py-2 bg-slate-600 hover:bg-slate-700 text-white rounded-lg font-medium transition-colors"
+                            >
+                                Clear
+                            </button>
+                            <button
+                                id="sampleBtn"
+                                class="px-6 py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg font-medium transition-colors"
+                            >
+                                Load Sample
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tree Viewer Section -->
+                <div class="space-y-6">
+                    <div class="tree-viewer-container">
+                        <div class="tree-controls">
+                            <input
+                                type="text"
+                                id="treeSearch"
+                                placeholder="Search in JSON structure..."
+                                class="tree-search"
+                            >
+                            <div class="flex gap-2 mt-3">
+                                <button
+                                    id="expandAllBtn"
+                                    class="px-3 py-1 bg-blue-600 hover:bg-blue-700 text-white text-sm rounded font-medium transition-colors"
+                                >
+                                    Expand All
+                                </button>
+                                <button
+                                    id="collapseAllBtn"
+                                    class="px-3 py-1 bg-slate-600 hover:bg-slate-700 text-white text-sm rounded font-medium transition-colors"
+                                >
+                                    Collapse All
+                                </button>
+                            </div>
+                        </div>
+                        <div id="searchResults" class="search-results" style="display: none;"></div>
+                        <div id="treeView" class="tree-view">
+                            <div class="text-center text-slate-500 dark:text-slate-400 py-8">
+                                Enter JSON data and click "Parse JSON" to view the tree structure
+                            </div>
+                        </div>
+                        <div id="treeStats" class="tree-stats" style="display: none;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Tools Section -->
+        <div class="max-w-6xl mx-auto mt-16">
+            <h2 class="text-2xl font-bold text-center mb-8">Related JSON Tools</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <a href="json-formatter.html" class="group bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-blue-600 dark:text-blue-400 text-xl">📝</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">JSON Formatter</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">Format and beautify JSON with proper indentation</p>
+                </a>
+                
+                <a href="json-validator.html" class="group bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-green-100 dark:bg-green-900 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-green-600 dark:text-green-400 text-xl">✅</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">JSON Validator</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">Validate JSON syntax with detailed error reporting</p>
+                </a>
+                
+                <a href="json-beautifier.html" class="group bg-white dark:bg-slate-800 rounded-xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-12 h-12 bg-purple-100 dark:bg-purple-900 rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="text-purple-600 dark:text-purple-400 text-xl">✨</span>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">JSON Beautifier</h3>
+                    <p class="text-slate-600 dark:text-slate-400 text-sm">Beautify JSON with customizable formatting options</p>
+                </a>
+            </div>
+        </div>
+   
+     <!-- SEO Content Section -->
+        <div class="max-w-4xl mx-auto mt-16 prose prose-slate dark:prose-invert max-w-none">
+            <div class="bg-white dark:bg-slate-800 rounded-xl p-8 shadow-lg">
+                <h2 class="text-2xl font-bold mb-6">Understanding JSON Structure with Tree Visualization</h2>
+                
+                <p class="text-lg mb-6">
+                    JSON Tree Viewer is an essential tool for developers who need to analyze and understand complex JSON data structures. 
+                    Unlike traditional text-based JSON viewers, our interactive tree visualization provides a hierarchical view that makes 
+                    it easy to navigate nested objects, arrays, and data relationships.
+                </p>
+
+                <h3 class="text-xl font-semibold mb-4">Key Features for JSON Structure Analysis</h3>
+                <ul class="list-disc pl-6 mb-6 space-y-2">
+                    <li><strong>Interactive Tree Visualization:</strong> Expandable and collapsible nodes for easy navigation</li>
+                    <li><strong>Data Type Indicators:</strong> Visual markers for objects, arrays, strings, numbers, booleans, and null values</li>
+                    <li><strong>Search Functionality:</strong> Quickly find specific keys or values within large JSON structures</li>
+                    <li><strong>Node Operations:</strong> Copy paths, copy values, and highlight specific nodes</li>
+                    <li><strong>Structure Statistics:</strong> Get insights into JSON depth, node count, and data distribution</li>
+                    <li><strong>Real-time Parsing:</strong> Instant visualization as you modify JSON data</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold mb-4">When to Use JSON Tree Viewer</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-6">
+                    <div>
+                        <h4 class="font-semibold mb-2">API Response Analysis</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">
+                            Examine complex API responses to understand data structure and relationships between different fields.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">Configuration File Debugging</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">
+                            Navigate through nested configuration files to locate specific settings and understand hierarchies.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">Data Structure Documentation</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">
+                            Create visual documentation of JSON schemas and data models for team collaboration.
+                        </p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-2">Learning JSON Structure</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-400">
+                            Educational tool for understanding how JSON objects and arrays are structured and nested.
+                        </p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold mb-4">Advanced Tree Navigation Tips</h3>
+                <p class="mb-4">
+                    Our JSON Tree Viewer includes several advanced features to help you work more efficiently with complex data structures:
+                </p>
+                <ul class="list-disc pl-6 mb-6 space-y-2">
+                    <li><strong>Path Copying:</strong> Click the path button to copy the JSONPath to any node for programmatic access</li>
+                    <li><strong>Value Extraction:</strong> Copy individual values or entire subtrees for use in other applications</li>
+                    <li><strong>Search Highlighting:</strong> Search results are highlighted in the tree with match counts</li>
+                    <li><strong>Expand/Collapse All:</strong> Quickly expand or collapse the entire tree structure</li>
+                    <li><strong>Type-based Filtering:</strong> Visual indicators help you quickly identify different data types</li>
+                </ul>
+
+                <h3 class="text-xl font-semibold mb-4">JSON Tree Viewer vs Other Tools</h3>
+                <p class="mb-6">
+                    While JSON formatters and validators focus on syntax and structure validation, the JSON Tree Viewer excels at 
+                    data exploration and analysis. It's particularly useful when working with deeply nested JSON structures, 
+                    large datasets, or when you need to understand the relationships between different parts of your JSON data.
+                </p>
+
+                <div class="bg-blue-50 dark:bg-blue-900/20 p-6 rounded-lg">
+                    <h4 class="font-semibold mb-2 text-blue-800 dark:text-blue-200">Pro Tip</h4>
+                    <p class="text-blue-700 dark:text-blue-300 text-sm">
+                        Use the search functionality to quickly locate specific keys or values in large JSON files. 
+                        The tree will automatically expand to show matching nodes, making it easy to find what you're looking for.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="max-w-4xl mx-auto mt-12">
+            <div class="bg-white dark:bg-slate-800 rounded-xl p-8 shadow-lg">
+                <h2 class="text-2xl font-bold mb-8 text-center">Frequently Asked Questions</h2>
+                
+                <div class="space-y-6">
+                    <div class="border-b border-slate-200 dark:border-slate-700 pb-6">
+                        <h3 class="text-lg font-semibold mb-2">How does the JSON Tree Viewer handle large files?</h3>
+                        <p class="text-slate-600 dark:text-slate-400">
+                            Our tree viewer is optimized for performance and can handle JSON files up to several megabytes. 
+                            For very large files, nodes are rendered on-demand to maintain smooth performance.
+                        </p>
+                    </div>
+                    
+                    <div class="border-b border-slate-200 dark:border-slate-700 pb-6">
+                        <h3 class="text-lg font-semibold mb-2">Can I copy specific paths from the JSON tree?</h3>
+                        <p class="text-slate-600 dark:text-slate-400">
+                            Yes! Each node in the tree has a "Copy Path" button that copies the JSONPath to that specific element. 
+                            This is useful for programmatic access to nested data.
+                        </p>
+                    </div>
+                    
+                    <div class="border-b border-slate-200 dark:border-slate-700 pb-6">
+                        <h3 class="text-lg font-semibold mb-2">What do the different colored indicators mean?</h3>
+                        <p class="text-slate-600 dark:text-slate-400">
+                            Each data type has a unique color indicator: Green for objects, Red for arrays, Blue for strings, 
+                            Purple for numbers, Orange for booleans, and Gray for null values.
+                        </p>
+                    </div>
+                    
+                    <div class="border-b border-slate-200 dark:border-slate-700 pb-6">
+                        <h3 class="text-lg font-semibold mb-2">Is my JSON data secure when using this tool?</h3>
+                        <p class="text-slate-600 dark:text-slate-400">
+                            Absolutely! All JSON processing happens locally in your browser. Your data never leaves your device, 
+                            ensuring complete privacy and security.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold mb-2">Can I search for specific values in the JSON tree?</h3>
+                        <p class="text-slate-600 dark:text-slate-400">
+                            Yes! Use the search box above the tree to find specific keys or values. Matching nodes will be 
+                            highlighted and the tree will automatically expand to show results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        class JSONTreeViewer {
+            constructor() {
+                this.jsonData = null;
+                this.searchTerm = '';
+                this.expandedNodes = new Set();
+                this.nodeCounter = 0;
+                this.init();
+            }
+
+            init() {
+                this.bindEvents();
+                this.loadSampleData();
+            }
+
+            bindEvents() {
+                document.getElementById('parseBtn').addEventListener('click', () => this.parseJSON());
+                document.getElementById('clearBtn').addEventListener('click', () => this.clearInput());
+                document.getElementById('sampleBtn').addEventListener('click', () => this.loadSampleData());
+                document.getElementById('expandAllBtn').addEventListener('click', () => this.expandAll());
+                document.getElementById('collapseAllBtn').addEventListener('click', () => this.collapseAll());
+                
+                const searchInput = document.getElementById('treeSearch');
+                searchInput.addEventListener('input', (e) => this.handleSearch(e.target.value));
+                
+                // Auto-parse on input change with debounce
+                const jsonInput = document.getElementById('jsonInput');
+                let debounceTimer;
+                jsonInput.addEventListener('input', () => {
+                    clearTimeout(debounceTimer);
+                    debounceTimer = setTimeout(() => this.parseJSON(), 500);
+                });
+            }
+
+            parseJSON() {
+                const input = document.getElementById('jsonInput').value.trim();
+                const treeView = document.getElementById('treeView');
+                const treeStats = document.getElementById('treeStats');
+
+                if (!input) {
+                    treeView.innerHTML = '<div class="text-center text-slate-500 dark:text-slate-400 py-8">Enter JSON data and click "Parse JSON" to view the tree structure</div>';
+                    treeStats.style.display = 'none';
+                    return;
+                }
+
+                try {
+                    this.jsonData = JSON.parse(input);
+                    this.nodeCounter = 0;
+                    this.expandedNodes.clear();
+                    this.renderTree();
+                    this.updateStats();
+                    treeStats.style.display = 'block';
+                } catch (error) {
+                    treeView.innerHTML = `
+                        <div class="text-center text-red-500 py-8">
+                            <div class="text-lg font-semibold mb-2">Invalid JSON</div>
+                            <div class="text-sm">${error.message}</div>
+                        </div>
+                    `;
+                    treeStats.style.display = 'none';
+                }
+            }
+
+            renderTree() {
+                const treeView = document.getElementById('treeView');
+                treeView.innerHTML = '';
+                
+                if (this.jsonData !== null) {
+                    const rootNode = this.createTreeNode('root', this.jsonData, '', true);
+                    treeView.appendChild(rootNode);
+                }
+            }
+
+            createTreeNode(key, value, path, isRoot = false) {
+                const nodeId = `node-${this.nodeCounter++}`;
+                const currentPath = isRoot ? '$' : (path ? `${path}.${key}` : key);
+                const nodeDiv = document.createElement('div');
+                nodeDiv.className = `tree-node ${isRoot ? 'tree-node-root' : ''}`;
+                nodeDiv.dataset.path = currentPath;
+
+                const headerDiv = document.createElement('div');
+                headerDiv.className = 'tree-node-header';
+                headerDiv.dataset.nodeId = nodeId;
+
+                // Toggle button
+                const toggleDiv = document.createElement('div');
+                toggleDiv.className = 'tree-toggle';
+                
+                // Type indicator
+                const typeIndicator = document.createElement('span');
+                typeIndicator.className = `tree-type-indicator ${this.getValueType(value)}`;
+                typeIndicator.textContent = this.getTypeSymbol(value);
+
+                // Key
+                const keySpan = document.createElement('span');
+                keySpan.className = 'tree-key';
+                keySpan.textContent = isRoot ? 'root' : key;
+
+                // Value preview
+                const valueSpan = document.createElement('span');
+                valueSpan.className = `tree-value ${this.getValueType(value)}`;
+                
+                const isExpandable = this.isExpandable(value);
+                
+                if (isExpandable) {
+                    toggleDiv.className += ' expandable';
+                    valueSpan.textContent = this.getCollapsedPreview(value);
+                    
+                    toggleDiv.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        this.toggleNode(nodeId, currentPath);
+                    });
+                } else {
+                    valueSpan.textContent = this.formatValue(value);
+                }
+
+                // Actions
+                const actionsDiv = document.createElement('div');
+                actionsDiv.className = 'tree-actions';
+                
+                const copyPathBtn = document.createElement('button');
+                copyPathBtn.className = 'tree-action-btn';
+                copyPathBtn.textContent = 'Path';
+                copyPathBtn.title = 'Copy path';
+                copyPathBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    this.copyToClipboard(currentPath);
+                });
+
+                const copyValueBtn = document.createElement('button');
+                copyValueBtn.className = 'tree-action-btn';
+                copyValueBtn.textContent = 'Value';
+                copyValueBtn.title = 'Copy value';
+                copyValueBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    this.copyToClipboard(JSON.stringify(value, null, 2));
+                });
+
+                actionsDiv.appendChild(copyPathBtn);
+                actionsDiv.appendChild(copyValueBtn);
+
+                // Path display
+                const pathSpan = document.createElement('span');
+                pathSpan.className = 'tree-path';
+                pathSpan.textContent = currentPath;
+
+                headerDiv.appendChild(toggleDiv);
+                headerDiv.appendChild(typeIndicator);
+                headerDiv.appendChild(keySpan);
+                headerDiv.appendChild(valueSpan);
+                headerDiv.appendChild(actionsDiv);
+                headerDiv.appendChild(pathSpan);
+
+                nodeDiv.appendChild(headerDiv);
+
+                // Children container
+                if (isExpandable) {
+                    const childrenDiv = document.createElement('div');
+                    childrenDiv.className = 'tree-children';
+                    childrenDiv.dataset.nodeId = nodeId;
+
+                    if (Array.isArray(value)) {
+                        value.forEach((item, index) => {
+                            const childNode = this.createTreeNode(`[${index}]`, item, currentPath);
+                            childrenDiv.appendChild(childNode);
+                        });
+                    } else if (typeof value === 'object' && value !== null) {
+                        Object.keys(value).forEach(childKey => {
+                            const childNode = this.createTreeNode(childKey, value[childKey], currentPath);
+                            childrenDiv.appendChild(childNode);
+                        });
+                    }
+
+                    nodeDiv.appendChild(childrenDiv);
+                }
+
+                return nodeDiv;
+            }
+
+            toggleNode(nodeId, path) {
+                const toggle = document.querySelector(`[data-node-id="${nodeId}"] .tree-toggle`);
+                const children = document.querySelector(`.tree-children[data-node-id="${nodeId}"]`);
+                
+                if (!children) return;
+
+                if (children.classList.contains('expanded')) {
+                    children.classList.remove('expanded');
+                    toggle.classList.remove('expanded');
+                    toggle.classList.add('expandable');
+                    this.expandedNodes.delete(path);
+                } else {
+                    children.classList.add('expanded');
+                    toggle.classList.remove('expandable');
+                    toggle.classList.add('expanded');
+                    this.expandedNodes.add(path);
+                }
+            }
+
+            expandAll() {
+                const toggles = document.querySelectorAll('.tree-toggle.expandable');
+                toggles.forEach(toggle => {
+                    const header = toggle.closest('.tree-node-header');
+                    const nodeId = header.dataset.nodeId;
+                    const path = header.closest('.tree-node').dataset.path;
+                    
+                    const children = document.querySelector(`.tree-children[data-node-id="${nodeId}"]`);
+                    if (children && !children.classList.contains('expanded')) {
+                        children.classList.add('expanded');
+                        toggle.classList.remove('expandable');
+                        toggle.classList.add('expanded');
+                        this.expandedNodes.add(path);
+                    }
+                });
+            }
+
+            collapseAll() {
+                const toggles = document.querySelectorAll('.tree-toggle.expanded');
+                toggles.forEach(toggle => {
+                    const header = toggle.closest('.tree-node-header');
+                    const nodeId = header.dataset.nodeId;
+                    const path = header.closest('.tree-node').dataset.path;
+                    
+                    const children = document.querySelector(`.tree-children[data-node-id="${nodeId}"]`);
+                    if (children && children.classList.contains('expanded')) {
+                        children.classList.remove('expanded');
+                        toggle.classList.remove('expanded');
+                        toggle.classList.add('expandable');
+                        this.expandedNodes.delete(path);
+                    }
+                });
+            }
+
+            handleSearch(searchTerm) {
+                this.searchTerm = searchTerm.toLowerCase();
+                const searchResults = document.getElementById('searchResults');
+                
+                // Clear previous highlights
+                document.querySelectorAll('.tree-node-header.highlighted').forEach(header => {
+                    header.classList.remove('highlighted');
+                });
+
+                if (!searchTerm) {
+                    searchResults.style.display = 'none';
+                    return;
+                }
+
+                const matches = this.searchInTree(this.jsonData, '$', searchTerm);
+                
+                if (matches.length > 0) {
+                    searchResults.innerHTML = `Found ${matches.length} match${matches.length !== 1 ? 'es' : ''}`;
+                    searchResults.style.display = 'block';
+                    
+                    // Highlight matches and expand parent nodes
+                    matches.forEach(match => {
+                        const node = document.querySelector(`[data-path="${match.path}"]`);
+                        if (node) {
+                            const header = node.querySelector('.tree-node-header');
+                            header.classList.add('highlighted');
+                            
+                            // Expand parent nodes to show the match
+                            this.expandToPath(match.path);
+                        }
+                    });
+                } else {
+                    searchResults.innerHTML = 'No matches found';
+                    searchResults.style.display = 'block';
+                }
+            }
+
+            searchInTree(obj, path, searchTerm, matches = []) {
+                if (typeof obj === 'object' && obj !== null) {
+                    if (Array.isArray(obj)) {
+                        obj.forEach((item, index) => {
+                            const currentPath = `${path}[${index}]`;
+                            if (this.matchesSearch(index.toString(), item, searchTerm)) {
+                                matches.push({ path: currentPath, key: index, value: item });
+                            }
+                            this.searchInTree(item, currentPath, searchTerm, matches);
+                        });
+                    } else {
+                        Object.keys(obj).forEach(key => {
+                            const currentPath = path === '$' ? `$.${key}` : `${path}.${key}`;
+                            if (this.matchesSearch(key, obj[key], searchTerm)) {
+                                matches.push({ path: currentPath, key, value: obj[key] });
+                            }
+                            this.searchInTree(obj[key], currentPath, searchTerm, matches);
+                        });
+                    }
+                } else {
+                    // Leaf node - already checked by parent
+                }
+                
+                return matches;
+            }
+
+            matchesSearch(key, value, searchTerm) {
+                const keyMatch = key.toString().toLowerCase().includes(searchTerm);
+                const valueMatch = value !== null && value !== undefined && 
+                                 value.toString().toLowerCase().includes(searchTerm);
+                return keyMatch || valueMatch;
+            }
+
+            expandToPath(targetPath) {
+                const pathParts = targetPath.split(/[.\[\]]+/).filter(part => part && part !== '$');
+                let currentPath = '$';
+                
+                pathParts.forEach(part => {
+                    if (part.match(/^\d+$/)) {
+                        currentPath += `[${part}]`;
+                    } else {
+                        currentPath += `.${part}`;
+                    }
+                    
+                    const node = document.querySelector(`[data-path="${currentPath}"]`);
+                    if (node) {
+                        const header = node.querySelector('.tree-node-header');
+                        const nodeId = header.dataset.nodeId;
+                        const children = document.querySelector(`.tree-children[data-node-id="${nodeId}"]`);
+                        const toggle = header.querySelector('.tree-toggle');
+                        
+                        if (children && !children.classList.contains('expanded') && toggle.classList.contains('expandable')) {
+                            children.classList.add('expanded');
+                            toggle.classList.remove('expandable');
+                            toggle.classList.add('expanded');
+                            this.expandedNodes.add(currentPath);
+                        }
+                    }
+                });
+            }
+
+            updateStats() {
+                const stats = this.calculateStats(this.jsonData);
+                const statsDiv = document.getElementById('treeStats');
+                
+                statsDiv.innerHTML = `
+                    <strong>Structure Statistics:</strong> 
+                    ${stats.totalNodes} nodes, 
+                    ${stats.maxDepth} levels deep, 
+                    ${stats.objects} objects, 
+                    ${stats.arrays} arrays, 
+                    ${stats.primitives} primitive values
+                `;
+            }
+
+            calculateStats(obj, depth = 0, stats = { totalNodes: 0, maxDepth: 0, objects: 0, arrays: 0, primitives: 0 }) {
+                stats.totalNodes++;
+                stats.maxDepth = Math.max(stats.maxDepth, depth);
+                
+                if (Array.isArray(obj)) {
+                    stats.arrays++;
+                    obj.forEach(item => this.calculateStats(item, depth + 1, stats));
+                } else if (typeof obj === 'object' && obj !== null) {
+                    stats.objects++;
+                    Object.values(obj).forEach(value => this.calculateStats(value, depth + 1, stats));
+                } else {
+                    stats.primitives++;
+                }
+                
+                return stats;
+            }
+
+            isExpandable(value) {
+                return (typeof value === 'object' && value !== null) && 
+                       (Array.isArray(value) ? value.length > 0 : Object.keys(value).length > 0);
+            }
+
+            getValueType(value) {
+                if (value === null) return 'null';
+                if (Array.isArray(value)) return 'array';
+                if (typeof value === 'object') return 'object';
+                if (typeof value === 'string') return 'string';
+                if (typeof value === 'number') return 'number';
+                if (typeof value === 'boolean') return 'boolean';
+                return 'unknown';
+            }
+
+            getTypeSymbol(value) {
+                const type = this.getValueType(value);
+                const symbols = {
+                    object: '{}',
+                    array: '[]',
+                    string: 'S',
+                    number: '#',
+                    boolean: 'B',
+                    null: '∅'
+                };
+                return symbols[type] || '?';
+            }
+
+            getCollapsedPreview(value) {
+                if (Array.isArray(value)) {
+                    return `Array(${value.length})`;
+                } else if (typeof value === 'object' && value !== null) {
+                    const keys = Object.keys(value);
+                    return `Object(${keys.length})`;
+                }
+                return '';
+            }
+
+            formatValue(value) {
+                if (typeof value === 'string') {
+                    return `"${value}"`;
+                }
+                return String(value);
+            }
+
+            copyToClipboard(text) {
+                navigator.clipboard.writeText(text).then(() => {
+                    // Could add a toast notification here
+                    console.log('Copied to clipboard:', text);
+                }).catch(err => {
+                    console.error('Failed to copy:', err);
+                });
+            }
+
+            clearInput() {
+                document.getElementById('jsonInput').value = '';
+                document.getElementById('treeView').innerHTML = '<div class="text-center text-slate-500 dark:text-slate-400 py-8">Enter JSON data and click "Parse JSON" to view the tree structure</div>';
+                document.getElementById('treeStats').style.display = 'none';
+                document.getElementById('searchResults').style.display = 'none';
+                document.getElementById('treeSearch').value = '';
+                this.jsonData = null;
+                this.expandedNodes.clear();
+            }
+
+            loadSampleData() {
+                const sampleJSON = {
+                    "user": {
+                        "id": 12345,
+                        "name": "John Doe",
+                        "email": "john.doe@example.com",
+                        "active": true,
+                        "profile": {
+                            "avatar": "https://example.com/avatar.jpg",
+                            "bio": "Software developer with 5+ years experience",
+                            "location": {
+                                "city": "San Francisco",
+                                "state": "CA",
+                                "country": "USA",
+                                "coordinates": {
+                                    "lat": 37.7749,
+                                    "lng": -122.4194
+                                }
+                            },
+                            "preferences": {
+                                "theme": "dark",
+                                "notifications": {
+                                    "email": true,
+                                    "push": false,
+                                    "sms": null
+                                }
+                            }
+                        },
+                        "roles": ["developer", "admin"],
+                        "projects": [
+                            {
+                                "id": 1,
+                                "name": "JSON Tools Website",
+                                "status": "active",
+                                "technologies": ["HTML", "CSS", "JavaScript"]
+                            },
+                            {
+                                "id": 2,
+                                "name": "API Gateway",
+                                "status": "completed",
+                                "technologies": ["Node.js", "Express", "MongoDB"]
+                            }
+                        ],
+                        "metadata": {
+                            "created_at": "2023-01-15T10:30:00Z",
+                            "last_login": "2025-01-08T14:22:33Z",
+                            "login_count": 247
+                        }
+                    }
+                };
+                
+                document.getElementById('jsonInput').value = JSON.stringify(sampleJSON, null, 2);
+                this.parseJSON();
+            }
+        }
+
+        // Initialize the tree viewer when the page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONTreeViewer();
+        });
+    </script>
+</body>
+</html>

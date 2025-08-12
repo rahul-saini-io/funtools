@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback System Demo - FunTools</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Global Feedback System -->
+    <script src="assets/js/feedback-system.js"></script>
+    <script src="assets/js/tool-feedback-integration.js"></script>
+</head>
+
+<body class="min-h-screen bg-white">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Demo Content -->
+    <div class="tool-layout">
+        <header class="tool-header">
+            <div class="tool-header-content">
+                <div>
+                    <h1 class="tool-title">Feedback System Demo</h1>
+                    <p class="tool-description">Test the global feedback system with various notification types and interactions</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="tool-main">
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Toast Notifications -->
+                <div class="tool-panel">
+                    <div class="tool-panel-header">
+                        <h2 class="tool-panel-title">Toast Notifications</h2>
+                    </div>
+                    <div class="tool-panel-body space-y-4">
+                        <button class="btn btn-success" onclick="showSuccess('Operation completed successfully!')">
+                            Show Success Toast
+                        </button>
+                        
+                        <button class="btn btn-error" onclick="showError('Something went wrong. Please try again.')">
+                            Show Error Toast
+                        </button>
+                        
+                        <button class="btn btn-secondary" onclick="showWarning('This action cannot be undone.')">
+                            Show Warning Toast
+                        </button>
+                        
+                        <button class="btn btn-primary" onclick="showInfo('Here is some helpful information.')">
+                            Show Info Toast
+                        </button>
+                        
+                        <button class="btn btn-ghost" onclick="showToast('Custom toast with actions', 'info', {
+                            actions: [
+                                { id: 'action1', label: 'Action 1', handler: () => alert('Action 1 clicked!') },
+                                { id: 'action2', label: 'Action 2', handler: () => alert('Action 2 clicked!') }
+                            ]
+                        })">
+                            Toast with Actions
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Loading States -->
+                <div class="tool-panel">
+                    <div class="tool-panel-header">
+                        <h2 class="tool-panel-title">Loading States</h2>
+                    </div>
+                    <div class="tool-panel-body space-y-4">
+                        <button class="btn btn-primary" onclick="demoLoading()">
+                            Show Loading (3 seconds)
+                        </button>
+                        
+                        <button class="btn btn-secondary" onclick="demoLoadingWithBackdrop()">
+                            Loading with Backdrop
+                        </button>
+                        
+                        <button class="btn btn-ghost" onclick="demoProgressiveLoading()">
+                            Progressive Loading Demo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- File Operations -->
+                <div class="tool-panel">
+                    <div class="tool-panel-header">
+                        <h2 class="tool-panel-title">File Operations</h2>
+                    </div>
+                    <div class="tool-panel-body space-y-4">
+                        <div class="form-group">
+                            <label class="form-label">Upload JSON File</label>
+                            <input type="file" class="form-input json-file-input" accept=".json,.txt">
+                        </div>
+                        
+                        <button class="btn btn-secondary save-file-btn" data-filename="demo.json">
+                            Save Demo File
+                        </button>
+                        
+                        <button class="btn btn-ghost copy-btn" data-target="#demo-content">
+                            Copy Demo Content
+                        </button>
+                        
+                        <textarea id="demo-content" class="form-textarea" placeholder="Demo content to copy">
+{
+  "message": "Hello from FunTools!",
+  "features": ["Toast notifications", "Loading states", "Error handling"],
+  "version": "2025.1"
+}
+                        </textarea>
+                    </div>
+                </div>
+
+                <!-- JSON Validation -->
+                <div class="tool-panel">
+                    <div class="tool-panel-header">
+                        <h2 class="tool-panel-title">JSON Validation</h2>
+                    </div>
+                    <div class="tool-panel-body space-y-4">
+                        <div class="form-group">
+                            <label class="form-label">Enter JSON (real-time validation)</label>
+                            <textarea class="form-textarea json-input" placeholder="Type JSON here to see real-time validation...">
+{
+  "valid": true,
+  "message": "This is valid JSON"
+}
+                            </textarea>
+                        </div>
+                        
+                        <button class="btn btn-primary convert-btn" data-from="json" data-to="xml">
+                            Convert to XML
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Error Simulation -->
+            <div class="tool-panel mt-8">
+                <div class="tool-panel-header">
+                    <h2 class="tool-panel-title">Error Handling Demo</h2>
+                </div>
+                <div class="tool-panel-body">
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <button class="btn btn-error" onclick="simulateNetworkError()">
+                            Simulate Network Error
+                        </button>
+                        
+                        <button class="btn btn-error" onclick="simulateJSONError()">
+                            Simulate JSON Error
+                        </button>
+                        
+                        <button class="btn btn-error" onclick="simulateStorageError()">
+                            Simulate Storage Error
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Load header component
+        fetch('components/header.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('header-placeholder').innerHTML = html;
+            })
+            .catch(error => console.log('Header loading failed:', error));
+
+        // Demo functions
+        function demoLoading() {
+            showLoading('Processing your request...');
+            setTimeout(() => {
+                hideLoading();
+                showSuccess('Loading completed!');
+            }, 3000);
+        }
+
+        function demoLoadingWithBackdrop() {
+            showLoading('Uploading file...', { backdrop: true });
+            setTimeout(() => {
+                hideLoading();
+                showSuccess('File uploaded successfully!');
+            }, 2500);
+        }
+
+        function demoProgressiveLoading() {
+            const steps = [
+                'Initializing...',
+                'Validating data...',
+                'Processing...',
+                'Finalizing...'
+            ];
+            
+            let currentStep = 0;
+            showLoading(steps[currentStep]);
+            
+            const interval = setInterval(() => {
+                currentStep++;
+                if (currentStep < steps.length) {
+                    showLoading(steps[currentStep]);
+                } else {
+                    clearInterval(interval);
+                    hideLoading();
+                    showSuccess('All steps completed successfully!');
+                }
+            }, 1000);
+        }
+
+        function simulateNetworkError() {
+            const error = new Error('Failed to fetch');
+            error.name = 'NetworkError';
+            if (typeof feedbackSystem !== 'undefined') {
+                feedbackSystem.handleError(error, 'API call');
+            }
+        }
+
+        function simulateJSONError() {
+            const error = new SyntaxError('Unexpected token } in JSON at position 15');
+            if (typeof feedbackSystem !== 'undefined') {
+                feedbackSystem.handleError(error, 'JSON parsing');
+            }
+        }
+
+        function simulateStorageError() {
+            const error = new Error('QuotaExceededError: The quota has been exceeded');
+            if (typeof feedbackSystem !== 'undefined') {
+                feedbackSystem.handleError(error, 'Local storage');
+            }
+        }
+
+        // Override tool integration methods for demo
+        document.addEventListener('DOMContentLoaded', () => {
+            // Custom conversion function for demo
+            window.performConversion = async function(input, fromFormat, toFormat) {
+                // Simulate conversion delay
+                await new Promise(resolve => setTimeout(resolve, 1500));
+                
+                if (fromFormat === 'json' && toFormat === 'xml') {
+                    try {
+                        const json = JSON.parse(input);
+                        return `<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <!-- Converted from JSON -->
+  ${JSON.stringify(json, null, 2)}
+</root>`;
+                    } catch (error) {
+                        throw new Error('Invalid JSON input for conversion');
+                    }
+                }
+                
+                return `Converted from ${fromFormat} to ${toFormat}:\n${input}`;
+            };
+        });
+    </script>
+</body>
+</html>

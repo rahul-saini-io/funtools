@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON to CSV Converter Online Free | Convert JSON to CSV Format - FunTools</title>
+    <meta name="description" content="Free online JSON to CSV converter with flexible CSV generation options, nested JSON flattening, customizable delimiter and encoding. Convert JSON data to CSV format for spreadsheets instantly.">
+    <meta name="keywords" content="json to csv converter, csv converter online, json csv conversion, convert json to csv, json to spreadsheet, csv generator, json data export, excel converter, json flatten">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-to-csv.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON to CSV Converter Online Free | Convert JSON to CSV Format">
+    <meta property="og:description" content="Free online JSON to CSV converter with flexible CSV generation options, nested JSON flattening, and customizable delimiter settings.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-to-csv.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON to CSV Converter Online Free | Convert JSON to CSV Format">
+    <meta name="twitter:description" content="Free online JSON to CSV converter with flexible CSV generation options and nested JSON flattening capabilities.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON to CSV Converter Online",
+      "description": "Free online JSON to CSV converter with flexible CSV generation options, nested JSON flattening, customizable delimiter and encoding",
+      "url": "https://funtools.tech/json-to-csv.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON to CSV Conversion",
+        "Nested JSON Flattening",
+        "Customizable Delimiter",
+        "CSV Preview",
+        "Column Headers Detection",
+        "Data Type Detection",
+        "Download Functionality",
+        "Batch Processing"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-subtle': 'bounceSubtle 0.6s ease-out',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="modern-2025-theme.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-950">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2H9a2 2 0 00-2 2v10z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON to CSV Converter</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Transform JSON data into CSV format with flexible generation options, nested JSON flattening, 
+                    and customizable delimiters. Perfect for spreadsheet integration and data export.
+                </p>
+            </div>
+
+            <!-- Conversion Controls -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                        <!-- Conversion Status -->
+                        <div class="flex items-center space-x-4">
+                            <div class="flex items-center space-x-2">
+                                <div class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
+                                <span class="text-sm font-medium text-slate-700 dark:text-slate-300">JSON to CSV Converter</span>
+                            </div>
+                            
+                            <div class="w-px h-6 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="text-sm text-slate-500 dark:text-slate-400">
+                                <span id="conversion-status">Ready to convert</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex items-center space-x-3">
+                            <button id="convert-btn" class="btn-primary px-6 py-2 font-medium">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                                </svg>
+                                Convert to CSV
+                            </button>
+                            
+                            <button id="clear-all-btn" class="btn-ghost px-4 py-2">Clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSV Generation Options -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <h3 class="text-sm font-semibold text-slate-900 dark:text-white mb-3">CSV Generation Options</h3>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <!-- Delimiter -->
+                        <div>
+                            <label for="delimiter" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Delimiter</label>
+                            <select id="delimiter" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500/50 focus:border-green-500 text-slate-900 dark:text-white">
+                                <option value=",">Comma (,)</option>
+                                <option value=";">Semicolon (;)</option>
+                                <option value="\t">Tab</option>
+                                <option value="|">Pipe (|)</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Quote Character -->
+                        <div>
+                            <label for="quote-char" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Quote Character</label>
+                            <select id="quote-char" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500/50 focus:border-green-500 text-slate-900 dark:text-white">
+                                <option value='"'>Double Quote (")</option>
+                                <option value="'">Single Quote (')</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Encoding -->
+                        <div>
+                            <label for="encoding" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Encoding</label>
+                            <select id="encoding" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500/50 focus:border-green-500 text-slate-900 dark:text-white">
+                                <option value="utf-8">UTF-8</option>
+                                <option value="utf-16">UTF-16</option>
+                                <option value="iso-8859-1">ISO-8859-1</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Options -->
+                        <div class="flex flex-col space-y-2">
+                            <div class="flex items-center">
+                                <input type="checkbox" id="include-headers" checked class="w-4 h-4 text-green-600 bg-gray-100 border-gray-300 rounded focus:ring-green-500 dark:focus:ring-green-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                                <label for="include-headers" class="ml-2 text-xs font-medium text-slate-600 dark:text-slate-400">Include Headers</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="checkbox" id="flatten-nested" checked class="w-4 h-4 text-green-600 bg-gray-100 border-gray-300 rounded focus:ring-green-500 dark:focus:ring-green-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                                <label for="flatten-nested" class="ml-2 text-xs font-medium text-slate-600 dark:text-slate-400">Flatten Nested Objects</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Conversion Interface -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- Input Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">JSON Input</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <textarea 
+                                id="input-text" 
+                                class="w-full h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                placeholder="Enter your JSON array here...
+
+[
+  {
+    &quot;id&quot;: 1,
+    &quot;name&quot;: &quot;John Doe&quot;,
+    &quot;email&quot;: &quot;john@example.com&quot;,
+    &quot;address&quot;: {
+      &quot;street&quot;: &quot;123 Main St&quot;,
+      &quot;city&quot;: &quot;New York&quot;,
+      &quot;zipcode&quot;: &quot;10001&quot;
+    },
+    &quot;active&quot;: true,
+    &quot;score&quot;: 95.5
+  },
+  {
+    &quot;id&quot;: 2,
+    &quot;name&quot;: &quot;Jane Smith&quot;,
+    &quot;email&quot;: &quot;jane@example.com&quot;,
+    &quot;address&quot;: {
+      &quot;street&quot;: &quot;456 Oak Ave&quot;,
+      &quot;city&quot;: &quot;Los Angeles&quot;,
+      &quot;zipcode&quot;: &quot;90210&quot;
+    },
+    &quot;active&quot;: false,
+    &quot;score&quot;: 87.2
+  }
+]"
+                                spellcheck="false"
+                                autocomplete="off"
+                            ></textarea>
+                        </div>
+                        <input type="file" id="file-upload" accept=".json,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Output Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">CSV Output</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="copy-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy
+                            </button>
+                            <button id="download-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl h-[500px] overflow-hidden">
+                        <div id="output-text" class="h-full overflow-auto p-4 font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100">
+                            <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                                <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2H9a2 2 0 00-2 2v10z"></path>
+                                </svg>
+                                <p class="text-lg font-medium mb-2">Ready to Convert</p>
+                                <p class="text-sm">Enter JSON array data and click "Convert to CSV"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSV Preview and Statistics -->
+            <div id="csv-preview" class="hidden mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                        CSV Preview & Statistics
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-4 gap-4 mb-6">
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="csv-rows">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Data Rows</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="csv-columns">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Columns</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="csv-size">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">CSV Size (bytes)</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="conversion-time">0ms</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Conversion Time</div>
+                        </div>
+                    </div>
+
+                    <!-- Column Headers Preview -->
+                    <div class="mb-4">
+                        <h4 class="text-sm font-semibold text-slate-900 dark:text-white mb-2">Detected Columns</h4>
+                        <div id="column-headers" class="flex flex-wrap gap-2">
+                            <!-- Column headers will be populated here -->
+                        </div>
+                    </div>
+
+                    <!-- Data Type Detection -->
+                    <div>
+                        <h4 class="text-sm font-semibold text-slate-900 dark:text-white mb-2">Data Type Analysis</h4>
+                        <div id="data-types" class="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
+                            <!-- Data type analysis will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-to-xml.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-orange-500 to-red-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-orange-400">JSON to XML</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Convert JSON data to XML format with customizable options</p>
+                        </a>
+                        
+                        <a href="json-to-yaml.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400">JSON to YAML</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Transform JSON to YAML configuration format</p>
+                        </a>
+                        
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax before conversion</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON to CSV Converter for Data Export & Spreadsheet Integration</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Transform your JSON data into CSV format with our advanced converter that handles nested objects, 
+                    customizable delimiters, and flexible encoding options. Perfect for data analysis, spreadsheet integration, 
+                    and database imports with professional-grade conversion capabilities.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced CSV Generation Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Nested JSON Flattening</strong> - Automatically flatten complex nested objects</li>
+                            <li>✓ <strong>Customizable Delimiters</strong> - Choose comma, semicolon, tab, or pipe separators</li>
+                            <li>✓ <strong>Flexible Encoding</strong> - Support for UTF-8, UTF-16, and ISO-8859-1</li>
+                            <li>✓ <strong>Column Headers Detection</strong> - Automatic header generation with data type analysis</li>
+                            <li>✓ <strong>CSV Preview</strong> - Real-time preview with statistics and column information</li>
+                            <li>✓ <strong>Download Functionality</strong> - Export CSV files with proper formatting</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Use Our JSON to CSV Converter?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🚀 <strong>Lightning Fast</strong> - Process large JSON arrays instantly</li>
+                            <li>🔒 <strong>Privacy Focused</strong> - All conversion happens locally in your browser</li>
+                            <li>🎯 <strong>Highly Customizable</strong> - Control every aspect of CSV generation</li>
+                            <li>🛠️ <strong>Professional Grade</strong> - Handles complex data structures and edge cases</li>
+                            <li>📱 <strong>Mobile Friendly</strong> - Works perfectly on all devices</li>
+                            <li>🆓 <strong>Completely Free</strong> - No limits, no registration required</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Convert JSON to CSV</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Prepare your JSON data</strong> - Ensure your JSON is an array of objects for optimal CSV conversion</li>
+                    <li><strong>Configure CSV options</strong> - Set delimiter, quote character, encoding, and flattening preferences</li>
+                    <li><strong>Enter your JSON</strong> - Paste JSON data or upload a file</li>
+                    <li><strong>Click "Convert to CSV"</strong> - Transform your data with real-time preview</li>
+                    <li><strong>Review and download</strong> - Check the CSV preview and download your formatted file</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">JSON Data Export & Spreadsheet Integration</h3>
+                <p class="text-slate-600 dark:text-slate-300 mb-6">
+                    CSV (Comma-Separated Values) is the universal format for data exchange between applications, databases, 
+                    and spreadsheet software like Excel, Google Sheets, and LibreOffice Calc. Our JSON to CSV converter 
+                    ensures your data is properly formatted and compatible with all major spreadsheet applications and data analysis tools.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">CSV Advantages</h4>
+                        <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-1">
+                            <li>• Universal spreadsheet compatibility</li>
+                            <li>• Lightweight and efficient format</li>
+                            <li>• Easy data import/export</li>
+                            <li>• Human-readable structure</li>
+                            <li>• Database import standard</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-blue-600 dark:text-blue-400">Nested JSON Handling</h4>
+                        <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-1">
+                            <li>• Automatic object flattening</li>
+                            <li>• Dot notation for nested properties</li>
+                            <li>• Array serialization options</li>
+                            <li>• Preserve data relationships</li>
+                            <li>• Customizable flattening depth</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Common Use Cases</h3>
+                <div class="space-y-4 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Data Analysis & Reporting</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Convert API responses and JSON datasets to CSV for analysis in Excel, Google Sheets, or statistical software like R and Python pandas.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Database Import</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Transform JSON data for bulk import into SQL databases, NoSQL systems, or data warehouses that accept CSV format.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Business Intelligence</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Convert JSON reports and analytics data to CSV for integration with BI tools like Tableau, Power BI, or QlikView.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Data Migration</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Migrate data between systems by converting JSON exports to CSV format for import into legacy systems or new platforms.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Frequently Asked Questions</h3>
+                <div class="space-y-4 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">What JSON format works best for CSV conversion?</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            JSON arrays containing objects with consistent properties work best. Each object becomes a row, and object properties become columns. 
+                            Nested objects are automatically flattened using dot notation (e.g., "address.street").
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">How are nested objects handled in CSV conversion?</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Nested objects are flattened using dot notation. For example, {"user": {"name": "John", "age": 30}} becomes columns "user.name" and "user.age". 
+                            Arrays within objects are serialized as JSON strings to preserve data integrity.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Can I customize the CSV delimiter and formatting?</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Yes! You can choose from comma, semicolon, tab, or pipe delimiters. You can also customize quote characters, 
+                            encoding (UTF-8, UTF-16, ISO-8859-1), and control whether to include headers or flatten nested objects.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Is there a limit to the JSON file size I can convert?</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            The converter processes data locally in your browser, so the limit depends on your device's memory. 
+                            Most modern browsers can handle JSON files up to several hundred MB. For very large files, consider splitting them into smaller chunks.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6 border border-blue-200 dark:border-blue-800">
+                    <h4 class="text-lg font-semibold text-blue-900 dark:text-blue-100 mb-2">💡 Pro Tip: Optimizing JSON for CSV Conversion</h4>
+                    <p class="text-blue-800 dark:text-blue-200 text-sm">
+                        For best results, structure your JSON as an array of objects with consistent property names. 
+                        This ensures all rows have the same columns and produces clean, well-formatted CSV output. 
+                        Use the "Flatten Nested Objects" option to handle complex data structures automatically.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON to CSV Converter Implementation
+        class JSONToCSVConverter {
+            constructor() {
+                this.converter = new JSONConverter();
+                this.initializeElements();
+                this.bindEvents();
+                this.loadSampleData();
+            }
+
+            initializeElements() {
+                // Input elements
+                this.inputText = document.getElementById('input-text');
+                this.outputText = document.getElementById('output-text');
+                
+                // Control elements
+                this.convertBtn = document.getElementById('convert-btn');
+                this.clearBtn = document.getElementById('clear-all-btn');
+                this.uploadBtn = document.getElementById('upload-btn');
+                this.pasteBtn = document.getElementById('paste-btn');
+                this.sampleBtn = document.getElementById('sample-btn');
+                this.copyBtn = document.getElementById('copy-output-btn');
+                this.downloadBtn = document.getElementById('download-output-btn');
+                
+                // Option elements
+                this.delimiterSelect = document.getElementById('delimiter');
+                this.quoteCharSelect = document.getElementById('quote-char');
+                this.encodingSelect = document.getElementById('encoding');
+                this.includeHeadersCheck = document.getElementById('include-headers');
+                this.flattenNestedCheck = document.getElementById('flatten-nested');
+                
+                // Status and preview elements
+                this.conversionStatus = document.getElementById('conversion-status');
+                this.csvPreview = document.getElementById('csv-preview');
+                this.csvRows = document.getElementById('csv-rows');
+                this.csvColumns = document.getElementById('csv-columns');
+                this.csvSize = document.getElementById('csv-size');
+                this.conversionTime = document.getElementById('conversion-time');
+                this.columnHeaders = document.getElementById('column-headers');
+                this.dataTypes = document.getElementById('data-types');
+                
+                // File upload
+                this.fileUpload = document.getElementById('file-upload');
+            }
+
+            bindEvents() {
+                this.convertBtn.addEventListener('click', () => this.convertToCSV());
+                this.clearBtn.addEventListener('click', () => this.clearAll());
+                this.uploadBtn.addEventListener('click', () => this.fileUpload.click());
+                this.pasteBtn.addEventListener('click', () => this.pasteFromClipboard());
+                this.sampleBtn.addEventListener('click', () => this.loadSampleData());
+                this.copyBtn.addEventListener('click', () => this.copyOutput());
+                this.downloadBtn.addEventListener('click', () => this.downloadCSV());
+                
+                this.fileUpload.addEventListener('change', (e) => this.handleFileUpload(e));
+                
+                // Auto-convert on input change (debounced)
+                let timeout;
+                this.inputText.addEventListener('input', () => {
+                    clearTimeout(timeout);
+                    timeout = setTimeout(() => {
+                        if (this.inputText.value.trim()) {
+                            this.convertToCSV();
+                        }
+                    }, 500);
+                });
+                
+                // Option change handlers
+                [this.delimiterSelect, this.quoteCharSelect, this.encodingSelect, 
+                 this.includeHeadersCheck, this.flattenNestedCheck].forEach(element => {
+                    element.addEventListener('change', () => {
+                        if (this.inputText.value.trim()) {
+                            this.convertToCSV();
+                        }
+                    });
+                });
+            }
+
+            convertToCSV() {
+                const jsonInput = this.inputText.value.trim();
+                
+                if (!jsonInput) {
+                    this.showError('Please enter JSON data to convert');
+                    return;
+                }
+
+                this.conversionStatus.textContent = 'Converting...';
+                this.convertBtn.disabled = true;
+
+                const startTime = performance.now();
+
+                // Get conversion options
+                const options = {
+                    delimiter: this.delimiterSelect.value === '\\t' ? '\t' : this.delimiterSelect.value,
+                    quote: this.quoteCharSelect.value,
+                    escape: this.quoteCharSelect.value,
+                    header: this.includeHeadersCheck.checked,
+                    flatten: this.flattenNestedCheck.checked,
+                    encoding: this.encodingSelect.value
+                };
+
+                try {
+                    const result = this.converter.toCSV(jsonInput, options);
+                    const endTime = performance.now();
+                    const duration = Math.round(endTime - startTime);
+
+                    if (result.success) {
+                        this.displayCSVResult(result, duration);
+                        this.conversionStatus.textContent = `Converted successfully in ${duration}ms`;
+                    } else {
+                        this.showError(result.error.message);
+                    }
+                } catch (error) {
+                    this.showError('Conversion failed: ' + error.message);
+                }
+
+                this.convertBtn.disabled = false;
+            }
+
+            displayCSVResult(result, duration) {
+                // Display CSV output
+                this.outputText.innerHTML = `<pre class="whitespace-pre-wrap">${this.escapeHtml(result.csv)}</pre>`;
+                
+                // Enable action buttons
+                this.copyBtn.disabled = false;
+                this.downloadBtn.disabled = false;
+                
+                // Show preview section
+                this.csvPreview.classList.remove('hidden');
+                
+                // Update statistics
+                this.csvRows.textContent = result.stats.rows.toLocaleString();
+                this.csvColumns.textContent = result.stats.columns.toLocaleString();
+                this.csvSize.textContent = result.stats.convertedSize.toLocaleString();
+                this.conversionTime.textContent = duration + 'ms';
+                
+                // Display column headers
+                this.displayColumnHeaders(result);
+                
+                // Analyze data types
+                this.analyzeDataTypes(result);
+                
+                // Store result for download
+                this.lastResult = result;
+            }
+
+            displayColumnHeaders(result) {
+                if (!result.csv) return;
+                
+                const lines = result.csv.split('\n');
+                if (lines.length === 0) return;
+                
+                const headers = this.parseCSVLine(lines[0], this.delimiterSelect.value === '\\t' ? '\t' : this.delimiterSelect.value);
+                
+                this.columnHeaders.innerHTML = headers.map(header => 
+                    `<span class="px-2 py-1 text-xs bg-green-100 dark:bg-green-900/30 text-green-800 dark:text-green-200 rounded-md font-mono">${this.escapeHtml(header)}</span>`
+                ).join('');
+            }
+
+            analyzeDataTypes(result) {
+                if (!result.csv || result.stats.rows === 0) return;
+                
+                const lines = result.csv.split('\n').filter(line => line.trim());
+                if (lines.length < 2) return; // Need at least header + 1 data row
+                
+                const delimiter = this.delimiterSelect.value === '\\t' ? '\t' : this.delimiterSelect.value;
+                const headers = this.parseCSVLine(lines[0], delimiter);
+                const dataTypes = {};
+                
+                // Initialize type counters
+                headers.forEach(header => {
+                    dataTypes[header] = {
+                        string: 0,
+                        number: 0,
+                        boolean: 0,
+                        null: 0,
+                        total: 0
+                    };
+                });
+                
+                // Analyze data rows (skip header)
+                for (let i = 1; i < Math.min(lines.length, 101); i++) { // Sample first 100 rows
+                    const values = this.parseCSVLine(lines[i], delimiter);
+                    values.forEach((value, index) => {
+                        if (index < headers.length) {
+                            const header = headers[index];
+                            const trimmed = value.trim();
+                            
+                            dataTypes[header].total++;
+                            
+                            if (trimmed === '' || trimmed.toLowerCase() === 'null') {
+                                dataTypes[header].null++;
+                            } else if (trimmed.toLowerCase() === 'true' || trimmed.toLowerCase() === 'false') {
+                                dataTypes[header].boolean++;
+                            } else if (!isNaN(trimmed) && !isNaN(parseFloat(trimmed))) {
+                                dataTypes[header].number++;
+                            } else {
+                                dataTypes[header].string++;
+                            }
+                        }
+                    });
+                }
+                
+                // Display analysis
+                this.dataTypes.innerHTML = Object.entries(dataTypes).map(([header, types]) => {
+                    const primaryType = this.getPrimaryType(types);
+                    const confidence = Math.round((types[primaryType] / types.total) * 100);
+                    
+                    return `
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-3">
+                            <div class="font-mono text-sm font-medium text-slate-900 dark:text-white mb-1">${this.escapeHtml(header)}</div>
+                            <div class="text-xs text-slate-600 dark:text-slate-400">
+                                <span class="inline-block px-2 py-1 bg-${this.getTypeColor(primaryType)}-100 dark:bg-${this.getTypeColor(primaryType)}-900/30 text-${this.getTypeColor(primaryType)}-800 dark:text-${this.getTypeColor(primaryType)}-200 rounded">
+                                    ${primaryType} (${confidence}%)
+                                </span>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            getPrimaryType(types) {
+                const { string, number, boolean, null: nullCount } = types;
+                const max = Math.max(string, number, boolean, nullCount);
+                
+                if (max === string) return 'string';
+                if (max === number) return 'number';
+                if (max === boolean) return 'boolean';
+                return 'null';
+            }
+
+            getTypeColor(type) {
+                const colors = {
+                    string: 'blue',
+                    number: 'green',
+                    boolean: 'purple',
+                    null: 'gray'
+                };
+                return colors[type] || 'gray';
+            }
+
+            parseCSVLine(line, delimiter) {
+                const result = [];
+                let current = '';
+                let inQuotes = false;
+                let i = 0;
+                
+                while (i < line.length) {
+                    const char = line[i];
+                    
+                    if (char === '"' && (i === 0 || line[i-1] === delimiter || inQuotes)) {
+                        if (inQuotes && line[i+1] === '"') {
+                            current += '"';
+                            i += 2;
+                            continue;
+                        }
+                        inQuotes = !inQuotes;
+                    } else if (char === delimiter && !inQuotes) {
+                        result.push(current);
+                        current = '';
+                    } else {
+                        current += char;
+                    }
+                    i++;
+                }
+                
+                result.push(current);
+                return result;
+            }
+
+            showError(message) {
+                this.conversionStatus.textContent = 'Error: ' + message;
+                this.outputText.innerHTML = `
+                    <div class="text-center py-16 text-red-500 dark:text-red-400">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Conversion Error</p>
+                        <p class="text-sm">${this.escapeHtml(message)}</p>
+                    </div>
+                `;
+                this.csvPreview.classList.add('hidden');
+                this.copyBtn.disabled = true;
+                this.downloadBtn.disabled = true;
+            }
+
+            clearAll() {
+                this.inputText.value = '';
+                this.outputText.innerHTML = `
+                    <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2H9a2 2 0 00-2 2v10z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Ready to Convert</p>
+                        <p class="text-sm">Enter JSON array data and click "Convert to CSV"</p>
+                    </div>
+                `;
+                this.conversionStatus.textContent = 'Ready to convert';
+                this.csvPreview.classList.add('hidden');
+                this.copyBtn.disabled = true;
+                this.downloadBtn.disabled = true;
+            }
+
+            async pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    this.inputText.value = text;
+                    this.convertToCSV();
+                } catch (error) {
+                    console.error('Failed to paste from clipboard:', error);
+                }
+            }
+
+            handleFileUpload(event) {
+                const file = event.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    this.inputText.value = e.target.result;
+                    this.convertToCSV();
+                };
+                reader.readAsText(file);
+            }
+
+            copyOutput() {
+                if (this.lastResult && this.lastResult.csv) {
+                    navigator.clipboard.writeText(this.lastResult.csv).then(() => {
+                        this.copyBtn.textContent = 'Copied!';
+                        setTimeout(() => {
+                            this.copyBtn.innerHTML = `
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy
+                            `;
+                        }, 2000);
+                    });
+                }
+            }
+
+            downloadCSV() {
+                if (this.lastResult && this.lastResult.csv) {
+                    const blob = new Blob([this.lastResult.csv], { type: 'text/csv;charset=utf-8;' });
+                    const link = document.createElement('a');
+                    const url = URL.createObjectURL(blob);
+                    link.setAttribute('href', url);
+                    link.setAttribute('download', 'converted-data.csv');
+                    link.style.visibility = 'hidden';
+                    document.body.appendChild(link);
+                    link.click();
+                    document.body.removeChild(link);
+                }
+            }
+
+            loadSampleData() {
+                const sampleJSON = `[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "address": {
+      "street": "123 Main St",
+      "city": "New York",
+      "zipcode": "10001"
+    },
+    "active": true,
+    "score": 95.5,
+    "tags": ["developer", "javascript"]
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Los Angeles",
+      "zipcode": "90210"
+    },
+    "active": false,
+    "score": 87.2,
+    "tags": ["designer", "css"]
+  },
+  {
+    "id": 3,
+    "name": "Bob Johnson",
+    "email": "bob@example.com",
+    "address": {
+      "street": "789 Pine Rd",
+      "city": "Chicago",
+      "zipcode": "60601"
+    },
+    "active": true,
+    "score": 92.8,
+    "tags": ["manager", "leadership"]
+  }
+]`;
+                this.inputText.value = sampleJSON;
+                this.convertToCSV();
+            }
+
+            escapeHtml(text) {
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+        }
+
+        // Initialize the converter when the page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONToCSVConverter();
+        });
+    </script>
+</body>
+</html>

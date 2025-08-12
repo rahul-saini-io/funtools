@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+
+# Disallow crawling of component files and development assets
+Disallow: /components/
+Disallow: /.kiro/
+Disallow: /.vscode/
+Disallow: /assets/js/landing-app.js
+Disallow: /json-formatter.js
+
+# Allow crawling of all tool pages and content
+Allow: /json-*.html
+Allow: /xml-to-json.html
+Allow: /blog/
+Allow: /pages/
+Allow: /assets/css/
+Allow: /assets/images/
+
+# Sitemap location
+Sitemap: https://funtools.tech/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Additional directives for SEO optimization
+User-agent: Googlebot
+Crawl-delay: 0
+
+User-agent: Bingbot
+Crawl-delay: 1

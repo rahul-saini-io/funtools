@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Analyzer Online Free | JSON Structure Analysis & Data Profiling - FunTools</title>
+    <meta name="description" content="Free online JSON analyzer with comprehensive structure analysis, statistics calculation, schema inference, and data quality assessment. Analyze JSON depth, keys, values, and data types instantly.">
+    <meta name="keywords" content="json analyzer, json structure analysis, json statistics, json data profiling, json schema inference, json depth analyzer, json key counter, json data types, analyze json online, json insights">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-analyzer.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Analyzer Online Free | JSON Structure Analysis & Data Profiling">
+    <meta property="og:description" content="Free online JSON analyzer with comprehensive structure analysis, statistics calculation, schema inference, and data quality assessment.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-analyzer.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Analyzer Online Free | JSON Structure Analysis & Data Profiling">
+    <meta name="twitter:description" content="Free online JSON analyzer with comprehensive structure analysis, statistics calculation, schema inference, and data quality assessment.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON Analyzer Online",
+      "description": "Free online JSON analyzer with comprehensive structure analysis, statistics calculation, schema inference, and data quality assessment",
+      "url": "https://funtools.tech/json-analyzer.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON Structure Analysis",
+        "Statistics Calculation", 
+        "Schema Inference",
+        "Data Quality Assessment",
+        "Depth Analysis",
+        "Key/Value Counting",
+        "Data Type Detection",
+        "Visualization Charts"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>    <s
+cript>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-subtle': 'bounceSubtle 0.6s ease-out',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="modern-2025-theme.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-950">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-indigo-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON Analyzer & Data Profiler</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Comprehensive JSON structure analysis with statistics calculation, schema inference, data quality assessment, and interactive visualization charts.
+                </p>
+            </div>
+
+            <!-- Analysis Status Bar -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                        <!-- Status Indicator -->
+                        <div class="flex items-center space-x-4">
+                            <div id="analysis-status" class="flex items-center space-x-2">
+                                <div id="status-icon" class="w-6 h-6 rounded-full bg-gray-400 flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                                    </svg>
+                                </div>
+                                <span id="status-text" class="font-medium text-slate-700 dark:text-slate-300">Ready to analyze</span>
+                            </div>
+                            
+                            <div class="w-px h-6 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="text-sm text-slate-500 dark:text-slate-400">
+                                <span id="data-size">0 bytes</span> • <span id="processing-time">0ms</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex items-center space-x-3">
+                            <button id="analyze-btn" class="btn-primary px-6 py-2 font-medium">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                                </svg>
+                                Analyze JSON
+                            </button>
+                            
+                            <button id="export-report-btn" class="px-4 py-2 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Export Report
+                            </button>
+                            
+                            <button id="clear-all-btn" class="btn-ghost px-4 py-2">Clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>          
+  <!-- Main Analysis Interface -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- JSON Input Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">JSON Input</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <textarea 
+                                id="json-input" 
+                                class="w-full h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                placeholder="Enter or paste your JSON here for analysis...
+
+{
+  &quot;users&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;John Doe&quot;,
+      &quot;email&quot;: &quot;john@example.com&quot;,
+      &quot;age&quot;: 30,
+      &quot;active&quot;: true,
+      &quot;roles&quot;: [&quot;admin&quot;, &quot;user&quot;],
+      &quot;profile&quot;: {
+        &quot;bio&quot;: &quot;Software developer&quot;,
+        &quot;location&quot;: &quot;New York&quot;,
+        &quot;skills&quot;: [&quot;JavaScript&quot;, &quot;Python&quot;, &quot;React&quot;]
+      }
+    }
+  ],
+  &quot;metadata&quot;: {
+    &quot;total&quot;: 1,
+    &quot;page&quot;: 1,
+    &quot;timestamp&quot;: &quot;2025-01-08T10:00:00Z&quot;
+  }
+}"
+                                spellcheck="false"
+                                autocomplete="off"
+                            ></textarea>
+                        </div>
+                        <input type="file" id="file-upload" accept=".json,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Quick Stats Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Quick Statistics</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="refresh-stats-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                                </svg>
+                                Refresh
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl h-[500px] overflow-auto p-4">
+                        <div id="quick-stats" class="space-y-4">
+                            <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                                <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                                </svg>
+                                <p class="text-lg font-medium mb-2">Ready to Analyze</p>
+                                <p class="text-sm">Enter JSON and click "Analyze JSON" to see statistics</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>       
+     <!-- Detailed Analysis Results -->
+            <div id="analysis-results-section" class="hidden mb-8">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <!-- Structure Analysis -->
+                    <div class="glass rounded-xl p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14-7H3a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2z"></path>
+                            </svg>
+                            Structure Analysis
+                        </h3>
+                        <div id="structure-analysis" class="space-y-4">
+                            <!-- Structure details will be populated here -->
+                        </div>
+                    </div>
+
+                    <!-- Data Types Distribution -->
+                    <div class="glass rounded-xl p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path>
+                            </svg>
+                            Data Types Distribution
+                        </h3>
+                        <div class="relative">
+                            <canvas id="data-types-chart" width="400" height="300"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Schema Inference & Data Quality -->
+            <div id="schema-quality-section" class="hidden mb-8">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <!-- Inferred Schema -->
+                    <div class="glass rounded-xl p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                            Inferred JSON Schema
+                        </h3>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4 max-h-96 overflow-auto">
+                            <pre id="inferred-schema" class="text-sm font-mono text-slate-700 dark:text-slate-300 whitespace-pre-wrap"></pre>
+                        </div>
+                        <div class="mt-4 flex items-center space-x-2">
+                            <button id="copy-schema-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy Schema
+                            </button>
+                            <button id="download-schema-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Data Quality Assessment -->
+                    <div class="glass rounded-xl p-6">
+                        <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-yellow-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            Data Quality Assessment
+                        </h3>
+                        <div id="data-quality" class="space-y-4">
+                            <!-- Quality metrics will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visualization Charts -->
+            <div id="visualization-section" class="hidden mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-6 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                        </svg>
+                        Structure Visualization
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <!-- Depth Distribution Chart -->
+                        <div>
+                            <h4 class="text-md font-medium text-slate-700 dark:text-slate-300 mb-3">Depth Distribution</h4>
+                            <div class="bg-white dark:bg-slate-800 rounded-lg p-4">
+                                <canvas id="depth-chart" width="400" height="250"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Key Frequency Chart -->
+                        <div>
+                            <h4 class="text-md font-medium text-slate-700 dark:text-slate-300 mb-3">Most Common Keys</h4>
+                            <div class="bg-white dark:bg-slate-800 rounded-lg p-4">
+                                <canvas id="keys-chart" width="400" height="250"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>   
+         <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax with detailed error reporting</p>
+                        </a>
+                        
+                        <a href="json-tree-viewer.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-green-600 dark:group-hover:text-green-400">JSON Tree Viewer</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Interactive tree visualization of JSON structure</p>
+                        </a>
+                        
+                        <a href="json-formatter.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400">JSON Formatter</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Format and beautify JSON with proper indentation</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON Analyzer & Data Profiling Tool</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our comprehensive JSON analyzer provides deep insights into your JSON data structure with advanced statistics calculation, 
+                    schema inference, data quality assessment, and interactive visualization charts. Perfect for data analysis, API development, 
+                    and understanding complex JSON structures.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced Analysis Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Structure Analysis</strong> - Comprehensive JSON depth and hierarchy analysis</li>
+                            <li>✓ <strong>Statistics Calculation</strong> - Detailed metrics on keys, values, and data types</li>
+                            <li>✓ <strong>Schema Inference</strong> - Automatic JSON Schema generation from data</li>
+                            <li>✓ <strong>Data Quality Assessment</strong> - Identify inconsistencies and data issues</li>
+                            <li>✓ <strong>Interactive Charts</strong> - Visual representation of data distribution</li>
+                            <li>✓ <strong>Export Reports</strong> - Download analysis results in multiple formats</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Use Our JSON Analyzer?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🔍 <strong>Deep Insights</strong> - Understand your data structure completely</li>
+                            <li>📊 <strong>Visual Analytics</strong> - Interactive charts and graphs</li>
+                            <li>🎯 <strong>Schema Generation</strong> - Automatic JSON Schema inference</li>
+                            <li>🛡️ <strong>Quality Checks</strong> - Identify data quality issues</li>
+                            <li>📱 <strong>Mobile Friendly</strong> - Works perfectly on all devices</li>
+                            <li>🆓 <strong>Completely Free</strong> - No limits, no registration required</li>
+                        </ul>
+                    </div>
+                </div>        
+        <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Use the JSON Analyzer</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Input your JSON</strong> by pasting, uploading a file, or using the sample data</li>
+                    <li><strong>Click "Analyze JSON"</strong> to start the comprehensive analysis</li>
+                    <li><strong>Review statistics</strong> including depth, keys, values, and data types</li>
+                    <li><strong>Examine the inferred schema</strong> and data quality assessment</li>
+                    <li><strong>Explore visualizations</strong> with interactive charts and graphs</li>
+                    <li><strong>Export your analysis</strong> as a detailed report</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">JSON Analysis Metrics Explained</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-purple-600 dark:text-purple-400">Structure Depth</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Maximum nesting level of objects and arrays in your JSON data, helping identify complexity.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-blue-600 dark:text-blue-400">Key Distribution</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Analysis of unique keys, their frequency, and naming patterns across your JSON structure.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Data Types</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Breakdown of value types (strings, numbers, booleans, arrays, objects, null) with percentages.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-yellow-600 dark:text-yellow-400">Schema Inference</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Automatically generated JSON Schema based on your data structure and patterns.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-6">Frequently Asked Questions</h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What is JSON structure analysis?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            JSON structure analysis examines the hierarchical organization of your JSON data, including nesting depth, 
+                            key patterns, data type distribution, and overall complexity. It helps understand data organization and identify potential issues.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How does schema inference work?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Our analyzer examines your JSON data patterns and automatically generates a JSON Schema that describes the structure, 
+                            data types, and constraints. This schema can be used for validation, documentation, and API development.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What data quality issues can be detected?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            The analyzer identifies inconsistent data types, missing required fields, unusual value patterns, 
+                            excessive nesting, duplicate keys, and other structural issues that might affect data processing or API reliability.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I analyze large JSON files?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! Our analyzer is optimized for performance and can handle large JSON files efficiently. 
+                            Processing happens locally in your browser, ensuring privacy while providing detailed analysis of complex data structures.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What visualization charts are available?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            The analyzer provides interactive charts showing data type distribution, depth analysis, key frequency, 
+                            and structural patterns. Charts are responsive and can be exported for use in reports or presentations.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How can I export the analysis results?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Analysis results can be exported as detailed reports in JSON format, including all statistics, 
+                            inferred schema, quality assessment, and recommendations. Perfect for documentation and sharing insights.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON Analyzer specific functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load header and footer
+            loadComponent('header-placeholder', 'components/header.html');
+            loadComponent('footer-placeholder', 'components/footer.html');
+            
+            // Initialize JSON Analyzer
+            initializeJSONAnalyzer();
+        });
+
+        function initializeJSONAnalyzer() {
+            const jsonInput = document.getElementById('json-input');
+            const analyzeBtn = document.getElementById('analyze-btn');
+            const clearBtn = document.getElementById('clear-all-btn');
+            const uploadBtn = document.getElementById('upload-btn');
+            const pasteBtn = document.getElementById('paste-btn');
+            const sampleBtn = document.getElementById('sample-btn');
+            const fileUpload = document.getElementById('file-upload');
+            const exportReportBtn = document.getElementById('export-report-btn');
+
+            let currentAnalysis = null;
+
+            // Event listeners
+            analyzeBtn.addEventListener('click', analyzeJSON);
+            clearBtn.addEventListener('click', clearAll);
+            uploadBtn.addEventListener('click', () => fileUpload.click());
+            pasteBtn.addEventListener('click', pasteFromClipboard);
+            sampleBtn.addEventListener('click', loadSampleData);
+            fileUpload.addEventListener('change', handleFileUpload);
+            exportReportBtn.addEventListener('click', exportAnalysisReport);
+
+            // Real-time input monitoring
+            jsonInput.addEventListener('input', updateQuickStats);
+
+            function analyzeJSON() {
+                const input = jsonInput.value.trim();
+                
+                if (!input) {
+                    jsonToolsFeedback.showError('Please enter JSON data to analyze');
+                    return;
+                }
+
+                updateStatus('analyzing', 'Analyzing JSON structure...');
+                
+                try {
+                    const startTime = performance.now();
+                    const parsed = JSON.parse(input);
+                    const endTime = performance.now();
+                    
+                    // Create analyzer instance and perform analysis
+                    const analyzer = new JSONAnalyzer();
+                    currentAnalysis = analyzer.analyze(parsed, {
+                        includeSchema: true,
+                        includeQuality: true,
+                        includeVisualization: true
+                    });
+                    
+                    currentAnalysis.performance = {
+                        parseTime: endTime - startTime,
+                        dataSize: input.length
+                    };
+
+                    displayAnalysisResults(currentAnalysis);
+                    updateStatus('complete', 'Analysis complete');
+                    exportReportBtn.disabled = false;
+                    
+                    // Update data size and processing time
+                    document.getElementById('data-size').textContent = formatBytes(input.length);
+                    document.getElementById('processing-time').textContent = Math.round(currentAnalysis.performance.parseTime) + 'ms';
+                    
+                    jsonToolsFeedback.showSuccess('JSON analysis completed successfully');
+                    
+                } catch (error) {
+                    updateStatus('error', 'Analysis failed');
+                    jsonToolsFeedback.showError('Invalid JSON: ' + error.message);
+                    console.error('Analysis error:', error);
+                }
+            }
+
+            function displayAnalysisResults(analysis) {
+                // Show analysis sections
+                document.getElementById('analysis-results-section').classList.remove('hidden');
+                document.getElementById('schema-quality-section').classList.remove('hidden');
+                document.getElementById('visualization-section').classList.remove('hidden');
+
+                // Update quick stats
+                updateQuickStatsDisplay(analysis.statistics);
+                
+                // Update structure analysis
+                updateStructureAnalysis(analysis.structure);
+                
+                // Update data types chart
+                updateDataTypesChart(analysis.dataTypes);
+                
+                // Update inferred schema
+                updateInferredSchema(analysis.schema);
+                
+                // Update data quality
+                updateDataQuality(analysis.quality);
+                
+                // Update visualization charts
+                updateVisualizationCharts(analysis);
+            }
+
+            function updateQuickStats() {
+                const input = jsonInput.value.trim();
+                if (!input) {
+                    document.getElementById('quick-stats').innerHTML = `
+                        <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                            <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                            </svg>
+                            <p class="text-lg font-medium mb-2">Ready to Analyze</p>
+                            <p class="text-sm">Enter JSON and click "Analyze JSON" to see statistics</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                try {
+                    const parsed = JSON.parse(input);
+                    const quickStats = getQuickStatistics(parsed);
+                    
+                    document.getElementById('quick-stats').innerHTML = `
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                                <div class="text-2xl font-bold text-slate-900 dark:text-white">${quickStats.totalKeys}</div>
+                                <div class="text-sm text-slate-600 dark:text-slate-400">Total Keys</div>
+                            </div>
+                            <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                                <div class="text-2xl font-bold text-slate-900 dark:text-white">${quickStats.maxDepth}</div>
+                                <div class="text-sm text-slate-600 dark:text-slate-400">Max Depth</div>
+                            </div>
+                            <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                                <div class="text-2xl font-bold text-slate-900 dark:text-white">${quickStats.totalValues}</div>
+                                <div class="text-sm text-slate-600 dark:text-slate-400">Total Values</div>
+                            </div>
+                            <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                                <div class="text-2xl font-bold text-slate-900 dark:text-white">${Object.keys(quickStats.dataTypes).length}</div>
+                                <div class="text-sm text-slate-600 dark:text-slate-400">Data Types</div>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <h4 class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Data Type Breakdown</h4>
+                            <div class="space-y-2">
+                                ${Object.entries(quickStats.dataTypes).map(([type, count]) => `
+                                    <div class="flex justify-between items-center">
+                                        <span class="text-sm text-slate-600 dark:text-slate-400 capitalize">${type}</span>
+                                        <span class="text-sm font-medium text-slate-900 dark:text-white">${count}</span>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                } catch (error) {
+                    document.getElementById('quick-stats').innerHTML = `
+                        <div class="text-center py-8 text-red-500">
+                            <svg class="w-12 h-12 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                            </svg>
+                            <p class="text-sm">Invalid JSON</p>
+                        </div>
+                    `;
+                }
+            }
+
+            function getQuickStatistics(obj) {
+                const stats = {
+                    totalKeys: 0,
+                    totalValues: 0,
+                    maxDepth: 0,
+                    dataTypes: {}
+                };
+
+                function traverse(item, depth = 0) {
+                    stats.maxDepth = Math.max(stats.maxDepth, depth);
+                    
+                    if (Array.isArray(item)) {
+                        stats.dataTypes.array = (stats.dataTypes.array || 0) + 1;
+                        stats.totalValues++;
+                        item.forEach(element => traverse(element, depth + 1));
+                    } else if (item !== null && typeof item === 'object') {
+                        stats.dataTypes.object = (stats.dataTypes.object || 0) + 1;
+                        stats.totalValues++;
+                        Object.entries(item).forEach(([key, value]) => {
+                            stats.totalKeys++;
+                            traverse(value, depth + 1);
+                        });
+                    } else {
+                        const type = item === null ? 'null' : typeof item;
+                        stats.dataTypes[type] = (stats.dataTypes[type] || 0) + 1;
+                        stats.totalValues++;
+                    }
+                }
+
+                traverse(obj);
+                return stats;
+            }
+
+            function updateStatus(type, message) {
+                const statusIcon = document.getElementById('status-icon');
+                const statusText = document.getElementById('status-text');
+                
+                statusText.textContent = message;
+                
+                // Update icon and color based on status
+                const iconClasses = {
+                    'analyzing': 'bg-blue-500 animate-pulse',
+                    'complete': 'bg-green-500',
+                    'error': 'bg-red-500',
+                    'ready': 'bg-gray-400'
+                };
+                
+                statusIcon.className = `w-6 h-6 rounded-full flex items-center justify-center ${iconClasses[type] || iconClasses.ready}`;
+            }
+
+            function clearAll() {
+                jsonInput.value = '';
+                currentAnalysis = null;
+                exportReportBtn.disabled = true;
+                
+                // Hide analysis sections
+                document.getElementById('analysis-results-section').classList.add('hidden');
+                document.getElementById('schema-quality-section').classList.add('hidden');
+                document.getElementById('visualization-section').classList.add('hidden');
+                
+                updateStatus('ready', 'Ready to analyze');
+                updateQuickStats();
+                
+                // Reset data display
+                document.getElementById('data-size').textContent = '0 bytes';
+                document.getElementById('processing-time').textContent = '0ms';
+            }
+
+            async function pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    jsonInput.value = text;
+                    updateQuickStats();
+                    jsonToolsFeedback.showSuccess('JSON pasted from clipboard');
+                } catch (error) {
+                    jsonToolsFeedback.showError('Failed to paste from clipboard');
+                }
+            }
+
+            function loadSampleData() {
+                const sampleJSON = {
+                    "users": [
+                        {
+                            "id": 1,
+                            "name": "John Doe",
+                            "email": "john@example.com",
+                            "age": 30,
+                            "active": true,
+                            "roles": ["admin", "user"],
+                            "profile": {
+                                "bio": "Software developer with 10+ years experience",
+                                "location": "New York",
+                                "skills": ["JavaScript", "Python", "React", "Node.js"],
+                                "social": {
+                                    "twitter": "@johndoe",
+                                    "linkedin": "linkedin.com/in/johndoe"
+                                }
+                            },
+                            "preferences": {
+                                "theme": "dark",
+                                "notifications": {
+                                    "email": true,
+                                    "push": false,
+                                    "sms": true
+                                }
+                            }
+                        },
+                        {
+                            "id": 2,
+                            "name": "Jane Smith",
+                            "email": "jane@example.com",
+                            "age": 28,
+                            "active": true,
+                            "roles": ["user"],
+                            "profile": {
+                                "bio": "UX Designer passionate about user-centered design",
+                                "location": "San Francisco",
+                                "skills": ["Figma", "Sketch", "Adobe XD", "Prototyping"],
+                                "social": {
+                                    "twitter": "@janesmith",
+                                    "dribbble": "dribbble.com/janesmith"
+                                }
+                            },
+                            "preferences": {
+                                "theme": "light",
+                                "notifications": {
+                                    "email": true,
+                                    "push": true,
+                                    "sms": false
+                                }
+                            }
+                        }
+                    ],
+                    "metadata": {
+                        "total": 2,
+                        "page": 1,
+                        "limit": 10,
+                        "timestamp": "2025-01-08T10:00:00Z",
+                        "version": "1.0",
+                        "api_info": {
+                            "endpoint": "/api/users",
+                            "method": "GET",
+                            "rate_limit": 1000,
+                            "cache_ttl": 300
+                        }
+                    }
+                };
+                
+                jsonInput.value = JSON.stringify(sampleJSON, null, 2);
+                updateQuickStats();
+                jsonToolsFeedback.showSuccess('Sample JSON data loaded');
+            }
+
+            function handleFileUpload(event) {
+                const file = event.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    jsonInput.value = e.target.result;
+                    updateQuickStats();
+                    jsonToolsFeedback.showSuccess(`File "${file.name}" loaded successfully`);
+                };
+                reader.onerror = function() {
+                    jsonToolsFeedback.showError('Failed to read file');
+                };
+                reader.readAsText(file);
+            }
+
+            function exportAnalysisReport() {
+                if (!currentAnalysis) {
+                    jsonToolsFeedback.showError('No analysis data to export');
+                    return;
+                }
+
+                const report = {
+                    timestamp: new Date().toISOString(),
+                    analysis: currentAnalysis,
+                    metadata: {
+                        tool: 'JSON Analyzer',
+                        version: '1.0',
+                        url: window.location.href
+                    }
+                };
+
+                const blob = new Blob([JSON.stringify(report, null, 2)], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `json-analysis-report-${new Date().toISOString().split('T')[0]}.json`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+
+                jsonToolsFeedback.showSuccess('Analysis report exported successfully');
+            }
+
+            // Helper functions for displaying analysis results
+            function updateQuickStatsDisplay(statistics) {
+                document.getElementById('quick-stats').innerHTML = `
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white">${statistics.totalKeys}</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Total Keys</div>
+                        </div>
+                        <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white">${statistics.maxDepth}</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Max Depth</div>
+                        </div>
+                        <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white">${statistics.totalValues}</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Total Values</div>
+                        </div>
+                        <div class="bg-slate-100 dark:bg-slate-700 rounded-lg p-3">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white">${statistics.uniqueKeysArray.length}</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Unique Keys</div>
+                        </div>
+                    </div>
+                    <div class="mt-4">
+                        <h4 class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Quick Insights</h4>
+                        <div class="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+                            <div>Average Depth: ${Math.round(statistics.avgDepth * 100) / 100}</div>
+                            <div>Data Size: ${formatBytes(statistics.totalSize)}</div>
+                            <div>Most Common Key: ${statistics.keyFrequencyObject ? Object.entries(statistics.keyFrequencyObject).sort((a, b) => b[1] - a[1])[0]?.[0] || 'N/A' : 'N/A'}</div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            function updateStructureAnalysis(structure) {
+                document.getElementById('structure-analysis').innerHTML = `
+                    <div class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-3">
+                                <div class="text-lg font-semibold text-slate-900 dark:text-white">${structure.rootType}</div>
+                                <div class="text-sm text-slate-600 dark:text-slate-400">Root Type</div>
+                            </div>
+                            <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-3">
+                                <div class="text-lg font-semibold text-slate-900 dark:text-white capitalize">${structure.complexity}</div>
+                                <div class="text-sm text-slate-600 dark:text-slate-400">Complexity</div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Array Patterns</h4>
+                            <div class="grid grid-cols-2 gap-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Homogeneous:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.arrayPatterns.homogeneous}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Heterogeneous:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.arrayPatterns.heterogeneous}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Nested:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.arrayPatterns.nested}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Empty:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.arrayPatterns.empty}</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Object Patterns</h4>
+                            <div class="grid grid-cols-2 gap-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Consistent:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.objectPatterns.consistent}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Inconsistent:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.objectPatterns.inconsistent}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Nested:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.objectPatterns.nested}</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Empty:</span>
+                                    <span class="text-slate-900 dark:text-white">${structure.objectPatterns.empty}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            function updateDataTypesChart(dataTypes) {
+                const ctx = document.getElementById('data-types-chart').getContext('2d');
+                
+                // Destroy existing chart if it exists
+                if (window.dataTypesChartInstance) {
+                    window.dataTypesChartInstance.destroy();
+                }
+
+                const chartData = dataTypes.distribution.filter(item => item.count > 0);
+                
+                window.dataTypesChartInstance = new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: chartData.map(item => item.type.charAt(0).toUpperCase() + item.type.slice(1)),
+                        datasets: [{
+                            data: chartData.map(item => item.count),
+                            backgroundColor: [
+                                '#3B82F6', '#10B981', '#F59E0B', '#EF4444', '#8B5CF6', '#06B6D4'
+                            ],
+                            borderWidth: 2,
+                            borderColor: '#ffffff'
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: {
+                                    padding: 20,
+                                    usePointStyle: true
+                                }
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(context) {
+                                        const item = chartData[context.dataIndex];
+                                        return `${context.label}: ${item.count} (${item.percentage}%)`;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            function updateInferredSchema(schema) {
+                document.getElementById('inferred-schema').textContent = JSON.stringify(schema, null, 2);
+                
+                // Add copy and download functionality
+                document.getElementById('copy-schema-btn').onclick = async function() {
+                    try {
+                        await navigator.clipboard.writeText(JSON.stringify(schema, null, 2));
+                        jsonToolsFeedback.showSuccess('Schema copied to clipboard');
+                    } catch (error) {
+                        jsonToolsFeedback.showError('Failed to copy schema');
+                    }
+                };
+
+                document.getElementById('download-schema-btn').onclick = function() {
+                    const blob = new Blob([JSON.stringify(schema, null, 2)], { type: 'application/json' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `json-schema-${new Date().toISOString().split('T')[0]}.json`;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                    jsonToolsFeedback.showSuccess('Schema downloaded successfully');
+                };
+            }
+
+            function updateDataQuality(quality) {
+                const getScoreColor = (score) => {
+                    if (score >= 90) return 'text-green-600 dark:text-green-400';
+                    if (score >= 70) return 'text-yellow-600 dark:text-yellow-400';
+                    return 'text-red-600 dark:text-red-400';
+                };
+
+                const getSeverityColor = (severity) => {
+                    switch (severity) {
+                        case 'error': return 'text-red-600 dark:text-red-400';
+                        case 'warning': return 'text-yellow-600 dark:text-yellow-400';
+                        case 'info': return 'text-blue-600 dark:text-blue-400';
+                        default: return 'text-slate-600 dark:text-slate-400';
+                    }
+                };
+
+                document.getElementById('data-quality').innerHTML = `
+                    <div class="mb-4">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-sm font-medium text-slate-700 dark:text-slate-300">Overall Quality Score</span>
+                            <span class="text-2xl font-bold ${getScoreColor(quality.score)}">${quality.score}/100</span>
+                        </div>
+                        <div class="w-full bg-slate-200 dark:bg-slate-700 rounded-full h-2">
+                            <div class="h-2 rounded-full transition-all duration-300 ${quality.score >= 90 ? 'bg-green-500' : quality.score >= 70 ? 'bg-yellow-500' : 'bg-red-500'}" 
+                                 style="width: ${quality.score}%"></div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div>
+                            <h4 class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Quality Metrics</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Consistency:</span>
+                                    <span class="font-medium text-slate-900 dark:text-white">${quality.consistency.score}/100</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Completeness:</span>
+                                    <span class="font-medium text-slate-900 dark:text-white">${quality.completeness.score}/100</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-600 dark:text-slate-400">Validity:</span>
+                                    <span class="font-medium text-slate-900 dark:text-white">${quality.validity.score}/100</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        ${quality.issues.length > 0 ? `
+                        <div>
+                            <h4 class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Issues Found</h4>
+                            <div class="space-y-2">
+                                ${quality.issues.map(issue => `
+                                    <div class="p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                                        <div class="flex items-start space-x-2">
+                                            <span class="text-xs px-2 py-1 rounded ${getSeverityColor(issue.severity)} bg-current bg-opacity-10 font-medium">${issue.severity.toUpperCase()}</span>
+                                            <div class="flex-1">
+                                                <p class="text-sm font-medium text-slate-900 dark:text-white">${issue.message}</p>
+                                                <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">${issue.impact}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                        ` : ''}
+
+                        ${quality.recommendations.length > 0 ? `
+                        <div>
+                            <h4 class="text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">Recommendations</h4>
+                            <ul class="space-y-1 text-sm text-slate-600 dark:text-slate-400">
+                                ${quality.recommendations.map(rec => `
+                                    <li class="flex items-start space-x-2">
+                                        <span class="text-green-500 mt-0.5">•</span>
+                                        <span>${rec}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                        ` : ''}
+                    </div>
+                `;
+            }
+
+            function updateVisualizationCharts(analysis) {
+                // Update depth distribution chart
+                const depthCtx = document.getElementById('depth-chart').getContext('2d');
+                if (window.depthChartInstance) {
+                    window.depthChartInstance.destroy();
+                }
+
+                window.depthChartInstance = new Chart(depthCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: analysis.visualization.depthChart.labels,
+                        datasets: [{
+                            label: 'Elements at Depth',
+                            data: analysis.visualization.depthChart.data,
+                            backgroundColor: '#3B82F6',
+                            borderColor: '#1D4ED8',
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    stepSize: 1
+                                }
+                            }
+                        }
+                    }
+                });
+
+                // Update keys frequency chart
+                const keysCtx = document.getElementById('keys-chart').getContext('2d');
+                if (window.keysChartInstance) {
+                    window.keysChartInstance.destroy();
+                }
+
+                window.keysChartInstance = new Chart(keysCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: analysis.visualization.keysChart.labels,
+                        datasets: [{
+                            label: 'Frequency',
+                            data: analysis.visualization.keysChart.data,
+                            backgroundColor: '#10B981',
+                            borderColor: '#059669',
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        indexAxis: 'y',
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                display: false
+                            }
+                        },
+                        scales: {
+                            x: {
+                                beginAtZero: true,
+                                ticks: {
+                                    stepSize: 1
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            function formatBytes(bytes) {
+                if (bytes === 0) return '0 bytes';
+                const k = 1024;
+                const sizes = ['bytes', 'KB', 'MB', 'GB'];
+                const i = Math.floor(Math.log(bytes) / Math.log(k));
+                return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + ' ' + sizes[i];
+            }
+        }
+    </script>
+</body>
+</html>

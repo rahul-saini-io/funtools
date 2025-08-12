@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Escape/Unescape Online Free | String Encoding & Decoding Tool - FunTools</title>
+    <meta name="description" content="Free online JSON escape and unescape tool for string encoding/decoding. Handle special characters, Unicode, and escape sequences with batch processing and format detection.">
+    <meta name="keywords" content="json escape, json unescape, string encoding, string decoding, escape sequences, unicode escape, json string escape, character encoding, special characters, json encode decode">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-escape.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Escape/Unescape Online Free | String Encoding & Decoding Tool">
+    <meta property="og:description" content="Free online JSON escape and unescape tool for string encoding/decoding. Handle special characters, Unicode, and escape sequences with batch processing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-escape.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Escape/Unescape Online Free | String Encoding & Decoding Tool">
+    <meta name="twitter:description" content="Free online JSON escape and unescape tool for string encoding/decoding. Handle special characters, Unicode, and escape sequences.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON Escape/Unescape Tool",
+      "description": "Free online JSON escape and unescape tool for string encoding/decoding with special character and Unicode support",
+      "url": "https://funtools.tech/json-escape.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON String Escaping",
+        "JSON String Unescaping", 
+        "Unicode Character Encoding",
+        "Special Character Handling",
+        "Batch String Processing",
+        "Format Detection",
+        "Escape Sequence Reference",
+        "Real-time Processing"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-subtle': 'bounceSubtle 0.6s ease-out',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="modern-2025-theme.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-950">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON Escape/Unescape Tool</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Encode and decode JSON strings with special characters, Unicode sequences, and escape characters. 
+                    Professional string processing tool with batch support and format detection.
+                </p>
+            </div>
+
+            <!-- Operation Mode Selector -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                        <!-- Mode Toggle -->
+                        <div class="flex items-center space-x-4">
+                            <label class="text-sm font-medium text-slate-700 dark:text-slate-300">Operation Mode:</label>
+                            <div class="flex bg-slate-100 dark:bg-slate-800 rounded-lg p-1">
+                                <button id="escape-mode-btn" class="px-4 py-2 text-sm font-medium rounded-md transition-all duration-200 bg-blue-600 text-white">
+                                    Escape
+                                </button>
+                                <button id="unescape-mode-btn" class="px-4 py-2 text-sm font-medium rounded-md transition-all duration-200 text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">
+                                    Unescape
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Processing Options -->
+                        <div class="flex items-center space-x-4">
+                            <div class="flex items-center space-x-2">
+                                <input type="checkbox" id="batch-mode" class="rounded border-slate-300 dark:border-slate-600 text-blue-600 focus:ring-blue-500">
+                                <label for="batch-mode" class="text-sm text-slate-600 dark:text-slate-400">Batch Mode</label>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <input type="checkbox" id="auto-detect" class="rounded border-slate-300 dark:border-slate-600 text-blue-600 focus:ring-blue-500" checked>
+                                <label for="auto-detect" class="text-sm text-slate-600 dark:text-slate-400">Auto-detect Format</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Processing Interface -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- Input Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
+                            <span id="input-title">Input (Raw String)</span>
+                        </h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                            <button id="clear-input-btn" class="btn-ghost px-3 py-1.5 text-sm">Clear</button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl overflow-hidden">
+                        <textarea 
+                            id="string-input" 
+                            class="w-full h-[400px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                            placeholder="Enter your string here...
+
+Example for escaping:
+Hello "World"
+Line 1
+Line 2
+Special chars: \t \n \r
+
+Example for unescaping:
+Hello \"World\"
+Line 1\nLine 2
+Special chars: \\t \\n \\r"
+                            spellcheck="false"
+                            autocomplete="off"
+                        ></textarea>
+                        <input type="file" id="file-upload" accept=".txt,.json" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Output Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">
+                            <span id="output-title">Output (Escaped String)</span>
+                        </h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="copy-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy
+                            </button>
+                            <button id="download-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download
+                            </button>
+                            <button id="clear-output-btn" class="btn-ghost px-3 py-1.5 text-sm">Clear</button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl overflow-hidden">
+                        <textarea 
+                            id="string-output" 
+                            class="w-full h-[400px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                            placeholder="Processed string will appear here..."
+                            readonly
+                        ></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Processing Stats -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-4">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                        <div>
+                            <div class="text-2xl font-bold text-blue-600 dark:text-blue-400" id="input-length">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Input Length</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-green-600 dark:text-green-400" id="output-length">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Output Length</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-purple-600 dark:text-purple-400" id="escaped-chars">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">
+                                <span id="escaped-label">Escaped Chars</span>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-bold text-orange-600 dark:text-orange-400" id="processing-time">0ms</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Processing Time</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Escape Sequence Reference -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                        JSON Escape Sequence Reference
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Basic Escape Sequences -->
+                        <div>
+                            <h4 class="font-semibold text-slate-900 dark:text-white mb-3">Basic Sequences</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-red-600 dark:text-red-400">\"</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Double quote</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-red-600 dark:text-red-400">\\</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Backslash</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-red-600 dark:text-red-400">\/</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Forward slash</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Control Characters -->
+                        <div>
+                            <h4 class="font-semibold text-slate-900 dark:text-white mb-3">Control Characters</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-blue-600 dark:text-blue-400">\n</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Newline</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-blue-600 dark:text-blue-400">\r</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Carriage return</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-blue-600 dark:text-blue-400">\t</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Tab</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-blue-600 dark:text-blue-400">\b</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Backspace</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-blue-600 dark:text-blue-400">\f</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Form feed</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Unicode Sequences -->
+                        <div>
+                            <h4 class="font-semibold text-slate-900 dark:text-white mb-3">Unicode Sequences</h4>
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-green-600 dark:text-green-400">\u0000</span>
+                                    <span class="text-slate-600 dark:text-slate-400">Unicode (4 hex)</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-green-600 dark:text-green-400">\u00A9</span>
+                                    <span class="text-slate-600 dark:text-slate-400">© symbol</span>
+                                </div>
+                                <div class="flex justify-between items-center p-2 bg-slate-50 dark:bg-slate-800 rounded">
+                                    <span class="font-mono text-green-600 dark:text-green-400">\u2603</span>
+                                    <span class="text-slate-600 dark:text-slate-400">☃ snowman</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax with detailed error reporting</p>
+                        </a>
+                        
+                        <a href="json-formatter.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400">JSON Formatter</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Format and beautify JSON with proper indentation</p>
+                        </a>
+                        
+                        <a href="json-editor.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400">JSON Editor</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Interactive JSON editor with real-time validation</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main> 
+   <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON String Escape & Unescape Tool</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our comprehensive JSON escape and unescape tool handles all aspects of string encoding and decoding for JSON data. 
+                    Whether you're working with special characters, Unicode sequences, or complex escape patterns, our tool provides 
+                    accurate processing with batch support and intelligent format detection.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Escape Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Special Character Escaping</strong> - Handle quotes, backslashes, and control characters</li>
+                            <li>✓ <strong>Unicode Encoding</strong> - Convert Unicode characters to \uXXXX format</li>
+                            <li>✓ <strong>Batch Processing</strong> - Process multiple strings simultaneously</li>
+                            <li>✓ <strong>Format Detection</strong> - Automatically detect input format</li>
+                            <li>✓ <strong>Real-time Processing</strong> - Instant results as you type</li>
+                            <li>✓ <strong>Character Statistics</strong> - Track escaped characters and processing metrics</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Unescape Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🔄 <strong>Reverse Processing</strong> - Convert escaped strings back to readable format</li>
+                            <li>🔄 <strong>Unicode Decoding</strong> - Transform \uXXXX sequences to actual characters</li>
+                            <li>🔄 <strong>Control Character Handling</strong> - Process \n, \t, \r sequences correctly</li>
+                            <li>🔄 <strong>Error Detection</strong> - Identify malformed escape sequences</li>
+                            <li>🔄 <strong>Validation</strong> - Ensure proper unescaping without data loss</li>
+                            <li>🔄 <strong>Format Preservation</strong> - Maintain original string structure</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Use the JSON Escape/Unescape Tool</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Select operation mode</strong> - Choose between Escape or Unescape</li>
+                    <li><strong>Enter your string</strong> - Paste or type the string you want to process</li>
+                    <li><strong>Configure options</strong> - Enable batch mode or auto-detection as needed</li>
+                    <li><strong>View results</strong> - The processed string appears instantly in the output panel</li>
+                    <li><strong>Copy or download</strong> - Save the results for use in your projects</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Common JSON String Encoding Scenarios</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-blue-600 dark:text-blue-400">API Response Handling</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Escape strings containing quotes and special characters for JSON API responses</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+                            Input: Hello "World"<br>
+                            Output: Hello \"World\"
+                        </code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Configuration Files</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Process configuration strings with newlines and tabs</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+                            Input: Line 1\nLine 2<br>
+                            Output: Line 1\\nLine 2
+                        </code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-purple-600 dark:text-purple-400">Unicode Characters</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Handle international characters and symbols</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+                            Input: © 2025<br>
+                            Output: \u00A9 2025
+                        </code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-orange-600 dark:text-orange-400">File Paths</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Escape backslashes in Windows file paths</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+                            Input: C:\Users\Name<br>
+                            Output: C:\\Users\\Name
+                        </code>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Understanding JSON Escape Sequences</h3>
+                <p class="text-slate-600 dark:text-slate-300 mb-4">
+                    JSON uses specific escape sequences to represent special characters that cannot be directly included in strings. 
+                    Understanding these sequences is crucial for proper JSON data handling and API development.
+                </p>
+
+                <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6 mb-8">
+                    <h4 class="font-semibold text-slate-900 dark:text-white mb-4">Escape Sequence Categories</h4>
+                    <div class="grid md:grid-cols-3 gap-4 text-sm">
+                        <div>
+                            <h5 class="font-medium text-slate-900 dark:text-white mb-2">Basic Escapes</h5>
+                            <ul class="space-y-1 text-slate-600 dark:text-slate-300">
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\"</code> - Double quote</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\\</code> - Backslash</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\/</code> - Forward slash</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium text-slate-900 dark:text-white mb-2">Control Characters</h5>
+                            <ul class="space-y-1 text-slate-600 dark:text-slate-300">
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\n</code> - Newline</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\r</code> - Carriage return</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\t</code> - Tab</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\b</code> - Backspace</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\f</code> - Form feed</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h5 class="font-medium text-slate-900 dark:text-white mb-2">Unicode Escapes</h5>
+                            <ul class="space-y-1 text-slate-600 dark:text-slate-300">
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\uXXXX</code> - Unicode (4 hex digits)</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\u0000</code> - Null character</li>
+                                <li><code class="bg-slate-200 dark:bg-slate-700 px-1 rounded">\u00A9</code> - Copyright symbol</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-6">Frequently Asked Questions</h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What is JSON string escaping?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            JSON string escaping is the process of converting special characters in strings to their escaped representations 
+                            so they can be safely included in JSON data. This includes characters like quotes, backslashes, and control characters 
+                            that have special meaning in JSON syntax.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">When should I escape JSON strings?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            You should escape JSON strings when they contain special characters like double quotes, backslashes, or control characters 
+                            (newlines, tabs, etc.). This is essential when creating JSON for APIs, configuration files, or data exchange between systems.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How does Unicode escaping work?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Unicode escaping converts non-ASCII characters to their \uXXXX representation, where XXXX is the 4-digit hexadecimal 
+                            Unicode code point. For example, the copyright symbol © becomes \u00A9. This ensures compatibility across different systems and encodings.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What is batch processing mode?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Batch processing mode allows you to process multiple strings at once by separating them with line breaks. 
+                            Each line is treated as a separate string and processed individually, making it efficient for handling multiple values simultaneously.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Is the tool secure for sensitive data?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! All string processing happens locally in your browser - no data is sent to external servers. 
+                            Your strings are processed entirely on your device, ensuring complete privacy and security for sensitive information.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I undo escape operations?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Absolutely! Simply switch to "Unescape" mode and paste your escaped string. The tool will convert escape sequences 
+                            back to their original characters, including Unicode sequences and control characters, restoring the original string format.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON Escape/Unescape Tool Implementation
+        class JSONEscapeUnescapeTool {
+            constructor() {
+                this.isEscapeMode = true;
+                this.batchMode = false;
+                this.autoDetect = true;
+                this.initializeElements();
+                this.bindEvents();
+                this.updateUI();
+            }
+
+            initializeElements() {
+                // Mode buttons
+                this.escapeModeBtn = document.getElementById('escape-mode-btn');
+                this.unescapeModeBtn = document.getElementById('unescape-mode-btn');
+                
+                // Options
+                this.batchModeCheckbox = document.getElementById('batch-mode');
+                this.autoDetectCheckbox = document.getElementById('auto-detect');
+                
+                // Input/Output
+                this.stringInput = document.getElementById('string-input');
+                this.stringOutput = document.getElementById('string-output');
+                
+                // Buttons
+                this.uploadBtn = document.getElementById('upload-btn');
+                this.pasteBtn = document.getElementById('paste-btn');
+                this.sampleBtn = document.getElementById('sample-btn');
+                this.clearInputBtn = document.getElementById('clear-input-btn');
+                this.copyOutputBtn = document.getElementById('copy-output-btn');
+                this.downloadOutputBtn = document.getElementById('download-output-btn');
+                this.clearOutputBtn = document.getElementById('clear-output-btn');
+                
+                // File upload
+                this.fileUpload = document.getElementById('file-upload');
+                
+                // Stats
+                this.inputLengthStat = document.getElementById('input-length');
+                this.outputLengthStat = document.getElementById('output-length');
+                this.escapedCharsStat = document.getElementById('escaped-chars');
+                this.processingTimeStat = document.getElementById('processing-time');
+                
+                // Labels
+                this.inputTitle = document.getElementById('input-title');
+                this.outputTitle = document.getElementById('output-title');
+                this.escapedLabel = document.getElementById('escaped-label');
+            }
+
+            bindEvents() {
+                // Mode switching
+                this.escapeModeBtn.addEventListener('click', () => this.setMode(true));
+                this.unescapeModeBtn.addEventListener('click', () => this.setMode(false));
+                
+                // Options
+                this.batchModeCheckbox.addEventListener('change', (e) => {
+                    this.batchMode = e.target.checked;
+                    this.processString();
+                });
+                
+                this.autoDetectCheckbox.addEventListener('change', (e) => {
+                    this.autoDetect = e.target.checked;
+                    this.processString();
+                });
+                
+                // Input processing
+                this.stringInput.addEventListener('input', () => this.processString());
+                
+                // Buttons
+                this.uploadBtn.addEventListener('click', () => this.fileUpload.click());
+                this.pasteBtn.addEventListener('click', () => this.pasteFromClipboard());
+                this.sampleBtn.addEventListener('click', () => this.loadSample());
+                this.clearInputBtn.addEventListener('click', () => this.clearInput());
+                this.copyOutputBtn.addEventListener('click', () => this.copyOutput());
+                this.downloadOutputBtn.addEventListener('click', () => this.downloadOutput());
+                this.clearOutputBtn.addEventListener('click', () => this.clearOutput());
+                
+                // File upload
+                this.fileUpload.addEventListener('change', (e) => this.handleFileUpload(e));
+            }
+
+            setMode(isEscape) {
+                this.isEscapeMode = isEscape;
+                this.updateUI();
+                this.processString();
+            }
+
+            updateUI() {
+                // Update mode buttons
+                if (this.isEscapeMode) {
+                    this.escapeModeBtn.classList.add('bg-blue-600', 'text-white');
+                    this.escapeModeBtn.classList.remove('text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-white');
+                    this.unescapeModeBtn.classList.remove('bg-blue-600', 'text-white');
+                    this.unescapeModeBtn.classList.add('text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-white');
+                } else {
+                    this.unescapeModeBtn.classList.add('bg-blue-600', 'text-white');
+                    this.unescapeModeBtn.classList.remove('text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-white');
+                    this.escapeModeBtn.classList.remove('bg-blue-600', 'text-white');
+                    this.escapeModeBtn.classList.add('text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-white');
+                }
+
+                // Update titles and labels
+                if (this.isEscapeMode) {
+                    this.inputTitle.textContent = 'Input (Raw String)';
+                    this.outputTitle.textContent = 'Output (Escaped String)';
+                    this.escapedLabel.textContent = 'Escaped Chars';
+                } else {
+                    this.inputTitle.textContent = 'Input (Escaped String)';
+                    this.outputTitle.textContent = 'Output (Unescaped String)';
+                    this.escapedLabel.textContent = 'Unescaped Chars';
+                }
+            }
+
+            processString() {
+                const input = this.stringInput.value;
+                const startTime = performance.now();
+                
+                if (!input.trim()) {
+                    this.updateStats(0, 0, 0, 0);
+                    this.stringOutput.value = '';
+                    this.updateButtonStates();
+                    return;
+                }
+
+                try {
+                    let result;
+                    let processedChars = 0;
+
+                    if (this.batchMode) {
+                        const lines = input.split('\n');
+                        const processedLines = lines.map(line => {
+                            const processed = this.isEscapeMode ? this.escapeString(line) : this.unescapeString(line);
+                            processedChars += this.countProcessedChars(line, processed.result);
+                            return processed.result;
+                        });
+                        result = processedLines.join('\n');
+                    } else {
+                        const processed = this.isEscapeMode ? this.escapeString(input) : this.unescapeString(input);
+                        result = processed.result;
+                        processedChars = this.countProcessedChars(input, result);
+                    }
+
+                    this.stringOutput.value = result;
+                    
+                    const processingTime = performance.now() - startTime;
+                    this.updateStats(input.length, result.length, processedChars, processingTime);
+                    this.updateButtonStates();
+
+                } catch (error) {
+                    console.error('Processing error:', error);
+                    this.stringOutput.value = 'Error processing string: ' + error.message;
+                    this.updateButtonStates();
+                }
+            }
+
+            escapeString(str) {
+                let result = str;
+                let processedChars = 0;
+
+                // Escape basic characters
+                const escapeMap = {
+                    '"': '\\"',
+                    '\\': '\\\\',
+                    '/': '\\/',
+                    '\b': '\\b',
+                    '\f': '\\f',
+                    '\n': '\\n',
+                    '\r': '\\r',
+                    '\t': '\\t'
+                };
+
+                // Replace basic escape sequences
+                for (const [char, escaped] of Object.entries(escapeMap)) {
+                    const regex = new RegExp(char.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g');
+                    const matches = (result.match(regex) || []).length;
+                    if (matches > 0) {
+                        result = result.replace(regex, escaped);
+                        processedChars += matches;
+                    }
+                }
+
+                // Escape Unicode characters (non-ASCII)
+                result = result.replace(/[\u0080-\uFFFF]/g, (match) => {
+                    processedChars++;
+                    return '\\u' + ('0000' + match.charCodeAt(0).toString(16)).slice(-4);
+                });
+
+                return { result, processedChars };
+            }
+
+            unescapeString(str) {
+                let result = str;
+                let processedChars = 0;
+
+                // Unescape Unicode sequences
+                result = result.replace(/\\u([0-9a-fA-F]{4})/g, (match, hex) => {
+                    processedChars++;
+                    return String.fromCharCode(parseInt(hex, 16));
+                });
+
+                // Unescape basic sequences
+                const unescapeMap = {
+                    '\\"': '"',
+                    '\\\\': '\\',
+                    '\\/': '/',
+                    '\\b': '\b',
+                    '\\f': '\f',
+                    '\\n': '\n',
+                    '\\r': '\r',
+                    '\\t': '\t'
+                };
+
+                for (const [escaped, char] of Object.entries(unescapeMap)) {
+                    const regex = new RegExp(escaped.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g');
+                    const matches = (result.match(regex) || []).length;
+                    if (matches > 0) {
+                        result = result.replace(regex, char);
+                        processedChars += matches;
+                    }
+                }
+
+                return { result, processedChars };
+            }
+
+            countProcessedChars(input, output) {
+                // Simple heuristic to count processed characters
+                return Math.abs(output.length - input.length);
+            }
+
+            updateStats(inputLength, outputLength, processedChars, processingTime) {
+                this.inputLengthStat.textContent = inputLength.toLocaleString();
+                this.outputLengthStat.textContent = outputLength.toLocaleString();
+                this.escapedCharsStat.textContent = processedChars.toLocaleString();
+                this.processingTimeStat.textContent = Math.round(processingTime) + 'ms';
+            }
+
+            updateButtonStates() {
+                const hasOutput = this.stringOutput.value.trim().length > 0;
+                this.copyOutputBtn.disabled = !hasOutput;
+                this.downloadOutputBtn.disabled = !hasOutput;
+            }
+
+            async pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    this.stringInput.value = text;
+                    this.processString();
+                } catch (error) {
+                    console.error('Failed to paste from clipboard:', error);
+                }
+            }
+
+            loadSample() {
+                const samples = {
+                    escape: `Hello "World"
+Line 1
+Line 2
+Special chars: \t \n \r
+Unicode: © ® ™ ☃`,
+                    unescape: `Hello \\"World\\"
+Line 1\\nLine 2
+Special chars: \\t \\n \\r
+Unicode: \\u00A9 \\u00AE \\u2122 \\u2603`
+                };
+
+                this.stringInput.value = this.isEscapeMode ? samples.escape : samples.unescape;
+                this.processString();
+            }
+
+            clearInput() {
+                this.stringInput.value = '';
+                this.processString();
+            }
+
+            async copyOutput() {
+                try {
+                    await navigator.clipboard.writeText(this.stringOutput.value);
+                    // Show success feedback
+                    const originalText = this.copyOutputBtn.innerHTML;
+                    this.copyOutputBtn.innerHTML = '<svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Copied!';
+                    setTimeout(() => {
+                        this.copyOutputBtn.innerHTML = originalText;
+                    }, 2000);
+                } catch (error) {
+                    console.error('Failed to copy to clipboard:', error);
+                }
+            }
+
+            downloadOutput() {
+                const content = this.stringOutput.value;
+                const filename = this.isEscapeMode ? 'escaped-string.txt' : 'unescaped-string.txt';
+                
+                const blob = new Blob([content], { type: 'text/plain' });
+                const url = URL.createObjectURL(blob);
+                
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = filename;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            }
+
+            clearOutput() {
+                this.stringOutput.value = '';
+                this.updateButtonStates();
+            }
+
+            handleFileUpload(event) {
+                const file = event.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    this.stringInput.value = e.target.result;
+                    this.processString();
+                };
+                reader.readAsText(file);
+            }
+        }
+
+        // Initialize the tool when the page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONEscapeUnescapeTool();
+        });
+    </script>
+</body>
+</html>

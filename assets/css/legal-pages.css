@@ -1,0 +1,290 @@
+/* Legal Pages Styling Updates */
+/* This file provides additional styling for legal pages to ensure consistency with the design system */
+
+/* Update all slate colors to use design system colors */
+.text-slate-900,
+.dark .text-slate-900 {
+    color: var(--gray-900) !important;
+}
+
+.text-slate-800,
+.dark .text-slate-800 {
+    color: var(--gray-800) !important;
+}
+
+.text-slate-700,
+.dark .text-slate-700 {
+    color: var(--gray-700) !important;
+}
+
+.text-slate-600,
+.dark .text-slate-600 {
+    color: var(--gray-600) !important;
+}
+
+.text-slate-500,
+.dark .text-slate-500 {
+    color: var(--gray-500) !important;
+}
+
+.text-slate-400,
+.dark .text-slate-400 {
+    color: var(--gray-400) !important;
+}
+
+.text-slate-300,
+.dark .text-slate-300 {
+    color: var(--gray-300) !important;
+}
+
+/* Update background colors */
+.bg-slate-50,
+.dark .bg-slate-50 {
+    background-color: var(--gray-50) !important;
+}
+
+.bg-slate-100,
+.dark .bg-slate-100 {
+    background-color: var(--gray-100) !important;
+}
+
+.bg-slate-700\/50,
+.dark .bg-slate-700\/50 {
+    background-color: rgba(55, 65, 81, 0.5) !important;
+}
+
+/* Update border colors */
+.border-slate-200,
+.dark .border-slate-200 {
+    border-color: var(--gray-200) !important;
+}
+
+.border-slate-300,
+.dark .border-slate-300 {
+    border-color: var(--gray-300) !important;
+}
+
+.border-slate-600,
+.dark .border-slate-600 {
+    border-color: var(--gray-600) !important;
+}
+
+.border-slate-700,
+.dark .border-slate-700 {
+    border-color: var(--gray-700) !important;
+}
+
+/* Update blue colors to use primary colors */
+.text-blue-600,
+.dark .text-blue-400 {
+    color: var(--primary-600) !important;
+}
+
+.text-blue-400,
+.dark .text-blue-400 {
+    color: var(--primary-400) !important;
+}
+
+.text-blue-100,
+.dark .text-blue-100 {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.bg-blue-100,
+.dark .bg-blue-900\/30 {
+    background-color: var(--primary-100) !important;
+}
+
+.bg-blue-50,
+.dark .bg-blue-900\/30 {
+    background-color: var(--primary-50) !important;
+}
+
+/* Update green colors to use success colors */
+.text-green-600,
+.dark .text-green-400 {
+    color: var(--success) !important;
+}
+
+.text-green-800,
+.dark .text-green-200 {
+    color: var(--success-dark) !important;
+}
+
+.text-green-700,
+.dark .text-green-300 {
+    color: var(--success) !important;
+}
+
+.bg-green-100,
+.dark .bg-green-900\/30 {
+    background-color: var(--success-light) !important;
+}
+
+.bg-green-50,
+.dark .bg-green-900\/20 {
+    background-color: var(--success-light) !important;
+}
+
+.border-green-200,
+.dark .border-green-800 {
+    border-color: var(--success) !important;
+}
+
+/* Update red colors to use error colors */
+.text-red-600,
+.dark .text-red-400 {
+    color: var(--error) !important;
+}
+
+.text-red-800,
+.dark .text-red-200 {
+    color: var(--error-dark) !important;
+}
+
+.text-red-700,
+.dark .text-red-300 {
+    color: var(--error) !important;
+}
+
+.bg-red-100,
+.dark .bg-red-900\/30 {
+    background-color: var(--error-light) !important;
+}
+
+.bg-red-50,
+.dark .bg-red-900\/20 {
+    background-color: var(--error-light) !important;
+}
+
+.border-red-200,
+.dark .border-red-800 {
+    border-color: var(--error) !important;
+}
+
+/* Update amber/yellow colors to use warning colors */
+.text-amber-600,
+.dark .text-amber-400 {
+    color: var(--warning) !important;
+}
+
+.text-amber-800,
+.dark .text-amber-200 {
+    color: var(--warning-dark) !important;
+}
+
+.text-amber-700,
+.dark .text-amber-300 {
+    color: var(--warning) !important;
+}
+
+.bg-amber-100,
+.dark .bg-amber-900\/30 {
+    background-color: var(--warning-light) !important;
+}
+
+.bg-amber-50,
+.dark .bg-amber-900\/20 {
+    background-color: var(--warning-light) !important;
+}
+
+.border-amber-200,
+.dark .border-amber-800 {
+    border-color: var(--warning) !important;
+}
+
+/* Special highlight boxes */
+.bg-gradient-to-r.from-blue-50.to-indigo-50,
+.dark .from-blue-900\/20.dark .to-indigo-900\/20 {
+    background: linear-gradient(135deg, var(--primary-50), var(--primary-100)) !important;
+}
+
+.bg-gradient-to-r.from-red-50.to-orange-50,
+.dark .from-red-900\/20.dark .to-orange-900\/20 {
+    background: linear-gradient(135deg, var(--error-light), var(--warning-light)) !important;
+}
+
+/* Contact information boxes */
+.bg-slate-50.dark\:bg-slate-700\/50 {
+    background-color: var(--gray-50) !important;
+}
+
+/* Ensure proper spacing and typography */
+section {
+    margin-bottom: var(--space-8);
+}
+
+section h2 {
+    color: var(--gray-900);
+    font-weight: var(--font-bold);
+    margin-bottom: var(--space-4);
+}
+
+section h3 {
+    color: var(--gray-900);
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--space-3);
+}
+
+section p {
+    color: var(--gray-700);
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-4);
+}
+
+section ul {
+    color: var(--gray-700);
+    margin-bottom: var(--space-4);
+}
+
+section ul li {
+    margin-bottom: var(--space-2);
+}
+
+/* Links */
+a {
+    color: var(--primary-600);
+    transition: color var(--transition-base);
+}
+
+a:hover {
+    color: var(--primary-700);
+}
+
+/* Special notice boxes */
+.bg-green-50.dark\:bg-green-900\/20 {
+    background-color: var(--success-light) !important;
+    border: 1px solid var(--success) !important;
+    border-radius: var(--radius-lg) !important;
+    padding: var(--space-4) !important;
+}
+
+.bg-blue-50.dark\:bg-blue-900\/20 {
+    background-color: var(--info-light) !important;
+    border: 1px solid var(--info) !important;
+    border-radius: var(--radius-lg) !important;
+    padding: var(--space-4) !important;
+}
+
+.bg-amber-50.dark\:bg-amber-900\/20 {
+    background-color: var(--warning-light) !important;
+    border: 1px solid var(--warning) !important;
+    border-radius: var(--radius-lg) !important;
+    padding: var(--space-4) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding-left: var(--space-4);
+        padding-right: var(--space-4);
+    }
+    
+    h1 {
+        font-size: var(--text-3xl);
+    }
+    
+    .text-xl {
+        font-size: var(--text-lg);
+    }
+}

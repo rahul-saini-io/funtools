@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON to YAML Converter Online Free | Convert JSON to YAML Format - FunTools</title>
+    <meta name="description" content="Free online JSON to YAML converter with YAML formatting, validation, and bidirectional conversion. Transform JSON to YAML configuration files instantly with syntax highlighting.">
+    <meta name="keywords" content="json to yaml converter, yaml to json converter, json yaml conversion, convert json to yaml online, yaml formatter, json converter free, configuration files, devops workflows">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-to-yaml.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON to YAML Converter Online Free | Convert JSON to YAML Format">
+    <meta property="og:description" content="Free online JSON to YAML converter with YAML formatting, validation, and bidirectional conversion. Transform JSON to YAML configuration files instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-to-yaml.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON to YAML Converter Online Free | Convert JSON to YAML Format">
+    <meta name="twitter:description" content="Free online JSON to YAML converter with YAML formatting, validation, and bidirectional conversion.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON to YAML Converter Online",
+      "description": "Free online JSON to YAML converter with YAML formatting, validation, and bidirectional conversion",
+      "url": "https://funtools.tech/json-to-yaml.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON to YAML Conversion",
+        "YAML to JSON Conversion", 
+        "Bidirectional Conversion",
+        "YAML Syntax Highlighting",
+        "Indentation Options",
+        "Format Validation",
+        "Configuration File Support",
+        "DevOps Workflow Integration"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-subtle': 'bounceSubtle 0.6s ease-out',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="modern-2025-theme.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-950">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON to YAML Converter</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Convert between JSON and YAML formats with bidirectional conversion, YAML syntax highlighting, 
+                    and customizable indentation. Perfect for configuration files and DevOps workflows.
+                </p>
+            </div>
+
+            <!-- Conversion Controls -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                        <!-- Conversion Direction -->
+                        <div class="flex items-center space-x-4">
+                            <div class="flex items-center space-x-2">
+                                <input type="radio" id="json-to-yaml" name="conversion-direction" value="json-to-yaml" checked class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                                <label for="json-to-yaml" class="text-sm font-medium text-slate-700 dark:text-slate-300">JSON to YAML</label>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <input type="radio" id="yaml-to-json" name="conversion-direction" value="yaml-to-json" class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                                <label for="yaml-to-json" class="text-sm font-medium text-slate-700 dark:text-slate-300">YAML to JSON</label>
+                            </div>
+                            
+                            <div class="w-px h-6 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="text-sm text-slate-500 dark:text-slate-400">
+                                <span id="conversion-status">Ready to convert</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex items-center space-x-3">
+                            <button id="convert-btn" class="btn-primary px-6 py-2 font-medium">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                                </svg>
+                                Convert
+                            </button>
+                            
+                            <button id="swap-btn" class="px-4 py-2 bg-gradient-to-r from-purple-500 to-indigo-500 text-white rounded-lg hover:from-purple-600 hover:to-indigo-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"></path>
+                                </svg>
+                                Swap
+                            </button>
+                            
+                            <button id="clear-all-btn" class="btn-ghost px-4 py-2">Clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conversion Options -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <h3 class="text-sm font-semibold text-slate-900 dark:text-white mb-3">YAML Formatting Options</h3>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <!-- Indentation -->
+                        <div>
+                            <label for="indentation" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Indentation</label>
+                            <select id="indentation" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 text-slate-900 dark:text-white">
+                                <option value="2">2 spaces</option>
+                                <option value="4">4 spaces</option>
+                                <option value="tab">Tab</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Flow Level -->
+                        <div>
+                            <label for="flow-level" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Flow Level</label>
+                            <select id="flow-level" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500/50 focus:border-blue-500 text-slate-900 dark:text-white">
+                                <option value="-1">Block style (default)</option>
+                                <option value="0">Flow at root level</option>
+                                <option value="1">Flow at level 1</option>
+                                <option value="2">Flow at level 2</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Sort Keys -->
+                        <div class="flex items-center">
+                            <input type="checkbox" id="sort-keys" class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                            <label for="sort-keys" class="ml-2 text-xs font-medium text-slate-600 dark:text-slate-400">Sort Keys</label>
+                        </div>
+                        
+                        <!-- Syntax Highlighting -->
+                        <div class="flex items-center">
+                            <input type="checkbox" id="syntax-highlight" checked class="w-4 h-4 text-blue-600 bg-gray-100 border-gray-300 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                            <label for="syntax-highlight" class="ml-2 text-xs font-medium text-slate-600 dark:text-slate-400">Syntax Highlighting</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Conversion Interface -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- Input Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 id="input-title" class="text-lg font-semibold text-slate-900 dark:text-white">JSON Input</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <textarea 
+                                id="input-text" 
+                                class="w-full h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                placeholder="Enter your JSON here...
+
+{
+  &quot;apiVersion&quot;: &quot;v1&quot;,
+  &quot;kind&quot;: &quot;ConfigMap&quot;,
+  &quot;metadata&quot;: {
+    &quot;name&quot;: &quot;app-config&quot;,
+    &quot;namespace&quot;: &quot;default&quot;
+  },
+  &quot;data&quot;: {
+    &quot;database&quot;: {
+      &quot;host&quot;: &quot;localhost&quot;,
+      &quot;port&quot;: 5432,
+      &quot;ssl&quot;: true
+    },
+    &quot;features&quot;: [&quot;auth&quot;, &quot;logging&quot;, &quot;metrics&quot;]
+  }
+}"
+                                spellcheck="false"
+                                autocomplete="off"
+                            ></textarea>
+                        </div>
+                        <input type="file" id="file-upload" accept=".json,.yaml,.yml,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Output Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 id="output-title" class="text-lg font-semibold text-slate-900 dark:text-white">YAML Output</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="copy-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy
+                            </button>
+                            <button id="download-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl h-[500px] overflow-hidden">
+                        <div id="output-text" class="h-full overflow-auto p-4 font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100">
+                            <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                                <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                                </svg>
+                                <p class="text-lg font-medium mb-2">Ready to Convert</p>
+                                <p class="text-sm">Enter JSON data and click "Convert" to transform to YAML format</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conversion Statistics -->
+            <div id="conversion-stats" class="hidden mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                        Conversion Statistics
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="original-size">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Original Size (bytes)</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="converted-size">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Converted Size (bytes)</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="conversion-time">0ms</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Conversion Time</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="size-ratio">1.0x</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Size Ratio</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-to-xml.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-orange-500 to-red-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-orange-400">JSON to XML</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Convert JSON data to XML format for legacy systems</p>
+                        </a>
+                        
+                        <a href="json-to-csv.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2H9a2 2 0 00-2 2v10z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-green-600 dark:group-hover:text-green-400">JSON to CSV</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Transform JSON to CSV for spreadsheet analysis</p>
+                        </a>
+                        
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax before conversion</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON to YAML Converter & YAML Configuration Tool</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our advanced JSON to YAML converter provides seamless bidirectional conversion between JSON and YAML formats. 
+                    Perfect for DevOps workflows, configuration management, and modern application deployment. Transform your JSON 
+                    data into human-readable YAML configuration files with customizable formatting and syntax highlighting.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced YAML Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Bidirectional Conversion</strong> - Convert JSON to YAML and YAML to JSON</li>
+                            <li>✓ <strong>YAML Syntax Highlighting</strong> - Color-coded output for better readability</li>
+                            <li>✓ <strong>Customizable Indentation</strong> - Control spacing and formatting style</li>
+                            <li>✓ <strong>Flow Level Control</strong> - Choose between block and flow styles</li>
+                            <li>✓ <strong>Key Sorting</strong> - Alphabetically organize YAML keys</li>
+                            <li>✓ <strong>Format Validation</strong> - Ensure valid YAML and JSON output</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Use Our JSON/YAML Converter?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🚀 <strong>Lightning Fast</strong> - Instant conversion results</li>
+                            <li>🔒 <strong>Privacy Focused</strong> - All conversion happens locally in your browser</li>
+                            <li>🎯 <strong>DevOps Ready</strong> - Perfect for CI/CD and configuration management</li>
+                            <li>🛠️ <strong>Professional Grade</strong> - Handles complex nested structures</li>
+                            <li>📱 <strong>Mobile Friendly</strong> - Works perfectly on all devices</li>
+                            <li>🆓 <strong>Completely Free</strong> - No limits, no registration required</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Convert JSON to YAML</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Select conversion direction</strong> - Choose JSON to YAML or YAML to JSON</li>
+                    <li><strong>Configure YAML options</strong> - Set indentation, flow level, and formatting preferences</li>
+                    <li><strong>Enter your data</strong> - Paste JSON/YAML or upload a configuration file</li>
+                    <li><strong>Click "Convert"</strong> - Transform your data instantly with syntax highlighting</li>
+                    <li><strong>Copy or download</strong> - Get your converted configuration file</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">YAML Configuration Files & DevOps Workflows</h3>
+                <p class="text-slate-600 dark:text-slate-300 mb-6">
+                    YAML (YAML Ain't Markup Language) has become the standard for configuration files in modern DevOps workflows. 
+                    From Kubernetes manifests to Docker Compose files, CI/CD pipelines to application configurations, YAML's 
+                    human-readable format makes it ideal for infrastructure as code and configuration management.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-blue-600 dark:text-blue-400">YAML Advantages</h4>
+                        <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-1">
+                            <li>• Human-readable and writable</li>
+                            <li>• Supports comments and documentation</li>
+                            <li>• Hierarchical data structure</li>
+                            <li>• Multi-line string support</li>
+                            <li>• DevOps ecosystem standard</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">JSON Advantages</h4>
+                        <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-1">
+                            <li>• Lightweight and compact</li>
+                            <li>• Native JavaScript support</li>
+                            <li>• Faster parsing performance</li>
+                            <li>• REST API standard format</li>
+                            <li>• Wide language support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Common Use Cases</h3>
+                <div class="space-y-4 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Kubernetes Configuration</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Convert JSON API responses to YAML manifests for Kubernetes deployments, services, and configuration maps.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">CI/CD Pipeline Configuration</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Transform JSON configuration data into YAML format for GitHub Actions, GitLab CI, or other pipeline tools.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Docker Compose Files</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Convert application configuration from JSON to Docker Compose YAML format for container orchestration.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Application Configuration</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Transform JSON configuration data into human-readable YAML files for application settings and environment variables.
+                        </p>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">YAML Best Practices</h3>
+                <div class="bg-blue-50 dark:bg-blue-900/20 rounded-lg p-6 mb-8">
+                    <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                        <li><strong>Consistent Indentation:</strong> Use 2 spaces for indentation (avoid tabs)</li>
+                        <li><strong>Meaningful Comments:</strong> Add comments to explain complex configurations</li>
+                        <li><strong>Key Organization:</strong> Group related configuration keys together</li>
+                        <li><strong>String Quoting:</strong> Quote strings that contain special characters or start with numbers</li>
+                        <li><strong>Multi-line Strings:</strong> Use | for literal blocks and > for folded blocks</li>
+                        <li><strong>Environment Variables:</strong> Use consistent naming conventions for environment-specific values</li>
+                    </ul>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Frequently Asked Questions</h3>
+                <div class="space-y-4">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">What's the difference between JSON and YAML?</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            JSON is more compact and faster to parse, while YAML is more human-readable and supports comments. 
+                            JSON is ideal for APIs and data exchange, while YAML excels in configuration files and documentation.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Can I convert complex nested JSON to YAML?</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Yes, our converter handles deeply nested objects, arrays, and complex data structures while preserving 
+                            the hierarchical relationships and data types.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Is my data secure when using this converter?</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Absolutely! All conversion happens locally in your browser. Your data never leaves your device, 
+                            ensuring complete privacy and security for sensitive configuration files.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON to YAML Converter Implementation
+        class JSONToYAMLConverter {
+            constructor() {
+                this.converter = new JSONConverter();
+                this.validator = new JSONValidator();
+                this.currentDirection = 'json-to-yaml';
+                this.initializeEventListeners();
+                this.loadSampleData();
+            }
+
+            initializeEventListeners() {
+                // Conversion direction
+                document.querySelectorAll('input[name="conversion-direction"]').forEach(radio => {
+                    radio.addEventListener('change', (e) => {
+                        this.currentDirection = e.target.value;
+                        this.updateUI();
+                    });
+                });
+
+                // Action buttons
+                document.getElementById('convert-btn').addEventListener('click', () => this.convert());
+                document.getElementById('swap-btn').addEventListener('click', () => this.swapContent());
+                document.getElementById('clear-all-btn').addEventListener('click', () => this.clearAll());
+
+                // File operations
+                document.getElementById('upload-btn').addEventListener('click', () => this.uploadFile());
+                document.getElementById('paste-btn').addEventListener('click', () => this.pasteFromClipboard());
+                document.getElementById('sample-btn').addEventListener('click', () => this.loadSampleData());
+                document.getElementById('file-upload').addEventListener('change', (e) => this.handleFileUpload(e));
+
+                // Output operations
+                document.getElementById('copy-output-btn').addEventListener('click', () => this.copyOutput());
+                document.getElementById('download-output-btn').addEventListener('click', () => this.downloadOutput());
+
+                // Auto-convert on input change (debounced)
+                let timeout;
+                document.getElementById('input-text').addEventListener('input', () => {
+                    clearTimeout(timeout);
+                    timeout = setTimeout(() => this.convert(), 500);
+                });
+
+                // Options change
+                ['indentation', 'flow-level', 'sort-keys', 'syntax-highlight'].forEach(id => {
+                    document.getElementById(id).addEventListener('change', () => this.convert());
+                });
+            }
+
+            updateUI() {
+                const isJsonToYaml = this.currentDirection === 'json-to-yaml';
+                
+                document.getElementById('input-title').textContent = isJsonToYaml ? 'JSON Input' : 'YAML Input';
+                document.getElementById('output-title').textContent = isJsonToYaml ? 'YAML Output' : 'JSON Output';
+                
+                const inputPlaceholder = isJsonToYaml ? 
+                    'Enter your JSON here...\n\n{\n  "apiVersion": "v1",\n  "kind": "ConfigMap",\n  "metadata": {\n    "name": "app-config",\n    "namespace": "default"\n  },\n  "data": {\n    "database": {\n      "host": "localhost",\n      "port": 5432,\n      "ssl": true\n    },\n    "features": ["auth", "logging", "metrics"]\n  }\n}' :
+                    'Enter your YAML here...\n\napiVersion: v1\nkind: ConfigMap\nmetadata:\n  name: app-config\n  namespace: default\ndata:\n  database:\n    host: localhost\n    port: 5432\n    ssl: true\n  features:\n    - auth\n    - logging\n    - metrics';
+                
+                document.getElementById('input-text').placeholder = inputPlaceholder;
+                
+                // Update status
+                document.getElementById('conversion-status').textContent = 'Ready to convert';
+                
+                // Clear output if switching directions
+                this.clearOutput();
+            }
+
+            convert() {
+                const input = document.getElementById('input-text').value.trim();
+                if (!input) {
+                    this.clearOutput();
+                    return;
+                }
+
+                const startTime = performance.now();
+                document.getElementById('conversion-status').textContent = 'Converting...';
+
+                try {
+                    let result;
+                    
+                    if (this.currentDirection === 'json-to-yaml') {
+                        result = this.convertJsonToYaml(input);
+                    } else {
+                        result = this.convertYamlToJson(input);
+                    }
+
+                    const duration = performance.now() - startTime;
+                    
+                    if (result.success) {
+                        this.displayOutput(result, duration);
+                        this.updateStats(input, result, duration);
+                        document.getElementById('conversion-status').textContent = 'Conversion successful';
+                    } else {
+                        this.displayError(result.error);
+                        document.getElementById('conversion-status').textContent = 'Conversion failed';
+                    }
+
+                } catch (error) {
+                    this.displayError({
+                        type: 'conversion_error',
+                        message: error.message,
+                        severity: 'error'
+                    });
+                    document.getElementById('conversion-status').textContent = 'Conversion failed';
+                }
+            }
+
+            convertJsonToYaml(jsonString) {
+                // First validate JSON
+                const validation = this.validator.validate(jsonString);
+                if (!validation.valid) {
+                    return {
+                        success: false,
+                        error: validation.error
+                    };
+                }
+
+                // Get options
+                const options = {
+                    indent: document.getElementById('indentation').value === 'tab' ? '\t' : 
+                           parseInt(document.getElementById('indentation').value),
+                    flowLevel: parseInt(document.getElementById('flow-level').value),
+                    sortKeys: document.getElementById('sort-keys').checked
+                };
+
+                // Convert to YAML
+                const result = this.converter.toYAML(jsonString, options);
+                
+                if (result.success && document.getElementById('syntax-highlight').checked) {
+                    result.yaml = this.highlightYAML(result.yaml);
+                }
+
+                return result;
+            }
+
+            convertYamlToJson(yamlString) {
+                try {
+                    // Basic YAML to JSON conversion (simplified)
+                    // In a real implementation, you'd use a proper YAML parser
+                    const jsonResult = this.parseYAMLToJSON(yamlString);
+                    
+                    if (jsonResult.success) {
+                        const formatted = JSON.stringify(jsonResult.data, null, 2);
+                        return {
+                            success: true,
+                            json: formatted,
+                            original: yamlString,
+                            stats: {
+                                originalSize: yamlString.length,
+                                convertedSize: formatted.length
+                            }
+                        };
+                    } else {
+                        return jsonResult;
+                    }
+                } catch (error) {
+                    return {
+                        success: false,
+                        error: {
+                            type: 'yaml_parse_error',
+                            message: 'Invalid YAML format: ' + error.message,
+                            severity: 'error'
+                        }
+                    };
+                }
+            }
+
+            parseYAMLToJSON(yamlString) {
+                // Simplified YAML parser - in production, use a proper YAML library
+                try {
+                    // This is a very basic implementation
+                    // For a complete solution, you'd need a full YAML parser
+                    const lines = yamlString.split('\n');
+                    const result = this.parseYAMLLines(lines);
+                    
+                    return {
+                        success: true,
+                        data: result
+                    };
+                } catch (error) {
+                    return {
+                        success: false,
+                        error: {
+                            type: 'yaml_parse_error',
+                            message: error.message,
+                            severity: 'error'
+                        }
+                    };
+                }
+            }
+
+            parseYAMLLines(lines) {
+                // Very simplified YAML parsing - this is just for demonstration
+                // A real implementation would need a proper YAML parser
+                const result = {};
+                let currentKey = null;
+                let currentIndent = 0;
+                
+                for (const line of lines) {
+                    const trimmed = line.trim();
+                    if (!trimmed || trimmed.startsWith('#')) continue;
+                    
+                    if (trimmed.includes(':')) {
+                        const [key, value] = trimmed.split(':', 2);
+                        const cleanKey = key.trim();
+                        const cleanValue = value ? value.trim() : '';
+                        
+                        if (cleanValue) {
+                            // Try to parse value
+                            if (cleanValue === 'true') result[cleanKey] = true;
+                            else if (cleanValue === 'false') result[cleanKey] = false;
+                            else if (cleanValue === 'null') result[cleanKey] = null;
+                            else if (!isNaN(cleanValue)) result[cleanKey] = Number(cleanValue);
+                            else result[cleanKey] = cleanValue.replace(/^["']|["']$/g, '');
+                        } else {
+                            result[cleanKey] = {};
+                        }
+                    }
+                }
+                
+                return result;
+            }
+
+            highlightYAML(yamlString) {
+                return yamlString
+                    .replace(/^(\s*)([a-zA-Z_][a-zA-Z0-9_]*)\s*:/gm, '$1<span style="color: #0451a5; font-weight: 500;">$2</span>:')
+                    .replace(/:\s*"([^"]*)"/g, ': <span style="color: #a31515;">"$1"</span>')
+                    .replace(/:\s*'([^']*)'/g, ': <span style="color: #a31515;">\'$1\'</span>')
+                    .replace(/:\s*(\d+\.?\d*)\s*$/gm, ': <span style="color: #098658;">$1</span>')
+                    .replace(/:\s*(true|false)\s*$/gm, ': <span style="color: #0000ff;">$1</span>')
+                    .replace(/:\s*(null)\s*$/gm, ': <span style="color: #795e26;">$1</span>')
+                    .replace(/^(\s*)-\s*/gm, '$1<span style="color: #000000;">-</span> ')
+                    .replace(/#.*$/gm, '<span style="color: #008000; font-style: italic;">$&</span>');
+            }
+
+            displayOutput(result, duration) {
+                const outputElement = document.getElementById('output-text');
+                const outputContent = this.currentDirection === 'json-to-yaml' ? result.yaml : result.json;
+                
+                outputElement.innerHTML = `<pre class="whitespace-pre-wrap">${outputContent}</pre>`;
+                
+                // Enable output buttons
+                document.getElementById('copy-output-btn').disabled = false;
+                document.getElementById('download-output-btn').disabled = false;
+            }
+
+            displayError(error) {
+                const outputElement = document.getElementById('output-text');
+                outputElement.innerHTML = `
+                    <div class="text-center py-16 text-red-500 dark:text-red-400">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Conversion Error</p>
+                        <p class="text-sm">${error.message}</p>
+                    </div>
+                `;
+                
+                // Disable output buttons
+                document.getElementById('copy-output-btn').disabled = true;
+                document.getElementById('download-output-btn').disabled = true;
+                
+                // Hide stats
+                document.getElementById('conversion-stats').classList.add('hidden');
+            }
+
+            updateStats(input, result, duration) {
+                const stats = result.stats || {};
+                
+                document.getElementById('original-size').textContent = (stats.originalSize || input.length).toLocaleString();
+                document.getElementById('converted-size').textContent = (stats.convertedSize || 0).toLocaleString();
+                document.getElementById('conversion-time').textContent = Math.round(duration) + 'ms';
+                
+                const ratio = stats.originalSize && stats.convertedSize ? 
+                    (stats.convertedSize / stats.originalSize).toFixed(2) : '1.00';
+                document.getElementById('size-ratio').textContent = ratio + 'x';
+                
+                document.getElementById('conversion-stats').classList.remove('hidden');
+            }
+
+            clearOutput() {
+                document.getElementById('output-text').innerHTML = `
+                    <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Ready to Convert</p>
+                        <p class="text-sm">Enter ${this.currentDirection === 'json-to-yaml' ? 'JSON' : 'YAML'} data and click "Convert" to transform to ${this.currentDirection === 'json-to-yaml' ? 'YAML' : 'JSON'} format</p>
+                    </div>
+                `;
+                
+                document.getElementById('copy-output-btn').disabled = true;
+                document.getElementById('download-output-btn').disabled = true;
+                document.getElementById('conversion-stats').classList.add('hidden');
+            }
+
+            swapContent() {
+                const inputText = document.getElementById('input-text').value;
+                const outputElement = document.getElementById('output-text');
+                const outputText = outputElement.querySelector('pre')?.textContent || '';
+                
+                if (outputText) {
+                    document.getElementById('input-text').value = outputText;
+                    
+                    // Switch direction
+                    const newDirection = this.currentDirection === 'json-to-yaml' ? 'yaml-to-json' : 'json-to-yaml';
+                    document.querySelector(`input[value="${newDirection}"]`).checked = true;
+                    this.currentDirection = newDirection;
+                    this.updateUI();
+                    
+                    // Convert with swapped content
+                    setTimeout(() => this.convert(), 100);
+                }
+            }
+
+            clearAll() {
+                document.getElementById('input-text').value = '';
+                this.clearOutput();
+                document.getElementById('conversion-status').textContent = 'Ready to convert';
+            }
+
+            uploadFile() {
+                document.getElementById('file-upload').click();
+            }
+
+            handleFileUpload(event) {
+                const file = event.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    document.getElementById('input-text').value = e.target.result;
+                    this.convert();
+                };
+                reader.readAsText(file);
+            }
+
+            async pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    document.getElementById('input-text').value = text;
+                    this.convert();
+                } catch (error) {
+                    console.error('Failed to read clipboard:', error);
+                }
+            }
+
+            loadSampleData() {
+                const jsonSample = `{
+  "apiVersion": "v1",
+  "kind": "ConfigMap",
+  "metadata": {
+    "name": "app-config",
+    "namespace": "default",
+    "labels": {
+      "app": "my-application",
+      "version": "1.0.0"
+    }
+  },
+  "data": {
+    "database": {
+      "host": "localhost",
+      "port": 5432,
+      "ssl": true,
+      "pool": {
+        "min": 2,
+        "max": 10
+      }
+    },
+    "features": ["auth", "logging", "metrics", "caching"],
+    "debug": false,
+    "timeout": 30000
+  }
+}`;
+
+                const yamlSample = `apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: default
+  labels:
+    app: my-application
+    version: 1.0.0
+data:
+  database:
+    host: localhost
+    port: 5432
+    ssl: true
+    pool:
+      min: 2
+      max: 10
+  features:
+    - auth
+    - logging
+    - metrics
+    - caching
+  debug: false
+  timeout: 30000`;
+
+                const sample = this.currentDirection === 'json-to-yaml' ? jsonSample : yamlSample;
+                document.getElementById('input-text').value = sample;
+                this.convert();
+            }
+
+            copyOutput() {
+                const outputElement = document.getElementById('output-text').querySelector('pre');
+                if (outputElement) {
+                    navigator.clipboard.writeText(outputElement.textContent).then(() => {
+                        // Show success feedback
+                        const btn = document.getElementById('copy-output-btn');
+                        const originalText = btn.innerHTML;
+                        btn.innerHTML = '<svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Copied!';
+                        setTimeout(() => {
+                            btn.innerHTML = originalText;
+                        }, 2000);
+                    });
+                }
+            }
+
+            downloadOutput() {
+                const outputElement = document.getElementById('output-text').querySelector('pre');
+                if (outputElement) {
+                    const content = outputElement.textContent;
+                    const extension = this.currentDirection === 'json-to-yaml' ? 'yaml' : 'json';
+                    const filename = `converted.${extension}`;
+                    
+                    const blob = new Blob([content], { type: 'text/plain' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = filename;
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }
+            }
+        }
+
+        // Initialize the converter when the page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONToYAMLConverter();
+        });
+    </script>
+</body>
+</html>

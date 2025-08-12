@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact FunTools - Get Support & Send Feedback | JSON Tools Support</title>
+    <meta name="description" content="Contact FunTools for support, feedback, or questions about our JSON tools. Get help with JSON formatting, validation, conversion, and more.">
+    <meta name="keywords" content="contact funtools, json tools support, customer service, feedback, help, technical support">
+    <link rel="canonical" href="https://funtools.tech/pages/contact.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Contact FunTools - Get Support & Send Feedback">
+    <meta property="og:description" content="Contact FunTools for support, feedback, or questions about our JSON tools. We're here to help!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/pages/contact.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact FunTools - Get Support & Send Feedback">
+    <meta name="twitter:description" content="Contact FunTools for support, feedback, or questions about our JSON tools.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../assets/css/design-system.css">
+    <link rel="stylesheet" href="../assets/css/legal-pages.css">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contact FunTools",
+        "description": "Contact page for FunTools JSON developer tools support and feedback",
+        "url": "https://funtools.tech/pages/contact.html",
+        "mainEntity": {
+            "@type": "Organization",
+            "name": "FunTools",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer service",
+                "email": "support@funtools.tech",
+                "availableLanguage": "English"
+            }
+        }
+    }
+    </script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen" style="background: linear-gradient(135deg, var(--gray-50) 0%, var(--primary-50) 100%);">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main style="padding-top: 80px; padding-bottom: var(--space-12); padding-left: var(--space-6); padding-right: var(--space-6);">
+        <div class="container container-xl">
+            <!-- Hero Section -->
+            <div class="text-center mb-12">
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">Contact Us</h1>
+                <p class="text-xl text-gray-700 leading-relaxed" style="max-width: 48rem; margin: 0 auto;">
+                    Have questions, feedback, or need help with our JSON tools? We're here to assist you. 
+                    Reach out to us using any of the methods below.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Contact Form -->
+                <div class="card">
+                    <div class="card-body">
+                        <h2 class="text-2xl font-bold text-gray-900 mb-6">Send us a Message</h2>
+                    
+                    <form id="contact-form" style="display: flex; flex-direction: column; gap: var(--space-6);">
+                        <!-- Name Field -->
+                        <div class="form-group">
+                            <label for="name" class="form-label">
+                                Full Name *
+                            </label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required
+                                class="form-input"
+                                placeholder="Enter your full name"
+                            />
+                        </div>
+
+                        <!-- Email Field -->
+                        <div class="form-group">
+                            <label for="email" class="form-label">
+                                Email Address *
+                            </label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required
+                                class="form-input"
+                                placeholder="Enter your email address"
+                            />
+                        </div>
+
+                        <!-- Subject Field -->
+                        <div class="form-group">
+                            <label for="subject" class="form-label">
+                                Subject *
+                            </label>
+                            <select 
+                                id="subject" 
+                                name="subject" 
+                                required
+                                class="form-select"
+                            >
+                                <option value="">Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="bug-report">Bug Report</option>
+                                <option value="feature-request">Feature Request</option>
+                                <option value="technical-support">Technical Support</option>
+                                <option value="feedback">Feedback & Suggestions</option>
+                                <option value="partnership">Partnership Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <!-- Tool Selection -->
+                        <div class="form-group">
+                            <label for="tool" class="form-label">
+                                Related Tool (Optional)
+                            </label>
+                            <select 
+                                id="tool" 
+                                name="tool"
+                                class="form-select"
+                            >
+                                <option value="">Select a tool (if applicable)</option>
+                                <option value="json-formatter">JSON Formatter</option>
+                                <option value="json-validator">JSON Validator</option>
+                                <option value="json-beautifier">JSON Beautifier</option>
+                                <option value="json-minifier">JSON Minifier</option>
+                                <option value="json-tree-viewer">JSON Tree Viewer</option>
+                                <option value="json-to-xml">JSON to XML Converter</option>
+                                <option value="json-to-csv">JSON to CSV Converter</option>
+                                <option value="json-to-yaml">JSON to YAML Converter</option>
+                                <option value="xml-to-json">XML to JSON Converter</option>
+                                <option value="json-escape">JSON Escape/Unescape</option>
+                                <option value="json-sorter">JSON Sorter</option>
+                                <option value="json-diff">JSON Diff Checker</option>
+                                <option value="json-editor">JSON Editor</option>
+                                <option value="json-analyzer">JSON Analyzer</option>
+                            </select>
+                        </div>
+
+                        <!-- Message Field -->
+                        <div class="form-group">
+                            <label for="message" class="form-label">
+                                Message *
+                            </label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                required
+                                rows="6"
+                                class="form-textarea"
+                                placeholder="Please describe your question, feedback, or issue in detail..."
+                            ></textarea>
+                        </div>
+
+                        <!-- Privacy Consent -->
+                        <div class="flex items-start" style="gap: var(--space-3);">
+                            <input 
+                                type="checkbox" 
+                                id="privacy-consent" 
+                                name="privacy-consent" 
+                                required
+                                style="margin-top: var(--space-1); width: 16px; height: 16px; color: var(--primary-600); background-color: white; border: 1px solid var(--gray-300); border-radius: var(--radius-sm);"
+                            />
+                            <label for="privacy-consent" class="text-sm text-gray-600">
+                                I agree to the <a href="privacy.html" class="text-primary-600 hover:underline">Privacy Policy</a> 
+                                and consent to the processing of my personal data for the purpose of responding to my inquiry. *
+                            </label>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button 
+                            type="submit" 
+                            class="btn btn-primary w-full"
+                            style="background: linear-gradient(135deg, var(--primary-600), var(--primary-700)); font-weight: var(--font-semibold);"
+                        >
+                            Send Message
+                        </button>
+                    </form>
+
+                    <!-- Form Status Messages -->
+                    <div id="form-success" class="hidden status-success mt-4">
+                        <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span>Message sent successfully! We'll get back to you soon.</span>
+                    </div>
+
+                    <div id="form-error" class="hidden status-error mt-4">
+                        <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        <span>There was an error sending your message. Please try again.</span>
+                    </div>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <!-- Contact Methods -->
+                    <div class="card">
+                        <div class="card-body">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-6">Get in Touch</h2>
+                        
+                        <div style="display: flex; flex-direction: column; gap: var(--space-6);">
+                            <!-- Email -->
+                            <div class="flex items-start" style="gap: var(--space-4);">
+                                <div style="width: 48px; height: 48px; background-color: var(--primary-100); border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                    <svg style="width: 24px; height: 24px; color: var(--primary-600);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Email Support</h3>
+                                    <p class="text-gray-600 text-sm mb-2">For general inquiries and support</p>
+                                    <a href="mailto:support@funtools.tech" class="text-primary-600 hover:underline font-medium">
+                                        support@funtools.tech
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Response Time -->
+                            <div class="flex items-start" style="gap: var(--space-4);">
+                                <div style="width: 48px; height: 48px; background-color: var(--success-light); border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                    <svg style="width: 24px; height: 24px; color: var(--success);" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Response Time</h3>
+                                    <p class="text-gray-600 text-sm">
+                                        We typically respond within 24-48 hours during business days. 
+                                        For urgent technical issues, we aim to respond within 12 hours.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Business Hours -->
+                            <div class="flex items-start" style="gap: var(--space-4);">
+                                <div style="width: 48px; height: 48px; background-color: #f3e8ff; border-radius: var(--radius-xl); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                                    <svg style="width: 24px; height: 24px; color: #8b5cf6;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Support Hours</h3>
+                                    <p class="text-gray-600 text-sm">
+                                        Monday - Friday: 9:00 AM - 6:00 PM (UTC)<br>
+                                        Weekend: Limited support for urgent issues
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ Section -->
+                    <div class="card">
+                        <div class="card-body">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
+                            
+                            <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+                                <div style="border-bottom: 1px solid var(--gray-200); padding-bottom: var(--space-4);">
+                                    <h3 class="font-semibold text-gray-900 mb-2">Are your JSON tools free to use?</h3>
+                                    <p class="text-sm text-gray-600">
+                                        Yes, all our JSON tools are completely free to use with no registration required. 
+                                        We believe in providing accessible developer tools for everyone.
+                                    </p>
+                                </div>
+                                
+                                <div style="border-bottom: 1px solid var(--gray-200); padding-bottom: var(--space-4);">
+                                    <h3 class="font-semibold text-gray-900 mb-2">Is my data secure when using your tools?</h3>
+                                    <p class="text-sm text-gray-600">
+                                        Absolutely. All processing happens locally in your browser. Your data never leaves your device 
+                                        or gets sent to our servers, ensuring complete privacy and security.
+                                    </p>
+                                </div>
+                                
+                                <div style="border-bottom: 1px solid var(--gray-200); padding-bottom: var(--space-4);">
+                                    <h3 class="font-semibold text-gray-900 mb-2">Can I use these tools offline?</h3>
+                                    <p class="text-sm text-gray-600">
+                                        Once loaded, most tools can work offline since they run entirely in your browser. 
+                                        However, you'll need an internet connection to initially load the pages.
+                                    </p>
+                                </div>
+                                
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-2">Do you have an API for these tools?</h3>
+                                    <p class="text-sm text-gray-600">
+                                        Currently, we focus on web-based tools. However, we're considering API options for the future. 
+                                        Contact us if you have specific API requirements.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="card">
+                        <div class="card-body">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-6">Follow Us</h2>
+                            <p class="text-gray-600 text-sm mb-4">
+                                Stay updated with new tools, features, and JSON development tips.
+                            </p>
+                            <div class="flex" style="gap: var(--space-4);">
+                                <a href="#" style="width: 40px; height: 40px; background-color: var(--primary-100); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: var(--primary-600); transition: all var(--transition-base);">
+                                    <svg style="width: 20px; height: 20px;" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" style="width: 40px; height: 40px; background-color: var(--gray-100); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; color: var(--gray-600); transition: all var(--transition-base);">
+                                    <svg style="width: 20px; height: 20px;" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12.007 0C5.383 0 .018 5.365.018 11.988c0 5.291 3.438 9.8 8.205 11.387.6-.056 1.173-.687 1.173-1.376v-2.418c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112.007 5.8c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801 1.576 4.765-1.589 8.199-6.097 8.199-11.384C24.001 5.365 18.636.001 12.007.001z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="../assets/js/shared.js"></script>
+    <script>
+        // Load header and footer
+        loadComponent('header-placeholder', '../components/header.html');
+        loadComponent('footer-placeholder', '../components/footer.html');
+        
+        // Breadcrumbs will be automatically initialized by shared.js
+
+        // Contact form handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Simulate form submission (replace with actual implementation)
+            const submitButton = this.querySelector('button[type="submit"]');
+            const originalText = submitButton.textContent;
+            
+            submitButton.textContent = 'Sending...';
+            submitButton.disabled = true;
+            
+            // Simulate API call
+            setTimeout(() => {
+                // Show success message
+                document.getElementById('form-success').classList.remove('hidden');
+                document.getElementById('form-error').classList.add('hidden');
+                
+                // Reset form
+                this.reset();
+                
+                // Reset button
+                submitButton.textContent = originalText;
+                submitButton.disabled = false;
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    document.getElementById('form-success').classList.add('hidden');
+                }, 5000);
+            }, 1500);
+        });
+    </script>
+    
+    <!-- Load Analytics -->
+    <script src="../assets/js/analytics.js"></script>
+</body>
+</html>

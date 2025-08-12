@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Editor Online Free | Interactive JSON Editor with Real-time Validation - FunTools</title>
+    <meta name="description" content="Professional online JSON editor with syntax highlighting, auto-completion, bracket matching, and real-time validation. Edit JSON with advanced features like undo/redo, keyboard shortcuts, and collaborative editing.">
+    <meta name="keywords" content="json editor, json editor online, interactive json editor, json syntax highlighting, json auto completion, json bracket matching, json real-time validation, online json editor free, json development tool">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-editor.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Editor Online Free | Interactive JSON Editor with Real-time Validation">
+    <meta property="og:description" content="Professional online JSON editor with syntax highlighting, auto-completion, bracket matching, and real-time validation. Advanced JSON editing features for developers.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-editor.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Editor Online Free | Interactive JSON Editor with Real-time Validation">
+    <meta name="twitter:description" content="Professional online JSON editor with syntax highlighting, auto-completion, bracket matching, and real-time validation.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON Editor Online",
+      "description": "Professional online JSON editor with syntax highlighting, auto-completion, bracket matching, and real-time validation",
+      "url": "https://funtools.tech/json-editor.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Syntax Highlighting",
+        "Auto-completion",
+        "Bracket Matching",
+        "Real-time Validation",
+        "Undo/Redo Functionality",
+        "Keyboard Shortcuts",
+        "Collaborative Editing",
+        "Export Options",
+        "Inline Editing",
+        "Error Detection"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-white">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON Editor Online</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Professional JSON editor with syntax highlighting, auto-completion, bracket matching, and real-time validation. 
+                    Advanced editing features with undo/redo, keyboard shortcuts, and collaborative editing capabilities.
+                </p>
+            </div>
+
+            <!-- Editor Status Bar -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                        <!-- Status Indicators -->
+                        <div class="flex items-center space-x-6">
+                            <div class="flex items-center space-x-2">
+                                <div id="validation-indicator" class="w-3 h-3 rounded-full bg-gray-400"></div>
+                                <span id="validation-status" class="text-sm font-medium text-slate-700 dark:text-slate-300">Ready</span>
+                            </div>
+                            
+                            <div class="w-px h-4 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="text-sm text-slate-500 dark:text-slate-400">
+                                <span id="cursor-position">Line 1, Col 1</span>
+                            </div>
+                            
+                            <div class="w-px h-4 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="text-sm text-slate-500 dark:text-slate-400">
+                                <span id="document-stats">0 lines, 0 chars</span>
+                            </div>
+                        </div>
+
+                        <!-- Editor Actions -->
+                        <div class="flex items-center space-x-3">
+                            <button id="undo-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled title="Undo (Ctrl+Z)">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h10a8 8 0 018 8v2M3 10l6 6m-6-6l6-6"></path>
+                                </svg>
+                                Undo
+                            </button>
+                            
+                            <button id="redo-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled title="Redo (Ctrl+Y)">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 10h-10a8 8 0 00-8 8v2m18-10l-6 6m6-6l-6-6"></path>
+                                </svg>
+                                Redo
+                            </button>
+                            
+                            <div class="w-px h-6 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <button id="format-btn" class="btn-primary px-4 py-1.5 text-sm" title="Format JSON (Ctrl+Shift+F)">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Format
+                            </button>
+                            
+                            <button id="validate-btn" class="px-4 py-1.5 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all duration-200 shadow-md hover:shadow-lg text-sm font-medium" title="Validate JSON (Ctrl+Enter)">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                Validate
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Editor Interface -->
+            <div class="grid xl:grid-cols-3 gap-8 mb-8">
+                <!-- JSON Editor Panel -->
+                <div class="xl:col-span-2 space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">JSON Editor</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-file-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-clipboard-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="load-sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <!-- Editor Container -->
+                            <div class="flex">
+                                <!-- Line Numbers -->
+                                <div id="line-numbers" class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-sm font-mono p-4 pr-2 select-none min-w-[3rem] text-right">
+                                    <div>1</div>
+                                </div>
+                                
+                                <!-- Main Editor -->
+                                <div class="flex-1 relative">
+                                    <textarea 
+                                        id="json-editor" 
+                                        class="w-full h-[600px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                        placeholder="Start typing your JSON here...
+
+{
+  &quot;name&quot;: &quot;John Doe&quot;,
+  &quot;age&quot;: 30,
+  &quot;email&quot;: &quot;john@example.com&quot;,
+  &quot;skills&quot;: [&quot;JavaScript&quot;, &quot;Python&quot;, &quot;React&quot;],
+  &quot;address&quot;: {
+    &quot;street&quot;: &quot;123 Main St&quot;,
+    &quot;city&quot;: &quot;New York&quot;,
+    &quot;zipCode&quot;: &quot;10001&quot;
+  }
+}"
+                                        spellcheck="false"
+                                        autocomplete="off"
+                                        autocorrect="off"
+                                        autocapitalize="off"
+                                    ></textarea>
+                                    
+                                    <!-- Syntax Highlighting Overlay -->
+                                    <div id="syntax-overlay" class="absolute top-0 left-0 right-0 bottom-0 pointer-events-none overflow-hidden p-4 font-mono text-sm leading-relaxed">
+                                        <!-- Syntax highlighting will be rendered here -->
+                                    </div>
+                                    
+                                    <!-- Error Indicators -->
+                                    <div id="error-indicators" class="absolute top-0 left-0 right-0 bottom-0 pointer-events-none">
+                                        <!-- Error indicators will be positioned here -->
+                                    </div>
+                                    
+                                    <!-- Auto-completion Popup -->
+                                    <div id="autocomplete-popup" class="absolute bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-lg max-h-48 overflow-y-auto z-10 hidden">
+                                        <!-- Auto-completion suggestions will appear here -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <input type="file" id="file-input" accept=".json,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Sidebar Panel -->
+                <div class="space-y-6">
+                    <!-- Validation Results -->
+                    <div class="glass rounded-xl p-4">
+                        <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-3 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            Validation
+                        </h3>
+                        <div id="validation-results" class="space-y-2">
+                            <div class="text-sm text-slate-500 dark:text-slate-400 text-center py-4">
+                                <svg class="w-8 h-8 mx-auto mb-2 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                Ready to validate
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Editor Settings -->
+                    <div class="glass rounded-xl p-4">
+                        <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-3 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            Settings
+                        </h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between">
+                                <label class="text-sm text-slate-600 dark:text-slate-400">Auto-format</label>
+                                <input type="checkbox" id="auto-format-toggle" class="toggle-switch" checked>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <label class="text-sm text-slate-600 dark:text-slate-400">Auto-complete</label>
+                                <input type="checkbox" id="auto-complete-toggle" class="toggle-switch" checked>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <label class="text-sm text-slate-600 dark:text-slate-400">Bracket matching</label>
+                                <input type="checkbox" id="bracket-matching-toggle" class="toggle-switch" checked>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <label class="text-sm text-slate-600 dark:text-slate-400">Real-time validation</label>
+                                <input type="checkbox" id="realtime-validation-toggle" class="toggle-switch" checked>
+                            </div>
+                            <div class="pt-2 border-t border-slate-200 dark:border-slate-700">
+                                <label class="text-sm text-slate-600 dark:text-slate-400 block mb-2">Indentation</label>
+                                <select id="indentation-select" class="w-full px-3 py-1.5 text-sm bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 rounded-lg text-slate-900 dark:text-white">
+                                    <option value="2">2 spaces</option>
+                                    <option value="4" selected>4 spaces</option>
+                                    <option value="tab">Tab</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Export Options -->
+                    <div class="glass rounded-xl p-4">
+                        <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-3 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                            Export
+                        </h3>
+                        <div class="space-y-2">
+                            <button id="copy-json-btn" class="w-full btn-ghost text-sm justify-start">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy to Clipboard
+                            </button>
+                            <button id="download-json-btn" class="w-full btn-ghost text-sm justify-start">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download JSON
+                            </button>
+                            <button id="share-link-btn" class="w-full btn-ghost text-sm justify-start">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path>
+                                </svg>
+                                Share Link
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Keyboard Shortcuts Help -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path>
+                        </svg>
+                        Keyboard Shortcuts
+                    </h3>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <span class="text-sm text-slate-600 dark:text-slate-400">Format JSON</span>
+                            <kbd class="px-2 py-1 text-xs bg-slate-200 dark:bg-slate-700 rounded">Ctrl+Shift+F</kbd>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <span class="text-sm text-slate-600 dark:text-slate-400">Validate JSON</span>
+                            <kbd class="px-2 py-1 text-xs bg-slate-200 dark:bg-slate-700 rounded">Ctrl+Enter</kbd>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <span class="text-sm text-slate-600 dark:text-slate-400">Undo</span>
+                            <kbd class="px-2 py-1 text-xs bg-slate-200 dark:bg-slate-700 rounded">Ctrl+Z</kbd>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <span class="text-sm text-slate-600 dark:text-slate-400">Redo</span>
+                            <kbd class="px-2 py-1 text-xs bg-slate-200 dark:bg-slate-700 rounded">Ctrl+Y</kbd>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <span class="text-sm text-slate-600 dark:text-slate-400">Find</span>
+                            <kbd class="px-2 py-1 text-xs bg-slate-200 dark:bg-slate-700 rounded">Ctrl+F</kbd>
+                        </div>
+                        <div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <span class="text-sm text-slate-600 dark:text-slate-400">Select All</span>
+                            <kbd class="px-2 py-1 text-xs bg-slate-200 dark:bg-slate-700 rounded">Ctrl+A</kbd>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax with detailed error reporting</p>
+                        </a>
+                        
+                        <a href="json-formatter.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400">JSON Formatter</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Format and beautify JSON with proper indentation</p>
+                        </a>
+                        
+                        <a href="json-tree-viewer.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-amber-500 to-orange-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2z"></path>
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5a2 2 0 012-2h4a2 2 0 012 2v0a2 2 0 01-2 2H10a2 2 0 01-2-2v0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400">JSON Tree Viewer</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Interactive tree visualization of JSON structure</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>    <
+!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON Editor for Development Workflows</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our advanced JSON editor provides a comprehensive development environment for editing, validating, and managing JSON data. 
+                    With features like syntax highlighting, auto-completion, bracket matching, and real-time validation, it's the perfect tool 
+                    for developers working with APIs, configuration files, and data structures.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced Editor Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Syntax Highlighting</strong> - Color-coded JSON elements for better readability</li>
+                            <li>✓ <strong>Auto-completion</strong> - Intelligent suggestions for keys and values</li>
+                            <li>✓ <strong>Bracket Matching</strong> - Visual matching of opening and closing brackets</li>
+                            <li>✓ <strong>Real-time Validation</strong> - Instant error detection as you type</li>
+                            <li>✓ <strong>Undo/Redo</strong> - Full history tracking with unlimited undo levels</li>
+                            <li>✓ <strong>Keyboard Shortcuts</strong> - Professional shortcuts for faster editing</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Collaborative & Export Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🚀 <strong>Inline Editing</strong> - Direct editing with immediate feedback</li>
+                            <li>🔗 <strong>Share Links</strong> - Generate shareable links for collaboration</li>
+                            <li>📁 <strong>Export Options</strong> - Download as JSON or copy to clipboard</li>
+                            <li>⚙️ <strong>Customizable Settings</strong> - Adjust indentation, formatting, and behavior</li>
+                            <li>📱 <strong>Mobile Optimized</strong> - Touch-friendly interface for mobile editing</li>
+                            <li>🔒 <strong>Privacy First</strong> - All editing happens locally in your browser</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Use the JSON Editor</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Start typing</strong> your JSON directly in the editor or paste existing content</li>
+                    <li><strong>Use auto-completion</strong> by pressing Ctrl+Space for intelligent suggestions</li>
+                    <li><strong>Format your JSON</strong> with Ctrl+Shift+F for proper indentation</li>
+                    <li><strong>Validate in real-time</strong> to catch errors as you type</li>
+                    <li><strong>Use keyboard shortcuts</strong> for faster editing and navigation</li>
+                    <li><strong>Export or share</strong> your JSON when editing is complete</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">JSON Editor Best Practices</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Proper Formatting</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Use consistent indentation and line breaks for readability</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+{
+  "user": {
+    "name": "John",
+    "age": 30
+  }
+} ✓
+                        </code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Meaningful Keys</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Use descriptive, camelCase property names</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "emailAddress": "john@example.com"
+} ✓
+                        </code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Consistent Data Types</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Maintain consistent data types for similar properties</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+{
+  "users": [
+    {"id": 1, "active": true},
+    {"id": 2, "active": false}
+  ]
+} ✓
+                        </code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Validation First</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Always validate JSON before using in production</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">
+// Use Ctrl+Enter to validate
+// Check for syntax errors
+// Verify data structure ✓
+                        </code>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-6">Frequently Asked Questions</h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What makes this JSON editor different from others?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Our JSON editor combines professional IDE features with browser convenience. It offers advanced features like 
+                            syntax highlighting, auto-completion, bracket matching, and real-time validation while maintaining privacy 
+                            by processing everything locally in your browser.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How does auto-completion work in the JSON editor?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            The auto-completion feature analyzes your JSON structure and provides intelligent suggestions for property names, 
+                            values, and syntax. Press Ctrl+Space to trigger suggestions, or they'll appear automatically as you type. 
+                            The system learns from your existing JSON structure to provide relevant completions.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I collaborate with others using this editor?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! The editor includes collaborative features like shareable links that allow you to share your JSON with team members. 
+                            While real-time collaborative editing is planned for future updates, you can currently share snapshots of your work 
+                            and export/import JSON files for collaboration.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What keyboard shortcuts are available?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            The editor supports professional keyboard shortcuts including Ctrl+Shift+F for formatting, Ctrl+Enter for validation, 
+                            Ctrl+Z/Y for undo/redo, Ctrl+F for find, and many more. All shortcuts are designed to match common IDE conventions 
+                            for a familiar editing experience.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How does bracket matching work?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Bracket matching visually highlights corresponding opening and closing brackets, braces, and parentheses when you 
+                            position your cursor near them. This helps you navigate complex nested JSON structures and quickly identify 
+                            mismatched or missing brackets that could cause syntax errors.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Is my JSON data secure when using this editor?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Absolutely! All JSON editing and processing happens entirely in your browser - no data is ever sent to our servers. 
+                            Your JSON content remains completely private and secure on your device. The editor works offline once loaded, 
+                            ensuring your sensitive data never leaves your control.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- JSON Editor JavaScript -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON Editor Implementation
+        class JSONEditor {
+            constructor() {
+                this.editor = document.getElementById('json-editor');
+                this.lineNumbers = document.getElementById('line-numbers');
+                this.syntaxOverlay = document.getElementById('syntax-overlay');
+                this.errorIndicators = document.getElementById('error-indicators');
+                this.autocompletePopup = document.getElementById('autocomplete-popup');
+                this.validationResults = document.getElementById('validation-results');
+                this.validationIndicator = document.getElementById('validation-indicator');
+                this.validationStatus = document.getElementById('validation-status');
+                this.cursorPosition = document.getElementById('cursor-position');
+                this.documentStats = document.getElementById('document-stats');
+                
+                this.history = [];
+                this.historyIndex = -1;
+                this.maxHistorySize = 100;
+                this.isValidating = false;
+                this.validationTimeout = null;
+                
+                this.settings = {
+                    autoFormat: true,
+                    autoComplete: true,
+                    bracketMatching: true,
+                    realtimeValidation: true,
+                    indentation: 4
+                };
+                
+                this.jsonValidator = new JSONValidator();
+                this.jsonFormatter = new JSONFormatter();
+                
+                this.init();
+            }
+            
+            init() {
+                this.setupEventListeners();
+                this.loadSettings();
+                this.updateLineNumbers();
+                this.updateStats();
+                this.addToHistory(this.editor.value);
+            }
+            
+            setupEventListeners() {
+                // Editor events
+                this.editor.addEventListener('input', this.handleInput.bind(this));
+                this.editor.addEventListener('keydown', this.handleKeyDown.bind(this));
+                this.editor.addEventListener('keyup', this.handleKeyUp.bind(this));
+                this.editor.addEventListener('scroll', this.handleScroll.bind(this));
+                this.editor.addEventListener('select', this.updateCursorPosition.bind(this));
+                this.editor.addEventListener('click', this.updateCursorPosition.bind(this));
+                
+                // Button events
+                document.getElementById('undo-btn').addEventListener('click', this.undo.bind(this));
+                document.getElementById('redo-btn').addEventListener('click', this.redo.bind(this));
+                document.getElementById('format-btn').addEventListener('click', this.formatJSON.bind(this));
+                document.getElementById('validate-btn').addEventListener('click', this.validateJSON.bind(this));
+                document.getElementById('upload-file-btn').addEventListener('click', () => document.getElementById('file-input').click());
+                document.getElementById('paste-clipboard-btn').addEventListener('click', this.pasteFromClipboard.bind(this));
+                document.getElementById('load-sample-btn').addEventListener('click', this.loadSample.bind(this));
+                document.getElementById('copy-json-btn').addEventListener('click', this.copyToClipboard.bind(this));
+                document.getElementById('download-json-btn').addEventListener('click', this.downloadJSON.bind(this));
+                document.getElementById('share-link-btn').addEventListener('click', this.shareLink.bind(this));
+                
+                // File input
+                document.getElementById('file-input').addEventListener('change', this.handleFileUpload.bind(this));
+                
+                // Settings toggles
+                document.getElementById('auto-format-toggle').addEventListener('change', (e) => {
+                    this.settings.autoFormat = e.target.checked;
+                    this.saveSettings();
+                });
+                
+                document.getElementById('auto-complete-toggle').addEventListener('change', (e) => {
+                    this.settings.autoComplete = e.target.checked;
+                    this.saveSettings();
+                });
+                
+                document.getElementById('bracket-matching-toggle').addEventListener('change', (e) => {
+                    this.settings.bracketMatching = e.target.checked;
+                    this.saveSettings();
+                });
+                
+                document.getElementById('realtime-validation-toggle').addEventListener('change', (e) => {
+                    this.settings.realtimeValidation = e.target.checked;
+                    this.saveSettings();
+                });
+                
+                document.getElementById('indentation-select').addEventListener('change', (e) => {
+                    this.settings.indentation = e.target.value === 'tab' ? '\t' : parseInt(e.target.value);
+                    this.saveSettings();
+                });
+            }
+            
+            handleInput(e) {
+                this.updateLineNumbers();
+                this.updateStats();
+                this.updateCursorPosition();
+                
+                if (this.settings.realtimeValidation) {
+                    this.scheduleValidation();
+                }
+                
+                if (this.settings.autoComplete) {
+                    this.handleAutoComplete(e);
+                }
+                
+                // Add to history on significant changes
+                if (e.inputType !== 'insertCompositionText') {
+                    this.addToHistory(this.editor.value);
+                }
+            }
+            
+            handleKeyDown(e) {
+                // Handle keyboard shortcuts
+                if (e.ctrlKey || e.metaKey) {
+                    switch (e.key) {
+                        case 'z':
+                            if (e.shiftKey) {
+                                e.preventDefault();
+                                this.redo();
+                            } else {
+                                e.preventDefault();
+                                this.undo();
+                            }
+                            break;
+                        case 'y':
+                            e.preventDefault();
+                            this.redo();
+                            break;
+                        case 'f':
+                            if (e.shiftKey) {
+                                e.preventDefault();
+                                this.formatJSON();
+                            }
+                            break;
+                        case 'Enter':
+                            e.preventDefault();
+                            this.validateJSON();
+                            break;
+                        case ' ':
+                            if (this.settings.autoComplete) {
+                                e.preventDefault();
+                                this.showAutoComplete();
+                            }
+                            break;
+                    }
+                }
+                
+                // Handle bracket matching
+                if (this.settings.bracketMatching) {
+                    this.handleBracketMatching(e);
+                }
+            }
+            
+            handleKeyUp(e) {
+                this.updateCursorPosition();
+            }
+            
+            handleScroll(e) {
+                // Sync line numbers scroll
+                this.lineNumbers.scrollTop = this.editor.scrollTop;
+            }
+            
+            updateLineNumbers() {
+                const lines = this.editor.value.split('\n');
+                const lineNumbersHTML = lines.map((_, index) => `<div>${index + 1}</div>`).join('');
+                this.lineNumbers.innerHTML = lineNumbersHTML;
+            }
+            
+            updateStats() {
+                const content = this.editor.value;
+                const lines = content.split('\n').length;
+                const chars = content.length;
+                this.documentStats.textContent = `${lines} lines, ${chars} chars`;
+            }
+            
+            updateCursorPosition() {
+                const textarea = this.editor;
+                const cursorPos = textarea.selectionStart;
+                const textBeforeCursor = textarea.value.substring(0, cursorPos);
+                const lines = textBeforeCursor.split('\n');
+                const line = lines.length;
+                const col = lines[lines.length - 1].length + 1;
+                
+                this.cursorPosition.textContent = `Line ${line}, Col ${col}`;
+            }
+            
+            addToHistory(content) {
+                // Remove future history if we're not at the end
+                if (this.historyIndex < this.history.length - 1) {
+                    this.history = this.history.slice(0, this.historyIndex + 1);
+                }
+                
+                // Add new state
+                this.history.push(content);
+                this.historyIndex = this.history.length - 1;
+                
+                // Limit history size
+                if (this.history.length > this.maxHistorySize) {
+                    this.history.shift();
+                    this.historyIndex--;
+                }
+                
+                this.updateUndoRedoButtons();
+            }
+            
+            undo() {
+                if (this.historyIndex > 0) {
+                    this.historyIndex--;
+                    this.editor.value = this.history[this.historyIndex];
+                    this.updateLineNumbers();
+                    this.updateStats();
+                    this.updateUndoRedoButtons();
+                }
+            }
+            
+            redo() {
+                if (this.historyIndex < this.history.length - 1) {
+                    this.historyIndex++;
+                    this.editor.value = this.history[this.historyIndex];
+                    this.updateLineNumbers();
+                    this.updateStats();
+                    this.updateUndoRedoButtons();
+                }
+            }
+            
+            updateUndoRedoButtons() {
+                document.getElementById('undo-btn').disabled = this.historyIndex <= 0;
+                document.getElementById('redo-btn').disabled = this.historyIndex >= this.history.length - 1;
+            }
+            
+            formatJSON() {
+                try {
+                    const content = this.editor.value.trim();
+                    if (!content) return;
+                    
+                    const parsed = JSON.parse(content);
+                    const indentSize = typeof this.settings.indentation === 'number' ? this.settings.indentation : '\t';
+                    const formatted = JSON.stringify(parsed, null, indentSize);
+                    
+                    this.editor.value = formatted;
+                    this.addToHistory(formatted);
+                    this.updateLineNumbers();
+                    this.updateStats();
+                    
+                    this.showNotification('JSON formatted successfully', 'success');
+                } catch (error) {
+                    this.showNotification('Cannot format invalid JSON', 'error');
+                }
+            }
+            
+            scheduleValidation() {
+                if (this.validationTimeout) {
+                    clearTimeout(this.validationTimeout);
+                }
+                
+                this.validationTimeout = setTimeout(() => {
+                    this.validateJSON(true);
+                }, 500);
+            }
+            
+            validateJSON(silent = false) {
+                const content = this.editor.value.trim();
+                
+                if (!content) {
+                    this.updateValidationStatus('ready', 'Ready');
+                    this.validationResults.innerHTML = `
+                        <div class="text-sm text-slate-500 dark:text-slate-400 text-center py-4">
+                            <svg class="w-8 h-8 mx-auto mb-2 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            Ready to validate
+                        </div>
+                    `;
+                    return;
+                }
+                
+                const result = this.jsonValidator.validate(content);
+                
+                if (result.valid) {
+                    this.updateValidationStatus('valid', 'Valid JSON');
+                    this.validationResults.innerHTML = `
+                        <div class="text-sm text-green-600 dark:text-green-400">
+                            <div class="flex items-center mb-2">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                Valid JSON
+                            </div>
+                            <div class="text-xs text-slate-500 dark:text-slate-400">
+                                Parsed in ${result.performance.parseTime.toFixed(2)}ms
+                            </div>
+                        </div>
+                    `;
+                    
+                    if (!silent) {
+                        this.showNotification('JSON is valid', 'success');
+                    }
+                } else {
+                    this.updateValidationStatus('invalid', 'Invalid JSON');
+                    this.validationResults.innerHTML = `
+                        <div class="text-sm text-red-600 dark:text-red-400">
+                            <div class="flex items-center mb-2">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                                </svg>
+                                Syntax Error
+                            </div>
+                            <div class="text-xs mb-2">${result.error.message}</div>
+                            <div class="text-xs text-slate-500 dark:text-slate-400">
+                                Line ${result.error.line}, Column ${result.error.column}
+                            </div>
+                        </div>
+                    `;
+                    
+                    if (!silent) {
+                        this.showNotification('JSON validation failed', 'error');
+                    }
+                }
+            }
+            
+            updateValidationStatus(status, text) {
+                this.validationStatus.textContent = text;
+                
+                // Update indicator color
+                this.validationIndicator.className = 'w-3 h-3 rounded-full';
+                switch (status) {
+                    case 'valid':
+                        this.validationIndicator.classList.add('bg-green-500');
+                        break;
+                    case 'invalid':
+                        this.validationIndicator.classList.add('bg-red-500');
+                        break;
+                    default:
+                        this.validationIndicator.classList.add('bg-gray-400');
+                }
+            }
+            
+            handleAutoComplete(e) {
+                // Simple auto-completion implementation
+                const cursorPos = this.editor.selectionStart;
+                const textBeforeCursor = this.editor.value.substring(0, cursorPos);
+                const lastChar = textBeforeCursor.slice(-1);
+                
+                if (lastChar === '"' && this.editor.value[cursorPos] !== '"') {
+                    // Auto-close quotes
+                    const beforeCursor = this.editor.value.substring(0, cursorPos);
+                    const afterCursor = this.editor.value.substring(cursorPos);
+                    this.editor.value = beforeCursor + '"' + afterCursor;
+                    this.editor.setSelectionRange(cursorPos, cursorPos);
+                }
+            }
+            
+            handleBracketMatching(e) {
+                const openBrackets = { '(': ')', '[': ']', '{': '}' };
+                const closeBrackets = { ')': '(', ']': '[', '}': '{' };
+                
+                if (openBrackets[e.key]) {
+                    // Auto-close brackets
+                    const cursorPos = this.editor.selectionStart;
+                    const beforeCursor = this.editor.value.substring(0, cursorPos);
+                    const afterCursor = this.editor.value.substring(cursorPos);
+                    
+                    setTimeout(() => {
+                        this.editor.value = beforeCursor + e.key + openBrackets[e.key] + afterCursor;
+                        this.editor.setSelectionRange(cursorPos + 1, cursorPos + 1);
+                        this.updateLineNumbers();
+                    }, 0);
+                }
+            }
+            
+            async pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    this.editor.value = text;
+                    this.addToHistory(text);
+                    this.updateLineNumbers();
+                    this.updateStats();
+                    this.showNotification('Content pasted from clipboard', 'success');
+                } catch (error) {
+                    this.showNotification('Failed to paste from clipboard', 'error');
+                }
+            }
+            
+            loadSample() {
+                const sampleJSON = {
+                    "user": {
+                        "id": 1,
+                        "name": "John Doe",
+                        "email": "john.doe@example.com",
+                        "age": 30,
+                        "isActive": true,
+                        "roles": ["user", "admin"],
+                        "preferences": {
+                            "theme": "dark",
+                            "notifications": {
+                                "email": true,
+                                "push": false,
+                                "sms": true
+                            }
+                        },
+                        "lastLogin": "2025-01-08T10:30:00Z",
+                        "metadata": {
+                            "createdAt": "2024-01-15T09:00:00Z",
+                            "updatedAt": "2025-01-08T10:30:00Z",
+                            "version": "1.2.0"
+                        }
+                    }
+                };
+                
+                const formatted = JSON.stringify(sampleJSON, null, 2);
+                this.editor.value = formatted;
+                this.addToHistory(formatted);
+                this.updateLineNumbers();
+                this.updateStats();
+                this.showNotification('Sample JSON loaded', 'success');
+            }
+            
+            handleFileUpload(e) {
+                const file = e.target.files[0];
+                if (!file) return;
+                
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const content = event.target.result;
+                    this.editor.value = content;
+                    this.addToHistory(content);
+                    this.updateLineNumbers();
+                    this.updateStats();
+                    this.showNotification(`File "${file.name}" loaded successfully`, 'success');
+                };
+                reader.readAsText(file);
+            }
+            
+            async copyToClipboard() {
+                try {
+                    await navigator.clipboard.writeText(this.editor.value);
+                    this.showNotification('JSON copied to clipboard', 'success');
+                } catch (error) {
+                    this.showNotification('Failed to copy to clipboard', 'error');
+                }
+            }
+            
+            downloadJSON() {
+                const content = this.editor.value;
+                const blob = new Blob([content], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'edited.json';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                this.showNotification('JSON file downloaded', 'success');
+            }
+            
+            shareLink() {
+                // Create a shareable link with base64 encoded JSON
+                const content = this.editor.value;
+                const encoded = btoa(encodeURIComponent(content));
+                const shareUrl = `${window.location.origin}${window.location.pathname}?data=${encoded}`;
+                
+                navigator.clipboard.writeText(shareUrl).then(() => {
+                    this.showNotification('Share link copied to clipboard', 'success');
+                }).catch(() => {
+                    this.showNotification('Failed to copy share link', 'error');
+                });
+            }
+            
+            loadFromUrl() {
+                const urlParams = new URLSearchParams(window.location.search);
+                const data = urlParams.get('data');
+                if (data) {
+                    try {
+                        const decoded = decodeURIComponent(atob(data));
+                        this.editor.value = decoded;
+                        this.addToHistory(decoded);
+                        this.updateLineNumbers();
+                        this.updateStats();
+                        this.showNotification('JSON loaded from share link', 'success');
+                    } catch (error) {
+                        this.showNotification('Failed to load JSON from share link', 'error');
+                    }
+                }
+            }
+            
+            showNotification(message, type = 'info') {
+                // Create notification element
+                const notification = document.createElement('div');
+                notification.className = `fixed top-24 right-6 z-50 px-4 py-3 rounded-lg shadow-lg transition-all duration-300 transform translate-x-full`;
+                
+                switch (type) {
+                    case 'success':
+                        notification.classList.add('bg-green-500', 'text-white');
+                        break;
+                    case 'error':
+                        notification.classList.add('bg-red-500', 'text-white');
+                        break;
+                    default:
+                        notification.classList.add('bg-blue-500', 'text-white');
+                }
+                
+                notification.textContent = message;
+                document.body.appendChild(notification);
+                
+                // Animate in
+                setTimeout(() => {
+                    notification.classList.remove('translate-x-full');
+                }, 100);
+                
+                // Animate out and remove
+                setTimeout(() => {
+                    notification.classList.add('translate-x-full');
+                    setTimeout(() => {
+                        document.body.removeChild(notification);
+                    }, 300);
+                }, 3000);
+            }
+            
+            saveSettings() {
+                localStorage.setItem('json-editor-settings', JSON.stringify(this.settings));
+            }
+            
+            loadSettings() {
+                const saved = localStorage.getItem('json-editor-settings');
+                if (saved) {
+                    this.settings = { ...this.settings, ...JSON.parse(saved) };
+                }
+                
+                // Update UI
+                document.getElementById('auto-format-toggle').checked = this.settings.autoFormat;
+                document.getElementById('auto-complete-toggle').checked = this.settings.autoComplete;
+                document.getElementById('bracket-matching-toggle').checked = this.settings.bracketMatching;
+                document.getElementById('realtime-validation-toggle').checked = this.settings.realtimeValidation;
+                document.getElementById('indentation-select').value = this.settings.indentation;
+            }
+        }
+        
+        // Initialize editor when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            // Load header and footer
+            loadComponent('header-placeholder', 'components/header.html');
+            loadComponent('footer-placeholder', 'components/footer.html');
+            
+            // Initialize JSON editor
+            const editor = new JSONEditor();
+            
+            // Load from URL if data parameter exists
+            editor.loadFromUrl();
+            
+            // Set up breadcrumb
+            if (typeof updateBreadcrumb === 'function') {
+                updateBreadcrumb('JSON Editor');
+            }
+        });
+    </script>
+</body>
+</html>

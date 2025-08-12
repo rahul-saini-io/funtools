@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON to XML Converter Online Free | Convert JSON to XML Format - FunTools</title>
+    <meta name="description" content="Free online JSON to XML converter with bidirectional conversion, customizable root elements, and XML formatting options. Convert JSON to XML instantly with validation for both formats.">
+    <meta name="keywords" content="json to xml converter, xml to json converter, json xml conversion, convert json to xml online, json xml transformer, xml formatter, json converter free, api data conversion">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-to-xml.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON to XML Converter Online Free | Convert JSON to XML Format">
+    <meta property="og:description" content="Free online JSON to XML converter with bidirectional conversion, customizable root elements, and XML formatting options. Convert JSON to XML instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-to-xml.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON to XML Converter Online Free | Convert JSON to XML Format">
+    <meta name="twitter:description" content="Free online JSON to XML converter with bidirectional conversion, customizable root elements, and XML formatting options.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON to XML Converter Online",
+      "description": "Free online JSON to XML converter with bidirectional conversion, customizable root elements, and XML formatting options",
+      "url": "https://funtools.tech/json-to-xml.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON to XML Conversion",
+        "XML to JSON Conversion", 
+        "Bidirectional Conversion",
+        "Customizable Root Elements",
+        "XML Formatting Options",
+        "Attribute Handling",
+        "Conversion Preview",
+        "Format Validation"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-white">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Tool Layout -->
+    <div class="tool-layout">
+        <!-- Tool Header -->
+        <header class="tool-header">
+            <div class="tool-header-content">
+                <div>
+                    <h1 class="tool-title">JSON to XML Converter</h1>
+                    <p class="tool-description">Convert between JSON and XML formats with bidirectional conversion, customizable root elements, and advanced formatting options</p>
+                </div>
+                <div class="tool-actions">
+                    <button id="convert-btn" class="btn btn-primary">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                        </svg>
+                        Convert
+                    </button>
+                    <button id="swap-btn" class="btn btn-secondary">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"></path>
+                        </svg>
+                        Swap
+                    </button>
+                    <button id="clear-all-btn" class="btn btn-ghost">Clear</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Tool Main Content -->
+        <main class="tool-main">
+            <!-- Conversion Controls -->
+            <div class="card mb-8">
+                <div class="card-body">
+                    <div class="flex flex-wrap items-center justify-between gap-4">
+                        <!-- Conversion Direction -->
+                        <div class="flex items-center gap-4">
+                            <div class="flex items-center gap-2">
+                                <input type="radio" id="json-to-xml" name="conversion-direction" value="json-to-xml" checked class="w-4 h-4 text-primary-600 bg-gray-100 border-gray-300 focus:ring-primary-500">
+                                <label for="json-to-xml" class="text-sm font-medium text-gray-700">JSON to XML</label>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <input type="radio" id="xml-to-json" name="conversion-direction" value="xml-to-json" class="w-4 h-4 text-primary-600 bg-gray-100 border-gray-300 focus:ring-primary-500">
+                                <label for="xml-to-json" class="text-sm font-medium text-gray-700">XML to JSON</label>
+                            </div>
+                            
+                            <div class="w-px h-6 bg-gray-300"></div>
+                            
+                            <div class="text-sm text-gray-500">
+                                <span id="conversion-status">Ready to convert</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conversion Options -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <h3 class="text-sm font-semibold text-slate-900 dark:text-white mb-3">Conversion Options</h3>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <!-- Root Element -->
+                        <div>
+                            <label for="root-element" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Root Element</label>
+                            <input type="text" id="root-element" value="root" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500/50 focus:border-orange-500 text-slate-900 dark:text-white">
+                        </div>
+                        
+                        <!-- Array Element -->
+                        <div>
+                            <label for="array-element" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Array Element</label>
+                            <input type="text" id="array-element" value="item" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500/50 focus:border-orange-500 text-slate-900 dark:text-white">
+                        </div>
+                        
+                        <!-- Indentation -->
+                        <div>
+                            <label for="indentation" class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Indentation</label>
+                            <select id="indentation" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500/50 focus:border-orange-500 text-slate-900 dark:text-white">
+                                <option value="2">2 spaces</option>
+                                <option value="4">4 spaces</option>
+                                <option value="tab">Tab</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Options -->
+                        <div class="flex items-center space-x-4">
+                            <div class="flex items-center">
+                                <input type="checkbox" id="xml-declaration" checked class="w-4 h-4 text-orange-600 bg-gray-100 border-gray-300 rounded focus:ring-orange-500 dark:focus:ring-orange-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                                <label for="xml-declaration" class="ml-2 text-xs font-medium text-slate-600 dark:text-slate-400">XML Declaration</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Conversion Interface -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- Input Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 id="input-title" class="text-lg font-semibold text-slate-900 dark:text-white">JSON Input</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <textarea 
+                                id="input-text" 
+                                class="w-full h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                placeholder="Enter your JSON here...
+
+{
+  &quot;users&quot;: [
+    {
+      &quot;id&quot;: 1,
+      &quot;name&quot;: &quot;John Doe&quot;,
+      &quot;email&quot;: &quot;john@example.com&quot;,
+      &quot;active&quot;: true
+    },
+    {
+      &quot;id&quot;: 2,
+      &quot;name&quot;: &quot;Jane Smith&quot;,
+      &quot;email&quot;: &quot;jane@example.com&quot;,
+      &quot;active&quot;: false
+    }
+  ],
+  &quot;total&quot;: 2
+}"
+                                spellcheck="false"
+                                autocomplete="off"
+                            ></textarea>
+                        </div>
+                        <input type="file" id="file-upload" accept=".json,.xml,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Output Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 id="output-title" class="text-lg font-semibold text-slate-900 dark:text-white">XML Output</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="copy-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy
+                            </button>
+                            <button id="download-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl h-[500px] overflow-hidden">
+                        <div id="output-text" class="h-full overflow-auto p-4 font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100">
+                            <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                                <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                                </svg>
+                                <p class="text-lg font-medium mb-2">Ready to Convert</p>
+                                <p class="text-sm">Enter data and click "Convert" to transform between formats</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conversion Statistics -->
+            <div id="conversion-stats" class="hidden mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                        Conversion Statistics
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="original-size">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Original Size (bytes)</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="converted-size">0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Converted Size (bytes)</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="conversion-time">0ms</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Conversion Time</div>
+                        </div>
+                        <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                            <div class="text-2xl font-bold text-slate-900 dark:text-white" id="size-ratio">1.0x</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Size Ratio</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-to-csv.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2H9a2 2 0 00-2 2v10z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-green-600 dark:group-hover:text-green-400">JSON to CSV</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Convert JSON data to CSV format for spreadsheets</p>
+                        </a>
+                        
+                        <a href="json-to-yaml.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400">JSON to YAML</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Transform JSON to YAML configuration format</p>
+                        </a>
+                        
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax before conversion</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON to XML Converter & XML to JSON Transformer</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our advanced JSON to XML converter provides seamless bidirectional conversion between JSON and XML formats. 
+                    Whether you're integrating APIs, transforming data for legacy systems, or working with different data formats, 
+                    our tool offers customizable options and professional-grade conversion capabilities.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced Conversion Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Bidirectional Conversion</strong> - Convert JSON to XML and XML to JSON</li>
+                            <li>✓ <strong>Customizable Root Elements</strong> - Define custom XML root and array elements</li>
+                            <li>✓ <strong>XML Formatting Options</strong> - Control indentation and XML declaration</li>
+                            <li>✓ <strong>Attribute Handling</strong> - Intelligent XML attribute processing</li>
+                            <li>✓ <strong>Format Validation</strong> - Validate both input and output formats</li>
+                            <li>✓ <strong>Conversion Preview</strong> - Real-time preview of conversion results</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Use Our JSON/XML Converter?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🚀 <strong>Lightning Fast</strong> - Instant conversion results</li>
+                            <li>🔒 <strong>Privacy Focused</strong> - All conversion happens locally in your browser</li>
+                            <li>🎯 <strong>Highly Customizable</strong> - Control every aspect of the conversion</li>
+                            <li>🛠️ <strong>Professional Grade</strong> - Handles complex nested structures</li>
+                            <li>📱 <strong>Mobile Friendly</strong> - Works perfectly on all devices</li>
+                            <li>🆓 <strong>Completely Free</strong> - No limits, no registration required</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Convert JSON to XML</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Select conversion direction</strong> - Choose JSON to XML or XML to JSON</li>
+                    <li><strong>Configure options</strong> - Set root element, array element, and formatting preferences</li>
+                    <li><strong>Enter your data</strong> - Paste JSON/XML or upload a file</li>
+                    <li><strong>Click "Convert"</strong> - Transform your data instantly</li>
+                    <li><strong>Copy or download</strong> - Get your converted data in the desired format</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">JSON/XML Interoperability & API Integration</h3>
+                <p class="text-slate-600 dark:text-slate-300 mb-6">
+                    JSON and XML are two of the most common data interchange formats in modern web development and API integration. 
+                    While JSON is lightweight and widely used in REST APIs, XML remains essential for SOAP services, configuration files, 
+                    and enterprise systems. Our converter bridges this gap, enabling seamless data transformation between these formats.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-blue-600 dark:text-blue-400">JSON Advantages</h4>
+                        <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-1">
+                            <li>• Lightweight and compact</li>
+                            <li>• Native JavaScript support</li>
+                            <li>• Human-readable format</li>
+                            <li>• Faster parsing</li>
+                            <li>• REST API standard</li>
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-orange-600 dark:text-orange-400">XML Advantages</h4>
+                        <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-1">
+                            <li>• Rich metadata support</li>
+                            <li>• Schema validation</li>
+                            <li>• Namespace support</li>
+                            <li>• SOAP service standard</li>
+                            <li>• Enterprise system compatibility</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Common Use Cases</h3>
+                <div class="space-y-4 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">API Integration</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Convert between JSON REST API responses and XML SOAP service requests for seamless system integration.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Data Migration</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Transform data formats when migrating between different systems or updating legacy applications.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Configuration Files</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">
+                            Convert between JSON configuration files and XML configuration formats for different applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-6">Frequently Asked Questions</h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How does JSON to XML conversion work?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Our converter parses the JSON structure and maps it to equivalent XML elements. Objects become XML elements, 
+                            arrays are converted to repeated elements, and primitive values become text content. You can customize 
+                            root elements and array element names to match your requirements.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I convert XML back to JSON?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! Our tool supports bidirectional conversion. Simply select "XML to JSON" mode and paste your XML data. 
+                            The converter will parse the XML structure and generate equivalent JSON, preserving the data hierarchy and values.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How are XML attributes handled in conversion?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            When converting XML to JSON, attributes are typically converted to object properties with a special prefix. 
+                            When converting JSON to XML, you can configure how object properties should be treated - as elements or attributes.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Is my data secure during conversion?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Absolutely! All conversion happens locally in your browser - your data never leaves your device. 
+                            We don't store, transmit, or have access to any data you convert, ensuring complete privacy and security.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What file formats are supported?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Our converter supports JSON files (.json), XML files (.xml), and plain text files (.txt) containing JSON or XML data. 
+                            You can also paste data directly or drag and drop files for quick conversion.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I customize the XML output format?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! You can customize the root element name, array element names, indentation style (spaces or tabs), 
+                            and choose whether to include the XML declaration. These options give you full control over the output format.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON to XML Converter Implementation
+        class JSONXMLConverter {
+            constructor() {
+                this.converter = new JSONConverter();
+                this.validator = new JSONValidator();
+                this.initializeElements();
+                this.bindEvents();
+                this.updateUI();
+            }
+
+            initializeElements() {
+                this.elements = {
+                    // Radio buttons
+                    jsonToXmlRadio: document.getElementById('json-to-xml'),
+                    xmlToJsonRadio: document.getElementById('xml-to-json'),
+                    
+                    // Input/Output
+                    inputText: document.getElementById('input-text'),
+                    outputText: document.getElementById('output-text'),
+                    inputTitle: document.getElementById('input-title'),
+                    outputTitle: document.getElementById('output-title'),
+                    
+                    // Options
+                    rootElement: document.getElementById('root-element'),
+                    arrayElement: document.getElementById('array-element'),
+                    indentation: document.getElementById('indentation'),
+                    xmlDeclaration: document.getElementById('xml-declaration'),
+                    
+                    // Buttons
+                    convertBtn: document.getElementById('convert-btn'),
+                    swapBtn: document.getElementById('swap-btn'),
+                    clearAllBtn: document.getElementById('clear-all-btn'),
+                    uploadBtn: document.getElementById('upload-btn'),
+                    pasteBtn: document.getElementById('paste-btn'),
+                    sampleBtn: document.getElementById('sample-btn'),
+                    copyOutputBtn: document.getElementById('copy-output-btn'),
+                    downloadOutputBtn: document.getElementById('download-output-btn'),
+                    
+                    // Status and stats
+                    conversionStatus: document.getElementById('conversion-status'),
+                    conversionStats: document.getElementById('conversion-stats'),
+                    originalSize: document.getElementById('original-size'),
+                    convertedSize: document.getElementById('converted-size'),
+                    conversionTime: document.getElementById('conversion-time'),
+                    sizeRatio: document.getElementById('size-ratio'),
+                    
+                    // File upload
+                    fileUpload: document.getElementById('file-upload')
+                };
+            }
+
+            bindEvents() {
+                // Direction change
+                this.elements.jsonToXmlRadio.addEventListener('change', () => this.updateUI());
+                this.elements.xmlToJsonRadio.addEventListener('change', () => this.updateUI());
+                
+                // Convert button
+                this.elements.convertBtn.addEventListener('click', () => this.convert());
+                
+                // Swap button
+                this.elements.swapBtn.addEventListener('click', () => this.swapContent());
+                
+                // Clear button
+                this.elements.clearAllBtn.addEventListener('click', () => this.clearAll());
+                
+                // File operations
+                this.elements.uploadBtn.addEventListener('click', () => this.elements.fileUpload.click());
+                this.elements.fileUpload.addEventListener('change', (e) => this.handleFileUpload(e));
+                this.elements.pasteBtn.addEventListener('click', () => this.pasteFromClipboard());
+                this.elements.sampleBtn.addEventListener('click', () => this.loadSample());
+                
+                // Output operations
+                this.elements.copyOutputBtn.addEventListener('click', () => this.copyOutput());
+                this.elements.downloadOutputBtn.addEventListener('click', () => this.downloadOutput());
+                
+                // Real-time input changes
+                this.elements.inputText.addEventListener('input', () => this.onInputChange());
+            }
+
+            updateUI() {
+                const isJsonToXml = this.elements.jsonToXmlRadio.checked;
+                
+                if (isJsonToXml) {
+                    this.elements.inputTitle.textContent = 'JSON Input';
+                    this.elements.outputTitle.textContent = 'XML Output';
+                    this.elements.inputText.placeholder = this.getJsonPlaceholder();
+                } else {
+                    this.elements.inputTitle.textContent = 'XML Input';
+                    this.elements.outputTitle.textContent = 'JSON Output';
+                    this.elements.inputText.placeholder = this.getXmlPlaceholder();
+                }
+                
+                this.elements.conversionStatus.textContent = 'Ready to convert';
+                this.clearOutput();
+            }
+
+            getJsonPlaceholder() {
+                return `Enter your JSON here...
+
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "active": false
+    }
+  ],
+  "total": 2
+}`;
+            }
+
+            getXmlPlaceholder() {
+                return `Enter your XML here...
+
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <users>
+    <item>
+      <id>1</id>
+      <name>John Doe</name>
+      <email>john@example.com</email>
+      <active>true</active>
+    </item>
+    <item>
+      <id>2</id>
+      <name>Jane Smith</name>
+      <email>jane@example.com</email>
+      <active>false</active>
+    </item>
+  </users>
+  <total>2</total>
+</root>`;
+            }
+
+            convert() {
+                const input = this.elements.inputText.value.trim();
+                if (!input) {
+                    this.showError('Please enter some data to convert');
+                    return;
+                }
+
+                const startTime = performance.now();
+                const isJsonToXml = this.elements.jsonToXmlRadio.checked;
+
+                try {
+                    let result;
+                    
+                    if (isJsonToXml) {
+                        result = this.convertJsonToXml(input);
+                    } else {
+                        result = this.convertXmlToJson(input);
+                    }
+
+                    const endTime = performance.now();
+                    const conversionTime = Math.round(endTime - startTime);
+
+                    if (result.success) {
+                        this.displayResult(result, conversionTime);
+                        this.elements.conversionStatus.textContent = 'Conversion successful';
+                    } else {
+                        this.showError(result.error.message);
+                    }
+
+                } catch (error) {
+                    this.showError('Conversion failed: ' + error.message);
+                }
+            }
+
+            convertJsonToXml(jsonString) {
+                const options = {
+                    rootElement: this.elements.rootElement.value || 'root',
+                    arrayElement: this.elements.arrayElement.value || 'item',
+                    indent: this.elements.indentation.value === 'tab' ? '\t' : parseInt(this.elements.indentation.value),
+                    declaration: this.elements.xmlDeclaration.checked
+                };
+
+                return this.converter.toXML(jsonString, options);
+            }
+
+            convertXmlToJson(xmlString) {
+                // Basic XML to JSON conversion
+                try {
+                    const parser = new DOMParser();
+                    const xmlDoc = parser.parseFromString(xmlString, 'text/xml');
+                    
+                    if (xmlDoc.getElementsByTagName('parsererror').length > 0) {
+                        return {
+                            success: false,
+                            error: { message: 'Invalid XML format' }
+                        };
+                    }
+
+                    const json = this.xmlToJsonObject(xmlDoc.documentElement);
+                    const jsonString = JSON.stringify(json, null, 2);
+
+                    return {
+                        success: true,
+                        json: jsonString,
+                        original: xmlString,
+                        stats: {
+                            originalSize: xmlString.length,
+                            convertedSize: jsonString.length
+                        }
+                    };
+
+                } catch (error) {
+                    return {
+                        success: false,
+                        error: { message: error.message }
+                    };
+                }
+            }
+
+            xmlToJsonObject(element) {
+                const result = {};
+                
+                // Handle attributes
+                if (element.attributes && element.attributes.length > 0) {
+                    for (let i = 0; i < element.attributes.length; i++) {
+                        const attr = element.attributes[i];
+                        result['@' + attr.name] = attr.value;
+                    }
+                }
+
+                // Handle child elements
+                const children = element.children;
+                if (children.length === 0) {
+                    // Leaf node - return text content
+                    const textContent = element.textContent.trim();
+                    if (Object.keys(result).length === 0) {
+                        return textContent || null;
+                    } else {
+                        if (textContent) {
+                            result['#text'] = textContent;
+                        }
+                        return result;
+                    }
+                }
+
+                // Group children by tag name
+                const childGroups = {};
+                for (let i = 0; i < children.length; i++) {
+                    const child = children[i];
+                    const tagName = child.tagName;
+                    
+                    if (!childGroups[tagName]) {
+                        childGroups[tagName] = [];
+                    }
+                    childGroups[tagName].push(this.xmlToJsonObject(child));
+                }
+
+                // Convert groups to result
+                for (const [tagName, childArray] of Object.entries(childGroups)) {
+                    if (childArray.length === 1) {
+                        result[tagName] = childArray[0];
+                    } else {
+                        result[tagName] = childArray;
+                    }
+                }
+
+                return result;
+            }
+
+            displayResult(result, conversionTime) {
+                const isJsonToXml = this.elements.jsonToXmlRadio.checked;
+                const output = isJsonToXml ? result.xml : result.json;
+                
+                this.elements.outputText.innerHTML = `<pre><code>${this.escapeHtml(output)}</code></pre>`;
+                
+                // Enable output buttons
+                this.elements.copyOutputBtn.disabled = false;
+                this.elements.downloadOutputBtn.disabled = false;
+                
+                // Show and update stats
+                this.elements.conversionStats.classList.remove('hidden');
+                this.elements.originalSize.textContent = result.stats.originalSize.toLocaleString();
+                this.elements.convertedSize.textContent = result.stats.convertedSize.toLocaleString();
+                this.elements.conversionTime.textContent = conversionTime + 'ms';
+                
+                const ratio = (result.stats.convertedSize / result.stats.originalSize).toFixed(2);
+                this.elements.sizeRatio.textContent = ratio + 'x';
+            }
+
+            showError(message) {
+                this.elements.outputText.innerHTML = `
+                    <div class="text-center py-16 text-red-500">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Conversion Error</p>
+                        <p class="text-sm">${message}</p>
+                    </div>
+                `;
+                this.elements.conversionStatus.textContent = 'Conversion failed';
+                this.elements.conversionStats.classList.add('hidden');
+            }
+
+            swapContent() {
+                const input = this.elements.inputText.value;
+                const outputElement = this.elements.outputText.querySelector('pre code');
+                const output = outputElement ? outputElement.textContent : '';
+                
+                if (output) {
+                    this.elements.inputText.value = output;
+                    this.clearOutput();
+                    
+                    // Toggle conversion direction
+                    if (this.elements.jsonToXmlRadio.checked) {
+                        this.elements.xmlToJsonRadio.checked = true;
+                    } else {
+                        this.elements.jsonToXmlRadio.checked = true;
+                    }
+                    this.updateUI();
+                }
+            }
+
+            clearAll() {
+                this.elements.inputText.value = '';
+                this.clearOutput();
+                this.elements.conversionStatus.textContent = 'Ready to convert';
+            }
+
+            clearOutput() {
+                this.elements.outputText.innerHTML = `
+                    <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Ready to Convert</p>
+                        <p class="text-sm">Enter data and click "Convert" to transform between formats</p>
+                    </div>
+                `;
+                this.elements.copyOutputBtn.disabled = true;
+                this.elements.downloadOutputBtn.disabled = true;
+                this.elements.conversionStats.classList.add('hidden');
+            }
+
+            async handleFileUpload(event) {
+                const file = event.target.files[0];
+                if (!file) return;
+
+                try {
+                    const text = await file.text();
+                    this.elements.inputText.value = text;
+                    this.elements.conversionStatus.textContent = `Loaded ${file.name}`;
+                } catch (error) {
+                    this.showError('Failed to read file: ' + error.message);
+                }
+            }
+
+            async pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    this.elements.inputText.value = text;
+                    this.elements.conversionStatus.textContent = 'Content pasted from clipboard';
+                } catch (error) {
+                    this.showError('Failed to paste from clipboard');
+                }
+            }
+
+            loadSample() {
+                const isJsonToXml = this.elements.jsonToXmlRadio.checked;
+                
+                if (isJsonToXml) {
+                    this.elements.inputText.value = `{
+  "company": {
+    "name": "Tech Solutions Inc",
+    "founded": 2020,
+    "employees": [
+      {
+        "id": 1,
+        "name": "Alice Johnson",
+        "position": "Software Engineer",
+        "skills": ["JavaScript", "Python", "React"],
+        "active": true
+      },
+      {
+        "id": 2,
+        "name": "Bob Smith",
+        "position": "Product Manager",
+        "skills": ["Strategy", "Analytics", "Leadership"],
+        "active": true
+      }
+    ],
+    "locations": ["New York", "San Francisco", "Austin"],
+    "revenue": 2500000
+  }
+}`;
+                } else {
+                    this.elements.inputText.value = `<?xml version="1.0" encoding="UTF-8"?>
+<company>
+  <name>Tech Solutions Inc</name>
+  <founded>2020</founded>
+  <employees>
+    <item>
+      <id>1</id>
+      <name>Alice Johnson</name>
+      <position>Software Engineer</position>
+      <skills>
+        <item>JavaScript</item>
+        <item>Python</item>
+        <item>React</item>
+      </skills>
+      <active>true</active>
+    </item>
+    <item>
+      <id>2</id>
+      <name>Bob Smith</name>
+      <position>Product Manager</position>
+      <skills>
+        <item>Strategy</item>
+        <item>Analytics</item>
+        <item>Leadership</item>
+      </skills>
+      <active>true</active>
+    </item>
+  </employees>
+  <locations>
+    <item>New York</item>
+    <item>San Francisco</item>
+    <item>Austin</item>
+  </locations>
+  <revenue>2500000</revenue>
+</company>`;
+                }
+                
+                this.elements.conversionStatus.textContent = 'Sample data loaded';
+            }
+
+            async copyOutput() {
+                const outputElement = this.elements.outputText.querySelector('pre code');
+                if (!outputElement) return;
+
+                try {
+                    await navigator.clipboard.writeText(outputElement.textContent);
+                    this.elements.conversionStatus.textContent = 'Output copied to clipboard';
+                } catch (error) {
+                    this.showError('Failed to copy to clipboard');
+                }
+            }
+
+            downloadOutput() {
+                const outputElement = this.elements.outputText.querySelector('pre code');
+                if (!outputElement) return;
+
+                const isJsonToXml = this.elements.jsonToXmlRadio.checked;
+                const extension = isJsonToXml ? 'xml' : 'json';
+                const mimeType = isJsonToXml ? 'application/xml' : 'application/json';
+                
+                const blob = new Blob([outputElement.textContent], { type: mimeType });
+                const url = URL.createObjectURL(blob);
+                
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `converted.${extension}`;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                
+                this.elements.conversionStatus.textContent = 'File downloaded';
+            }
+
+            onInputChange() {
+                if (this.elements.inputText.value.trim()) {
+                    this.elements.conversionStatus.textContent = 'Ready to convert';
+                } else {
+                    this.elements.conversionStatus.textContent = 'Enter data to convert';
+                }
+            }
+
+            escapeHtml(text) {
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+        }
+
+        // Initialize the converter when the page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONXMLConverter();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Utilities - Specialized JSON Analysis Tools | FunTools</title>
+    <meta name="description" content="Specialized JSON utility tools including analyzer for structure insights and escape/unescape for string encoding. Professional JSON analysis and processing utilities.">
+    <meta name="keywords" content="json analyzer, json utilities, json analysis, json structure, json statistics, json tools">
+    <link rel="canonical" href="https://funtools.tech/categories/utilities.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="JSON Utilities - Specialized JSON Analysis Tools">
+    <meta property="og:description" content="Specialized JSON utility tools including analyzer for structure insights and escape/unescape for string encoding.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/categories/utilities.html">
+    
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "JSON Utilities",
+        "description": "Specialized JSON utility tools collection",
+        "url": "https://funtools.tech/categories/utilities.html",
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {
+                    "@type": "SoftwareApplication",
+                    "name": "JSON Analyzer",
+                    "url": "https://funtools.tech/json-analyzer.html"
+                }
+            ]
+        }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="../assets/css/design-system.css">
+    <link rel="stylesheet" href="../assets/css/accessibility.css">
+</head>
+<body class="min-h-screen bg-gray-50">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <main class="container-xl pt-8 pb-12">
+        <!-- Page Header -->
+        <div class="text-center mb-12">
+            <div class="card-icon w-16 h-16 bg-gradient-to-br from-amber-500 to-orange-600 rounded-2xl mb-6 shadow-lg mx-auto">
+                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                </svg>
+            </div>
+            <h1 class="text-4xl font-bold text-gray-900 mb-4">JSON Utilities</h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Specialized JSON analysis and processing utilities for deep insights into data structure, statistics, and advanced JSON operations.
+            </p>
+        </div>
+
+        <!-- Search and Filter Section -->
+        <div class="card mb-8">
+            <div class="card-body">
+                <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+                    <div class="relative flex-1 max-w-md">
+                        <input type="text" 
+                               id="category-search" 
+                               class="form-input pl-10" 
+                               placeholder="Search utility tools..."
+                               aria-label="Search utility tools">
+                        <svg class="w-4 h-4 text-gray-400 absolute left-3 top-1/2 transform -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <label class="text-sm font-medium text-gray-700">Sort by:</label>
+                        <select id="sort-tools" class="form-select w-auto">
+                            <option value="name">Name</option>
+                            <option value="popularity">Popularity</option>
+                            <option value="recent">Recently Added</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools Grid -->
+        <div id="tools-grid" class="grid md:grid-cols-1 gap-6 mb-12">
+            <!-- JSON Analyzer - Featured Tool -->
+            <div class="card" data-tool-name="JSON Analyzer" data-popularity="5">
+                <div class="card-body">
+                    <div class="flex items-center gap-6 mb-8">
+                        <div class="card-icon w-16 h-16 bg-gradient-to-br from-teal-500 to-cyan-600 rounded-2xl shadow-lg">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-bold text-gray-900 mb-2">JSON Analyzer</h2>
+                            <p class="text-gray-600">Comprehensive JSON structure analysis and statistics</p>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8 mb-8">
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 mb-4">Analysis Features</h3>
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-6 h-6 bg-teal-100 rounded-lg flex items-center justify-center">
+                                        <svg class="w-3 h-3 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    <span class="text-sm text-gray-700">Structure depth analysis</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <div class="w-6 h-6 bg-teal-100 rounded-lg flex items-center justify-center">
+                                        <svg class="w-3 h-3 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    <span class="text-sm text-gray-700">Key and value statistics</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <div class="w-6 h-6 bg-teal-100 rounded-lg flex items-center justify-center">
+                                        <svg class="w-3 h-3 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    <span class="text-sm text-gray-700">Data type distribution</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <div class="w-6 h-6 bg-teal-100 rounded-lg flex items-center justify-center">
+                                        <svg class="w-3 h-3 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                                        </svg>
+                                    </div>
+                                    <span class="text-sm text-gray-700">Schema inference</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-lg font-semibold text-gray-900 mb-4">Use Cases</h3>
+                            <div class="space-y-3">
+                                <div class="p-3 bg-gray-50 rounded-lg">
+                                    <h4 class="font-medium text-gray-900 text-sm mb-1">API Response Analysis</h4>
+                                    <p class="text-xs text-gray-600">Understand API response structure and data patterns</p>
+                                </div>
+                                <div class="p-3 bg-gray-50 rounded-lg">
+                                    <h4 class="font-medium text-gray-900 text-sm mb-1">Data Quality Assessment</h4>
+                                    <p class="text-xs text-gray-600">Identify data inconsistencies and quality issues</p>
+                                </div>
+                                <div class="p-3 bg-gray-50 rounded-lg">
+                                    <h4 class="font-medium text-gray-900 text-sm mb-1">Schema Documentation</h4>
+                                    <p class="text-xs text-gray-600">Generate documentation from existing JSON data</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <span class="px-3 py-1 text-sm bg-teal-100 text-teal-700 rounded-full">Analysis</span>
+                            <span class="px-3 py-1 text-sm bg-cyan-100 text-cyan-700 rounded-full">Statistics</span>
+                            <span class="px-3 py-1 text-sm bg-blue-100 text-blue-700 rounded-full">Visualization</span>
+                        </div>
+                        <a href="../json-analyzer.html" class="btn btn-primary">Analyze JSON</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Coming Soon Tools -->
+        <div class="card mb-8">
+            <div class="card-body">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">More Utilities Coming Soon</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="card opacity-75">
+                        <div class="card-body">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="card-icon w-12 h-12 bg-gradient-to-br from-violet-500 to-purple-600 rounded-xl">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="card-title">JSON Schema Generator</h3>
+                                    <p class="card-subtitle">Generate JSON Schema from data</p>
+                                </div>
+                            </div>
+                            <p class="card-description mb-4">
+                                Automatically generate JSON Schema definitions from your JSON data for validation and documentation.
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <span class="px-2 py-1 text-xs bg-violet-100 text-violet-700 rounded-full">Coming Soon</span>
+                                <button disabled class="btn btn-secondary opacity-50 cursor-not-allowed">Coming Soon</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card opacity-75">
+                        <div class="card-body">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="card-icon w-12 h-12 bg-gradient-to-br from-rose-500 to-pink-600 rounded-xl">
+                                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="card-title">JSON Path Finder</h3>
+                                    <p class="card-subtitle">Find paths to values</p>
+                                </div>
+                            </div>
+                            <p class="card-description mb-4">
+                                Find JSONPath expressions to access specific values in complex JSON structures with visual path highlighting.
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <span class="px-2 py-1 text-xs bg-rose-100 text-rose-700 rounded-full">Coming Soon</span>
+                                <button disabled class="btn btn-secondary opacity-50 cursor-not-allowed">Coming Soon</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Utility Guide -->
+        <div class="card mb-8">
+            <div class="card-body">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">JSON Analysis Best Practices</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="card-icon w-12 h-12 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl mx-auto mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Validate First</h3>
+                        <p class="text-sm text-gray-600">Always ensure your JSON is valid before analyzing structure and statistics.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="card-icon w-12 h-12 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl mx-auto mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Sample Data</h3>
+                        <p class="text-sm text-gray-600">Use representative sample data to get accurate insights about your JSON structure.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="card-icon w-12 h-12 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl mx-auto mb-4">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900 mb-2">Document Insights</h3>
+                        <p class="text-sm text-gray-600">Use analysis results to document your data structure and create better schemas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Categories -->
+        <div class="card">
+            <div class="card-body">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">Explore Other Tool Categories</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <a href="formatters.html" class="card card-interactive">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="font-semibold text-gray-900">Formatters</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Format, beautify, minify, and sort JSON</p>
+                        </div>
+                    </a>
+                    
+                    <a href="validators.html" class="card card-interactive">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="font-semibold text-gray-900">Validators</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Validate, edit, and analyze JSON structure</p>
+                        </div>
+                    </a>
+                    
+                    <a href="converters.html" class="card card-interactive">
+                        <div class="card-body">
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-10 h-10 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                                    </svg>
+                                </div>
+                                <h3 class="font-semibold text-gray-900">Converters</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Convert between JSON, XML, CSV, and YAML</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="../assets/js/shared.js"></script>
+    <script src="../assets/js/search.js"></script>
+    <script>
+        // Load header and footer components
+        FunTools.Components.loadAllComponents();
+
+        // Category page functionality
+        class CategoryPage {
+            constructor() {
+                this.searchInput = document.getElementById('category-search');
+                this.sortSelect = document.getElementById('sort-tools');
+                this.toolsGrid = document.getElementById('tools-grid');
+                this.tools = Array.from(this.toolsGrid.querySelectorAll('.card[data-tool-name]'));
+                
+                this.init();
+            }
+            
+            init() {
+                if (this.searchInput) {
+                    this.searchInput.addEventListener('input', (e) => this.handleSearch(e.target.value));
+                }
+                
+                if (this.sortSelect) {
+                    this.sortSelect.addEventListener('change', (e) => this.handleSort(e.target.value));
+                }
+            }
+            
+            handleSearch(query) {
+                const searchTerm = query.toLowerCase().trim();
+                
+                this.tools.forEach(tool => {
+                    const toolName = tool.dataset.toolName.toLowerCase();
+                    const toolDescription = tool.querySelector('.card-description').textContent.toLowerCase();
+                    const tags = Array.from(tool.querySelectorAll('span')).map(span => span.textContent.toLowerCase()).join(' ');
+                    
+                    const matches = toolName.includes(searchTerm) || 
+                                  toolDescription.includes(searchTerm) || 
+                                  tags.includes(searchTerm);
+                    
+                    tool.style.display = matches ? 'block' : 'none';
+                });
+                
+                this.updateResultsCount();
+            }
+            
+            handleSort(sortBy) {
+                const sortedTools = [...this.tools].sort((a, b) => {
+                    switch (sortBy) {
+                        case 'name':
+                            return a.dataset.toolName.localeCompare(b.dataset.toolName);
+                        case 'popularity':
+                            return parseInt(b.dataset.popularity) - parseInt(a.dataset.popularity);
+                        case 'recent':
+                            // For demo purposes, reverse alphabetical order
+                            return b.dataset.toolName.localeCompare(a.dataset.toolName);
+                        default:
+                            return 0;
+                    }
+                });
+                
+                // Re-append tools in sorted order
+                sortedTools.forEach(tool => this.toolsGrid.appendChild(tool));
+            }
+            
+            updateResultsCount() {
+                const visibleTools = this.tools.filter(tool => tool.style.display !== 'none');
+                const totalTools = this.tools.length;
+                
+                // You could add a results counter here if needed
+                console.log(`Showing ${visibleTools.length} of ${totalTools} tools`);
+            }
+        }
+        
+        // Initialize category page functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            new CategoryPage();
+        });
+    </script>
+</body>
+</html>

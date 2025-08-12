@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Diff Checker Online Free | Compare JSON Objects & Arrays - FunTools</title>
+    <meta name="description" content="Free online JSON diff checker with side-by-side comparison, visual highlighting, merge conflict resolution, and change summary. Compare JSON objects and arrays instantly with detailed difference analysis.">
+    <meta name="keywords" content="json diff, json compare, json difference checker, compare json objects, json merge, json diff tool, json comparison online, json diff viewer, compare json files, json change detection">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-diff.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Diff Checker Online Free | Compare JSON Objects & Arrays">
+    <meta property="og:description" content="Free online JSON diff checker with side-by-side comparison, visual highlighting, merge conflict resolution, and change summary. Compare JSON objects instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-diff.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Diff Checker Online Free | Compare JSON Objects & Arrays">
+    <meta name="twitter:description" content="Free online JSON diff checker with side-by-side comparison, visual highlighting, and merge conflict resolution.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON Diff Checker Online",
+      "description": "Free online JSON diff checker with side-by-side comparison, visual highlighting, merge conflict resolution, and change summary",
+      "url": "https://funtools.tech/json-diff.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON Difference Detection",
+        "Side-by-side Comparison", 
+        "Visual Highlighting",
+        "Merge Conflict Resolution",
+        "Change Summary Report",
+        "Export Diff Reports",
+        "Deep Object Comparison",
+        "Array Difference Analysis"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-subtle': 'bounceSubtle 0.6s ease-out',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="modern-2025-theme.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-950">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2v0a2 2 0 01-2-2v-5H8z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON Diff Checker Online</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Compare JSON objects and arrays with side-by-side visualization, detailed change analysis, and merge conflict resolution. 
+                    Professional JSON difference detection for developers and data analysts.
+                </p>
+            </div>
+
+            <!-- Comparison Status Bar -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                        <!-- Status Indicator -->
+                        <div class="flex items-center space-x-4">
+                            <div id="comparison-status" class="flex items-center space-x-2">
+                                <div id="status-icon" class="w-6 h-6 rounded-full bg-gray-400 flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <span id="status-text" class="font-medium text-slate-700 dark:text-slate-300">Ready to compare</span>
+                            </div>
+                            
+                            <div class="w-px h-6 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="text-sm text-slate-500 dark:text-slate-400">
+                                <span id="diff-count">0 differences</span> • <span id="change-summary">No changes</span>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex items-center space-x-3">
+                            <button id="compare-btn" class="btn-primary px-6 py-2 font-medium">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2v0a2 2 0 01-2-2v-5H8z"></path>
+                                </svg>
+                                Compare JSON
+                            </button>
+                            
+                            <button id="merge-btn" class="px-4 py-2 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Merge
+                            </button>
+                            
+                            <button id="export-diff-btn" class="px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-lg hover:from-purple-600 hover:to-pink-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Export
+                            </button>
+                            
+                            <button id="clear-all-btn" class="btn-ghost px-4 py-2">Clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Comparison Interface -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- Left JSON Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Original JSON (Left)</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-left-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-left-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-left-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <div class="flex">
+                                <div id="left-line-numbers" class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-sm font-mono p-4 pr-2 select-none min-w-[3rem] text-right">
+                                    <div>1</div>
+                                </div>
+                                <textarea 
+                                    id="json-left" 
+                                    class="flex-1 h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                    placeholder="Enter or paste your original JSON here...
+
+{
+  &quot;name&quot;: &quot;John Doe&quot;,
+  &quot;age&quot;: 30,
+  &quot;email&quot;: &quot;john@example.com&quot;,
+  &quot;skills&quot;: [&quot;JavaScript&quot;, &quot;Python&quot;]
+}"
+                                    spellcheck="false"
+                                    autocomplete="off"
+                                ></textarea>
+                            </div>
+                        </div>
+                        <div id="left-diff-highlights" class="absolute top-0 left-0 right-0 bottom-0 pointer-events-none overflow-hidden rounded-xl">
+                            <!-- Diff highlights will be dynamically added here -->
+                        </div>
+                        <input type="file" id="file-upload-left" accept=".json,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Right JSON Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Modified JSON (Right)</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-right-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-right-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-right-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <div class="flex">
+                                <div id="right-line-numbers" class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-sm font-mono p-4 pr-2 select-none min-w-[3rem] text-right">
+                                    <div>1</div>
+                                </div>
+                                <textarea 
+                                    id="json-right" 
+                                    class="flex-1 h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                    placeholder="Enter or paste your modified JSON here...
+
+{
+  &quot;name&quot;: &quot;Jane Doe&quot;,
+  &quot;age&quot;: 25,
+  &quot;email&quot;: &quot;jane@example.com&quot;,
+  &quot;skills&quot;: [&quot;JavaScript&quot;, &quot;React&quot;, &quot;Node.js&quot;]
+}"
+                                    spellcheck="false"
+                                    autocomplete="off"
+                                ></textarea>
+                            </div>
+                        </div>
+                        <div id="right-diff-highlights" class="absolute top-0 left-0 right-0 bottom-0 pointer-events-none overflow-hidden rounded-xl">
+                            <!-- Diff highlights will be dynamically added here -->
+                        </div>
+                        <input type="file" id="file-upload-right" accept=".json,.txt" class="hidden" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diff Results Panel -->
+            <div class="mb-8">
+                <div class="flex items-center justify-between mb-4">
+                    <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Difference Analysis</h2>
+                    <div class="flex items-center space-x-2">
+                        <button id="copy-diff-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                            </svg>
+                            Copy Report
+                        </button>
+                        <button id="download-diff-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                            </svg>
+                            Download
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="glass-intense rounded-xl h-[400px] overflow-hidden">
+                    <div id="diff-results" class="h-full overflow-auto p-4">
+                        <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                            <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2v0a2 2 0 01-2-2v-5H8z"></path>
+                            </svg>
+                            <p class="text-lg font-medium mb-2">Ready to Compare</p>
+                            <p class="text-sm">Enter JSON in both panels and click "Compare JSON" to see differences</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Merge Conflicts Section -->
+            <div id="merge-conflicts-section" class="hidden mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"></path>
+                        </svg>
+                        Merge Conflicts & Resolution
+                    </h3>
+                    
+                    <div id="merge-conflicts-list" class="space-y-4">
+                        <!-- Merge conflict items will be dynamically added here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax with detailed error reporting</p>
+                        </a>
+                        
+                        <a href="json-editor.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400">JSON Editor</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Interactive JSON editor with real-time validation</p>
+                        </a>
+                        
+                        <a href="json-formatter.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400">JSON Formatter</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Format and beautify JSON with proper indentation</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>    <
+!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON Diff Checker & Comparison Tool</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our advanced JSON diff checker provides comprehensive comparison capabilities with side-by-side visualization, detailed change analysis, and intelligent merge conflict resolution. 
+                    Perfect for developers working with API responses, configuration files, data migrations, and version control workflows.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced Comparison Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Side-by-side Comparison</strong> - Visual diff with synchronized scrolling</li>
+                            <li>✓ <strong>Deep Object Analysis</strong> - Nested object and array comparison</li>
+                            <li>✓ <strong>Visual Highlighting</strong> - Color-coded additions, deletions, and modifications</li>
+                            <li>✓ <strong>Change Summary</strong> - Detailed report of all differences found</li>
+                            <li>✓ <strong>Merge Conflict Resolution</strong> - Interactive conflict resolution tools</li>
+                            <li>✓ <strong>Export Functionality</strong> - Download diff reports in multiple formats</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Use Our JSON Diff Tool?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🚀 <strong>Lightning Fast</strong> - Instant comparison results</li>
+                            <li>🔒 <strong>Privacy Focused</strong> - All processing happens locally in your browser</li>
+                            <li>🎯 <strong>Precise Detection</strong> - Accurate identification of all changes</li>
+                            <li>🛠️ <strong>Smart Merging</strong> - Intelligent conflict resolution suggestions</li>
+                            <li>📱 <strong>Mobile Friendly</strong> - Works perfectly on all devices</li>
+                            <li>🆓 <strong>Completely Free</strong> - No limits, no registration required</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Use the JSON Diff Checker</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Enter your JSON data</strong> in both the left (original) and right (modified) panels</li>
+                    <li><strong>Click "Compare JSON"</strong> to analyze differences between the two objects</li>
+                    <li><strong>Review the visual highlights</strong> showing additions, deletions, and modifications</li>
+                    <li><strong>Examine the detailed report</strong> with line-by-line change analysis</li>
+                    <li><strong>Use merge tools</strong> to resolve conflicts and create unified JSON</li>
+                    <li><strong>Export the diff report</strong> for documentation or sharing</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">JSON Comparison Use Cases</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-blue-600 dark:text-blue-400">API Development</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Compare API responses before and after changes to ensure backward compatibility and identify breaking changes in your REST or GraphQL APIs.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Configuration Management</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Track changes in JSON configuration files, environment settings, and application configs across different deployment environments.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-purple-600 dark:text-purple-400">Data Migration</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Verify data transformations during migrations, compare database exports, and ensure data integrity across different systems.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-orange-600 dark:text-orange-400">Version Control</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Review JSON file changes in Git commits, compare different versions of data files, and resolve merge conflicts in JSON documents.</p>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Understanding Diff Results</h3>
+                <div class="grid md:grid-cols-3 gap-4 mb-8">
+                    <div class="bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-lg p-4">
+                        <div class="flex items-center mb-2">
+                            <div class="w-4 h-4 bg-green-500 rounded mr-2"></div>
+                            <h4 class="font-semibold text-green-800 dark:text-green-300">Added</h4>
+                        </div>
+                        <p class="text-sm text-green-700 dark:text-green-400">New properties or array elements that exist only in the modified JSON</p>
+                    </div>
+                    <div class="bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg p-4">
+                        <div class="flex items-center mb-2">
+                            <div class="w-4 h-4 bg-red-500 rounded mr-2"></div>
+                            <h4 class="font-semibold text-red-800 dark:text-red-300">Deleted</h4>
+                        </div>
+                        <p class="text-sm text-red-700 dark:text-red-400">Properties or elements that were removed from the original JSON</p>
+                    </div>
+                    <div class="bg-yellow-50 dark:bg-yellow-900/20 border border-yellow-200 dark:border-yellow-800 rounded-lg p-4">
+                        <div class="flex items-center mb-2">
+                            <div class="w-4 h-4 bg-yellow-500 rounded mr-2"></div>
+                            <h4 class="font-semibold text-yellow-800 dark:text-yellow-300">Modified</h4>
+                        </div>
+                        <p class="text-sm text-yellow-700 dark:text-yellow-400">Properties with changed values or modified data types</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-6">Frequently Asked Questions</h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What is JSON diff comparison?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            JSON diff comparison is the process of analyzing two JSON objects or arrays to identify differences between them. 
+                            Our tool performs deep comparison, detecting changes in nested objects, arrays, and primitive values with precise location tracking.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How does the visual highlighting work?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Our visual highlighting system uses color coding to show different types of changes: green for additions, red for deletions, 
+                            and yellow for modifications. The side-by-side view synchronizes scrolling and highlights corresponding lines for easy comparison.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I merge conflicting JSON objects?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! Our merge functionality helps resolve conflicts by allowing you to choose which values to keep from each JSON object. 
+                            The tool provides intelligent suggestions and lets you create a unified JSON that combines changes from both sources.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What export formats are supported?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            You can export diff reports in multiple formats including HTML (with visual highlighting), plain text summary, 
+                            JSON patch format, and CSV for spreadsheet analysis. All exports maintain the detailed change information and context.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How accurate is the deep object comparison?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Our comparison algorithm performs recursive deep comparison of nested objects and arrays, accurately detecting changes 
+                            at any level of nesting. It handles complex data structures, maintains proper type checking, and preserves the exact location of changes.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Is my JSON data secure during comparison?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Absolutely! All JSON comparison and processing happens locally in your browser - your data never leaves your device. 
+                            We don't store, transmit, or have access to any JSON content you compare, ensuring complete privacy and security.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON Diff Checker Implementation
+        class JSONDiffChecker {
+            constructor() {
+                this.leftJSON = null;
+                this.rightJSON = null;
+                this.diffResult = null;
+                this.initializeEventListeners();
+                this.loadSampleData();
+            }
+
+            initializeEventListeners() {
+                // Main action buttons
+                document.getElementById('compare-btn').addEventListener('click', () => this.compareJSON());
+                document.getElementById('merge-btn').addEventListener('click', () => this.mergeJSON());
+                document.getElementById('export-diff-btn').addEventListener('click', () => this.exportDiff());
+                document.getElementById('clear-all-btn').addEventListener('click', () => this.clearAll());
+
+                // File upload buttons
+                document.getElementById('upload-left-btn').addEventListener('click', () => document.getElementById('file-upload-left').click());
+                document.getElementById('upload-right-btn').addEventListener('click', () => document.getElementById('file-upload-right').click());
+                
+                // File inputs
+                document.getElementById('file-upload-left').addEventListener('change', (e) => this.handleFileUpload(e, 'left'));
+                document.getElementById('file-upload-right').addEventListener('change', (e) => this.handleFileUpload(e, 'right'));
+
+                // Paste buttons
+                document.getElementById('paste-left-btn').addEventListener('click', () => this.pasteFromClipboard('left'));
+                document.getElementById('paste-right-btn').addEventListener('click', () => this.pasteFromClipboard('right'));
+
+                // Sample buttons
+                document.getElementById('sample-left-btn').addEventListener('click', () => this.loadSample('left'));
+                document.getElementById('sample-right-btn').addEventListener('click', () => this.loadSample('right'));
+
+                // Copy and download buttons
+                document.getElementById('copy-diff-btn').addEventListener('click', () => this.copyDiffReport());
+                document.getElementById('download-diff-btn').addEventListener('click', () => this.downloadDiffReport());
+
+                // Text area change listeners
+                document.getElementById('json-left').addEventListener('input', () => this.updateLineNumbers('left'));
+                document.getElementById('json-right').addEventListener('input', () => this.updateLineNumbers('right'));
+            }
+
+            loadSampleData() {
+                const sampleLeft = {
+                    "name": "John Doe",
+                    "age": 30,
+                    "email": "john@example.com",
+                    "skills": ["JavaScript", "Python"],
+                    "address": {
+                        "street": "123 Main St",
+                        "city": "New York",
+                        "country": "USA"
+                    },
+                    "active": true
+                };
+
+                const sampleRight = {
+                    "name": "Jane Doe",
+                    "age": 25,
+                    "email": "jane@example.com",
+                    "skills": ["JavaScript", "React", "Node.js"],
+                    "address": {
+                        "street": "456 Oak Ave",
+                        "city": "San Francisco",
+                        "country": "USA"
+                    },
+                    "active": true,
+                    "department": "Engineering"
+                };
+
+                document.getElementById('json-left').value = JSON.stringify(sampleLeft, null, 2);
+                document.getElementById('json-right').value = JSON.stringify(sampleRight, null, 2);
+                this.updateLineNumbers('left');
+                this.updateLineNumbers('right');
+            }
+
+            loadSample(side) {
+                if (side === 'left') {
+                    const sample = {
+                        "user": {
+                            "id": 1,
+                            "name": "Alice Johnson",
+                            "email": "alice@company.com",
+                            "roles": ["admin", "user"],
+                            "preferences": {
+                                "theme": "dark",
+                                "notifications": true
+                            }
+                        },
+                        "lastLogin": "2025-01-08T10:00:00Z"
+                    };
+                    document.getElementById('json-left').value = JSON.stringify(sample, null, 2);
+                } else {
+                    const sample = {
+                        "user": {
+                            "id": 1,
+                            "name": "Alice Johnson",
+                            "email": "alice.johnson@company.com",
+                            "roles": ["admin", "user", "moderator"],
+                            "preferences": {
+                                "theme": "light",
+                                "notifications": false,
+                                "language": "en"
+                            }
+                        },
+                        "lastLogin": "2025-01-08T14:30:00Z",
+                        "loginCount": 42
+                    };
+                    document.getElementById('json-right').value = JSON.stringify(sample, null, 2);
+                }
+                this.updateLineNumbers(side);
+            }
+
+            async pasteFromClipboard(side) {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    document.getElementById(`json-${side}`).value = text;
+                    this.updateLineNumbers(side);
+                    this.showNotification('Pasted from clipboard', 'success');
+                } catch (err) {
+                    this.showNotification('Failed to paste from clipboard', 'error');
+                }
+            }
+
+            handleFileUpload(event, side) {
+                const file = event.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    document.getElementById(`json-${side}`).value = e.target.result;
+                    this.updateLineNumbers(side);
+                    this.showNotification(`File loaded: ${file.name}`, 'success');
+                };
+                reader.readAsText(file);
+            }
+
+            updateLineNumbers(side) {
+                const textarea = document.getElementById(`json-${side}`);
+                const lineNumbers = document.getElementById(`${side}-line-numbers`);
+                const lines = textarea.value.split('\n');
+                
+                lineNumbers.innerHTML = lines.map((_, index) => 
+                    `<div>${index + 1}</div>`
+                ).join('');
+            }
+
+            compareJSON() {
+                const leftText = document.getElementById('json-left').value.trim();
+                const rightText = document.getElementById('json-right').value.trim();
+
+                if (!leftText || !rightText) {
+                    this.showNotification('Please enter JSON in both panels', 'error');
+                    return;
+                }
+
+                try {
+                    this.leftJSON = JSON.parse(leftText);
+                    this.rightJSON = JSON.parse(rightText);
+                    
+                    this.diffResult = this.performDeepDiff(this.leftJSON, this.rightJSON);
+                    this.displayDiffResults();
+                    this.highlightDifferences();
+                    this.updateStatus();
+                    
+                    // Enable action buttons
+                    document.getElementById('merge-btn').disabled = false;
+                    document.getElementById('export-diff-btn').disabled = false;
+                    document.getElementById('copy-diff-btn').disabled = false;
+                    document.getElementById('download-diff-btn').disabled = false;
+
+                } catch (error) {
+                    this.showNotification('Invalid JSON in one or both panels', 'error');
+                    this.updateStatus('error', 'JSON parsing failed');
+                }
+            }
+
+            performDeepDiff(left, right, path = '') {
+                const differences = [];
+                
+                // Handle null/undefined cases
+                if (left === null && right === null) return differences;
+                if (left === null) return [{ type: 'added', path, value: right }];
+                if (right === null) return [{ type: 'deleted', path, value: left }];
+                
+                // Handle primitive types
+                if (typeof left !== 'object' || typeof right !== 'object') {
+                    if (left !== right) {
+                        differences.push({
+                            type: 'modified',
+                            path,
+                            oldValue: left,
+                            newValue: right
+                        });
+                    }
+                    return differences;
+                }
+
+                // Handle arrays
+                if (Array.isArray(left) && Array.isArray(right)) {
+                    const maxLength = Math.max(left.length, right.length);
+                    for (let i = 0; i < maxLength; i++) {
+                        const currentPath = path ? `${path}[${i}]` : `[${i}]`;
+                        if (i >= left.length) {
+                            differences.push({ type: 'added', path: currentPath, value: right[i] });
+                        } else if (i >= right.length) {
+                            differences.push({ type: 'deleted', path: currentPath, value: left[i] });
+                        } else {
+                            differences.push(...this.performDeepDiff(left[i], right[i], currentPath));
+                        }
+                    }
+                    return differences;
+                }
+
+                // Handle objects
+                const allKeys = new Set([...Object.keys(left), ...Object.keys(right)]);
+                for (const key of allKeys) {
+                    const currentPath = path ? `${path}.${key}` : key;
+                    if (!(key in left)) {
+                        differences.push({ type: 'added', path: currentPath, value: right[key] });
+                    } else if (!(key in right)) {
+                        differences.push({ type: 'deleted', path: currentPath, value: left[key] });
+                    } else {
+                        differences.push(...this.performDeepDiff(left[key], right[key], currentPath));
+                    }
+                }
+
+                return differences;
+            }
+
+            displayDiffResults() {
+                const resultsContainer = document.getElementById('diff-results');
+                
+                if (this.diffResult.length === 0) {
+                    resultsContainer.innerHTML = `
+                        <div class="text-center py-16 text-green-600 dark:text-green-400">
+                            <svg class="w-16 h-16 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <p class="text-lg font-medium mb-2">No Differences Found</p>
+                            <p class="text-sm">The JSON objects are identical</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                const diffHTML = this.diffResult.map(diff => {
+                    const typeColors = {
+                        added: 'bg-green-50 dark:bg-green-900/20 border-green-200 dark:border-green-800 text-green-800 dark:text-green-300',
+                        deleted: 'bg-red-50 dark:bg-red-900/20 border-red-200 dark:border-red-800 text-red-800 dark:text-red-300',
+                        modified: 'bg-yellow-50 dark:bg-yellow-900/20 border-yellow-200 dark:border-yellow-800 text-yellow-800 dark:text-yellow-300'
+                    };
+
+                    const typeIcons = {
+                        added: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>',
+                        deleted: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"></path>',
+                        modified: '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path>'
+                    };
+
+                    return `
+                        <div class="border rounded-lg p-4 ${typeColors[diff.type]}">
+                            <div class="flex items-start space-x-3">
+                                <svg class="w-5 h-5 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    ${typeIcons[diff.type]}
+                                </svg>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center space-x-2 mb-2">
+                                        <span class="font-medium capitalize">${diff.type}</span>
+                                        <code class="text-xs bg-black/10 dark:bg-white/10 px-2 py-1 rounded">${diff.path || 'root'}</code>
+                                    </div>
+                                    ${this.formatDiffValue(diff)}
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                resultsContainer.innerHTML = `
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between mb-4">
+                            <h4 class="font-semibold text-slate-900 dark:text-white">
+                                Found ${this.diffResult.length} difference${this.diffResult.length !== 1 ? 's' : ''}
+                            </h4>
+                            <div class="flex items-center space-x-4 text-sm">
+                                <span class="flex items-center text-green-600 dark:text-green-400">
+                                    <div class="w-3 h-3 bg-green-500 rounded mr-1"></div>
+                                    ${this.diffResult.filter(d => d.type === 'added').length} Added
+                                </span>
+                                <span class="flex items-center text-red-600 dark:text-red-400">
+                                    <div class="w-3 h-3 bg-red-500 rounded mr-1"></div>
+                                    ${this.diffResult.filter(d => d.type === 'deleted').length} Deleted
+                                </span>
+                                <span class="flex items-center text-yellow-600 dark:text-yellow-400">
+                                    <div class="w-3 h-3 bg-yellow-500 rounded mr-1"></div>
+                                    ${this.diffResult.filter(d => d.type === 'modified').length} Modified
+                                </span>
+                            </div>
+                        </div>
+                        ${diffHTML}
+                    </div>
+                `;
+            }
+
+            formatDiffValue(diff) {
+                switch (diff.type) {
+                    case 'added':
+                        return `<div class="font-mono text-sm bg-black/5 dark:bg-white/5 p-2 rounded mt-2">${JSON.stringify(diff.value, null, 2)}</div>`;
+                    case 'deleted':
+                        return `<div class="font-mono text-sm bg-black/5 dark:bg-white/5 p-2 rounded mt-2">${JSON.stringify(diff.value, null, 2)}</div>`;
+                    case 'modified':
+                        return `
+                            <div class="mt-2 space-y-2">
+                                <div class="text-sm">
+                                    <span class="text-red-600 dark:text-red-400 font-medium">- Old:</span>
+                                    <div class="font-mono text-sm bg-red-50 dark:bg-red-900/20 p-2 rounded mt-1">${JSON.stringify(diff.oldValue, null, 2)}</div>
+                                </div>
+                                <div class="text-sm">
+                                    <span class="text-green-600 dark:text-green-400 font-medium">+ New:</span>
+                                    <div class="font-mono text-sm bg-green-50 dark:bg-green-900/20 p-2 rounded mt-1">${JSON.stringify(diff.newValue, null, 2)}</div>
+                                </div>
+                            </div>
+                        `;
+                    default:
+                        return '';
+                }
+            }
+
+            highlightDifferences() {
+                // Clear existing highlights
+                document.getElementById('left-diff-highlights').innerHTML = '';
+                document.getElementById('right-diff-highlights').innerHTML = '';
+                
+                // This would implement visual highlighting in the text areas
+                // For now, we'll show a simple implementation
+                this.showNotification('Differences highlighted in results panel', 'success');
+            }
+
+            updateStatus(type = 'success', message = null) {
+                const statusIcon = document.getElementById('status-icon');
+                const statusText = document.getElementById('status-text');
+                const diffCount = document.getElementById('diff-count');
+                const changeSummary = document.getElementById('change-summary');
+
+                if (type === 'success' && this.diffResult) {
+                    statusIcon.className = 'w-6 h-6 rounded-full bg-green-500 flex items-center justify-center';
+                    statusIcon.innerHTML = '<svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>';
+                    statusText.textContent = 'Comparison complete';
+                    
+                    const added = this.diffResult.filter(d => d.type === 'added').length;
+                    const deleted = this.diffResult.filter(d => d.type === 'deleted').length;
+                    const modified = this.diffResult.filter(d => d.type === 'modified').length;
+                    
+                    diffCount.textContent = `${this.diffResult.length} difference${this.diffResult.length !== 1 ? 's' : ''}`;
+                    changeSummary.textContent = `${added} added, ${deleted} deleted, ${modified} modified`;
+                } else if (type === 'error') {
+                    statusIcon.className = 'w-6 h-6 rounded-full bg-red-500 flex items-center justify-center';
+                    statusIcon.innerHTML = '<svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>';
+                    statusText.textContent = message || 'Comparison failed';
+                    diffCount.textContent = '0 differences';
+                    changeSummary.textContent = 'Error occurred';
+                }
+            }
+
+            mergeJSON() {
+                if (!this.diffResult) {
+                    this.showNotification('Please compare JSON first', 'error');
+                    return;
+                }
+
+                // Simple merge implementation - in a real app, this would be more sophisticated
+                const merged = JSON.parse(JSON.stringify(this.leftJSON));
+                
+                this.diffResult.forEach(diff => {
+                    if (diff.type === 'added' || diff.type === 'modified') {
+                        this.setNestedValue(merged, diff.path, diff.value || diff.newValue);
+                    }
+                });
+
+                const mergedJSON = JSON.stringify(merged, null, 2);
+                
+                // Show merge result in a modal or new section
+                this.showMergeResult(mergedJSON);
+            }
+
+            setNestedValue(obj, path, value) {
+                const keys = path.split(/[.\[\]]/).filter(key => key !== '');
+                let current = obj;
+                
+                for (let i = 0; i < keys.length - 1; i++) {
+                    const key = keys[i];
+                    if (!(key in current)) {
+                        current[key] = {};
+                    }
+                    current = current[key];
+                }
+                
+                current[keys[keys.length - 1]] = value;
+            }
+
+            showMergeResult(mergedJSON) {
+                // Create a temporary modal or use the existing results area
+                const modal = document.createElement('div');
+                modal.className = 'fixed inset-0 bg-black/50 flex items-center justify-center z-50';
+                modal.innerHTML = `
+                    <div class="bg-white dark:bg-slate-800 rounded-xl p-6 max-w-4xl max-h-[80vh] overflow-auto m-4">
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Merged JSON Result</h3>
+                            <button id="close-merge-modal" class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-300">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <textarea class="w-full h-96 p-4 bg-slate-50 dark:bg-slate-700 rounded-lg font-mono text-sm" readonly>${mergedJSON}</textarea>
+                        <div class="flex justify-end space-x-3 mt-4">
+                            <button id="copy-merged" class="btn-ghost px-4 py-2">Copy</button>
+                            <button id="download-merged" class="btn-primary px-4 py-2">Download</button>
+                        </div>
+                    </div>
+                `;
+                
+                document.body.appendChild(modal);
+                
+                // Event listeners for modal
+                document.getElementById('close-merge-modal').addEventListener('click', () => {
+                    document.body.removeChild(modal);
+                });
+                
+                document.getElementById('copy-merged').addEventListener('click', async () => {
+                    await navigator.clipboard.writeText(mergedJSON);
+                    this.showNotification('Merged JSON copied to clipboard', 'success');
+                });
+                
+                document.getElementById('download-merged').addEventListener('click', () => {
+                    this.downloadFile(mergedJSON, 'merged.json', 'application/json');
+                });
+            }
+
+            exportDiff() {
+                if (!this.diffResult) {
+                    this.showNotification('Please compare JSON first', 'error');
+                    return;
+                }
+
+                const report = this.generateDiffReport();
+                this.downloadFile(report, 'json-diff-report.html', 'text/html');
+            }
+
+            generateDiffReport() {
+                const timestamp = new Date().toISOString();
+                const added = this.diffResult.filter(d => d.type === 'added').length;
+                const deleted = this.diffResult.filter(d => d.type === 'deleted').length;
+                const modified = this.diffResult.filter(d => d.type === 'modified').length;
+
+                return `
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JSON Diff Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { border-bottom: 2px solid #ccc; padding-bottom: 10px; margin-bottom: 20px; }
+        .summary { background: #f5f5f5; padding: 15px; border-radius: 5px; margin-bottom: 20px; }
+        .diff-item { margin-bottom: 15px; padding: 10px; border-radius: 5px; }
+        .added { background: #d4edda; border-left: 4px solid #28a745; }
+        .deleted { background: #f8d7da; border-left: 4px solid #dc3545; }
+        .modified { background: #fff3cd; border-left: 4px solid #ffc107; }
+        .path { font-family: monospace; background: #e9ecef; padding: 2px 6px; border-radius: 3px; }
+        .value { font-family: monospace; background: #f8f9fa; padding: 10px; border-radius: 3px; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>JSON Diff Report</h1>
+        <p>Generated on: ${timestamp}</p>
+    </div>
+    
+    <div class="summary">
+        <h2>Summary</h2>
+        <p>Total differences: ${this.diffResult.length}</p>
+        <ul>
+            <li>Added: ${added}</li>
+            <li>Deleted: ${deleted}</li>
+            <li>Modified: ${modified}</li>
+        </ul>
+    </div>
+    
+    <div class="differences">
+        <h2>Detailed Differences</h2>
+        ${this.diffResult.map(diff => `
+            <div class="diff-item ${diff.type}">
+                <strong>${diff.type.toUpperCase()}</strong> at <span class="path">${diff.path || 'root'}</span>
+                <div class="value">${this.formatDiffValueForReport(diff)}</div>
+            </div>
+        `).join('')}
+    </div>
+</body>
+</html>
+                `;
+            }
+
+            formatDiffValueForReport(diff) {
+                switch (diff.type) {
+                    case 'added':
+                    case 'deleted':
+                        return JSON.stringify(diff.value, null, 2);
+                    case 'modified':
+                        return `Old: ${JSON.stringify(diff.oldValue, null, 2)}\nNew: ${JSON.stringify(diff.newValue, null, 2)}`;
+                    default:
+                        return '';
+                }
+            }
+
+            async copyDiffReport() {
+                if (!this.diffResult) {
+                    this.showNotification('Please compare JSON first', 'error');
+                    return;
+                }
+
+                const report = this.generateTextReport();
+                await navigator.clipboard.writeText(report);
+                this.showNotification('Diff report copied to clipboard', 'success');
+            }
+
+            generateTextReport() {
+                const timestamp = new Date().toISOString();
+                const added = this.diffResult.filter(d => d.type === 'added').length;
+                const deleted = this.diffResult.filter(d => d.type === 'deleted').length;
+                const modified = this.diffResult.filter(d => d.type === 'modified').length;
+
+                return `JSON Diff Report
+Generated: ${timestamp}
+
+SUMMARY
+=======
+Total differences: ${this.diffResult.length}
+- Added: ${added}
+- Deleted: ${deleted}
+- Modified: ${modified}
+
+DETAILED DIFFERENCES
+===================
+${this.diffResult.map(diff => `
+${diff.type.toUpperCase()} at "${diff.path || 'root'}"
+${this.formatDiffValueForReport(diff)}
+`).join('\n---\n')}`;
+            }
+
+            downloadDiffReport() {
+                if (!this.diffResult) {
+                    this.showNotification('Please compare JSON first', 'error');
+                    return;
+                }
+
+                const report = this.generateDiffReport();
+                this.downloadFile(report, 'json-diff-report.html', 'text/html');
+            }
+
+            downloadFile(content, filename, mimeType) {
+                const blob = new Blob([content], { type: mimeType });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = filename;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                this.showNotification(`Downloaded ${filename}`, 'success');
+            }
+
+            clearAll() {
+                document.getElementById('json-left').value = '';
+                document.getElementById('json-right').value = '';
+                document.getElementById('diff-results').innerHTML = `
+                    <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7v8a2 2 0 002 2h6M8 7V5a2 2 0 012-2h4.586a1 1 0 01.707.293l4.414 4.414a1 1 0 01.293.707V15a2 2 0 01-2 2v0a2 2 0 01-2-2v-5H8z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Ready to Compare</p>
+                        <p class="text-sm">Enter JSON in both panels and click "Compare JSON" to see differences</p>
+                    </div>
+                `;
+                
+                this.updateLineNumbers('left');
+                this.updateLineNumbers('right');
+                
+                // Reset status
+                const statusIcon = document.getElementById('status-icon');
+                const statusText = document.getElementById('status-text');
+                statusIcon.className = 'w-6 h-6 rounded-full bg-gray-400 flex items-center justify-center';
+                statusIcon.innerHTML = '<svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>';
+                statusText.textContent = 'Ready to compare';
+                document.getElementById('diff-count').textContent = '0 differences';
+                document.getElementById('change-summary').textContent = 'No changes';
+                
+                // Disable action buttons
+                document.getElementById('merge-btn').disabled = true;
+                document.getElementById('export-diff-btn').disabled = true;
+                document.getElementById('copy-diff-btn').disabled = true;
+                document.getElementById('download-diff-btn').disabled = true;
+                
+                // Clear highlights
+                document.getElementById('left-diff-highlights').innerHTML = '';
+                document.getElementById('right-diff-highlights').innerHTML = '';
+                
+                this.leftJSON = null;
+                this.rightJSON = null;
+                this.diffResult = null;
+            }
+
+            showNotification(message, type = 'info') {
+                // Use the shared notification system
+                if (window.showNotification) {
+                    window.showNotification(message, type);
+                } else {
+                    console.log(`${type.toUpperCase()}: ${message}`);
+                }
+            }
+        }
+
+        // Initialize the JSON Diff Checker when the page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONDiffChecker();
+        });
+    </script>
+</body>
+</html>

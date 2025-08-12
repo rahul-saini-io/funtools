@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Beautifier Online Free | Advanced JSON Formatting Tool - FunTools</title>
+    <meta name="description" content="Professional JSON beautifier with customizable indentation, color schemes, and before/after comparison. Format JSON with spaces or tabs, custom themes, and advanced formatting options.">
+    <meta name="keywords" content="json beautifier, json formatter, json pretty print, beautify json online, json indentation, json formatting tool, json code formatter, json syntax highlighting">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-beautifier.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Beautifier Online Free | Advanced JSON Formatting Tool">
+    <meta property="og:description" content="Professional JSON beautifier with customizable indentation, color schemes, and before/after comparison. Format JSON with advanced options.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-beautifier.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Beautifier Online Free | Advanced JSON Formatting Tool">
+    <meta name="twitter:description" content="Professional JSON beautifier with customizable indentation, color schemes, and before/after comparison.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON Beautifier Online",
+      "description": "Professional JSON beautifier with customizable indentation, color schemes, and before/after comparison view",
+      "url": "https://funtools.tech/json-beautifier.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON Beautification",
+        "Customizable Indentation",
+        "Color Schemes",
+        "Before/After Comparison",
+        "Syntax Highlighting",
+        "Spaces or Tabs Options",
+        "Key Sorting",
+        "Theme Selection"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-white">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON Beautifier Online</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Advanced JSON beautification with customizable indentation, color schemes, and before/after comparison. 
+                    Professional formatting tool for developers and data analysts.
+                </p>
+            </div>
+
+            <!-- Formatting Options Panel -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"></path>
+                        </svg>
+                        Formatting Options
+                    </h3>
+                    
+                    <div class="grid lg:grid-cols-4 gap-6">
+                        <!-- Indentation Settings -->
+                        <div class="space-y-3">
+                            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300">Indentation</label>
+                            <div class="space-y-2">
+                                <div class="flex items-center space-x-2">
+                                    <input type="radio" id="indent-spaces" name="indent-type" value="spaces" checked class="text-purple-600 focus:ring-purple-500">
+                                    <label for="indent-spaces" class="text-sm text-slate-600 dark:text-slate-400">Spaces</label>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <input type="radio" id="indent-tabs" name="indent-type" value="tabs" class="text-purple-600 focus:ring-purple-500">
+                                    <label for="indent-tabs" class="text-sm text-slate-600 dark:text-slate-400">Tabs</label>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-2">
+                                <label for="indent-size" class="text-sm text-slate-600 dark:text-slate-400">Size:</label>
+                                <select id="indent-size" class="px-2 py-1 text-sm bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded focus:ring-2 focus:ring-purple-500 focus:border-purple-500">
+                                    <option value="1">1</option>
+                                    <option value="2" selected>2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="8">8</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Color Scheme -->
+                        <div class="space-y-3">
+                            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300">Color Scheme</label>
+                            <select id="color-scheme" class="w-full px-3 py-2 text-sm bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-lg focus:ring-2 focus:ring-purple-500 focus:border-purple-500">
+                                <option value="default">Default Light</option>
+                                <option value="dark">Dark Theme</option>
+                                <option value="monokai">Monokai</option>
+                                <option value="github">GitHub</option>
+                                <option value="vscode">VS Code</option>
+                            </select>
+                            <div class="flex items-center space-x-2">
+                                <input type="checkbox" id="syntax-highlight" checked class="text-purple-600 focus:ring-purple-500 rounded">
+                                <label for="syntax-highlight" class="text-sm text-slate-600 dark:text-slate-400">Syntax highlighting</label>
+                            </div>
+                        </div>
+
+                        <!-- Formatting Options -->
+                        <div class="space-y-3">
+                            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300">Options</label>
+                            <div class="space-y-2">
+                                <div class="flex items-center space-x-2">
+                                    <input type="checkbox" id="sort-keys" class="text-purple-600 focus:ring-purple-500 rounded">
+                                    <label for="sort-keys" class="text-sm text-slate-600 dark:text-slate-400">Sort keys alphabetically</label>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <input type="checkbox" id="final-newline" checked class="text-purple-600 focus:ring-purple-500 rounded">
+                                    <label for="final-newline" class="text-sm text-slate-600 dark:text-slate-400">Insert final newline</label>
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <input type="checkbox" id="compact-arrays" class="text-purple-600 focus:ring-purple-500 rounded">
+                                    <label for="compact-arrays" class="text-sm text-slate-600 dark:text-slate-400">Compact small arrays</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="space-y-3">
+                            <label class="block text-sm font-medium text-slate-700 dark:text-slate-300">Actions</label>
+                            <div class="space-y-2">
+                                <button id="beautify-btn" class="w-full btn-primary px-4 py-2 font-medium">
+                                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"></path>
+                                    </svg>
+                                    Beautify JSON
+                                </button>
+                                <button id="reset-options-btn" class="w-full btn-ghost px-4 py-2 text-sm">Reset Options</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Before/After Comparison View -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- Before Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center">
+                            <span class="w-3 h-3 bg-red-500 rounded-full mr-2"></span>
+                            Before (Original JSON)
+                        </h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                            <button id="clear-input-btn" class="btn-ghost px-3 py-1.5 text-sm">Clear</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <div class="flex">
+                                <div id="input-line-numbers" class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-sm font-mono p-4 pr-2 select-none min-w-[3rem] text-right">
+                                    <div>1</div>
+                                </div>
+                                <textarea 
+                                    id="json-input" 
+                                    class="flex-1 h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                    placeholder="Enter or paste your JSON here...
+
+{&quot;name&quot;:&quot;John Doe&quot;,&quot;age&quot;:30,&quot;email&quot;:&quot;john@example.com&quot;,&quot;address&quot;:{&quot;street&quot;:&quot;123 Main St&quot;,&quot;city&quot;:&quot;New York&quot;,&quot;zip&quot;:&quot;10001&quot;},&quot;skills&quot;:[&quot;JavaScript&quot;,&quot;Python&quot;,&quot;React&quot;],&quot;active&quot;:true}"
+                                    spellcheck="false"
+                                    autocomplete="off"
+                                ></textarea>
+                            </div>
+                        </div>
+                        <input type="file" id="file-upload" accept=".json,.txt" class="hidden" />
+                    </div>
+                    
+                    <!-- Input Stats -->
+                    <div class="flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
+                        <span id="input-stats">0 characters, 0 lines</span>
+                        <span id="input-status" class="flex items-center">
+                            <div class="w-2 h-2 bg-gray-400 rounded-full mr-2"></div>
+                            Ready
+                        </span>
+                    </div>
+                </div>
+
+                <!-- After Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white flex items-center">
+                            <span class="w-3 h-3 bg-green-500 rounded-full mr-2"></span>
+                            After (Beautified JSON)
+                        </h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="copy-result-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy
+                            </button>
+                            <button id="download-result-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl h-[500px] overflow-hidden">
+                        <div class="flex h-full">
+                            <div id="output-line-numbers" class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-sm font-mono p-4 pr-2 select-none min-w-[3rem] text-right">
+                                <div>1</div>
+                            </div>
+                            <div id="json-output" class="flex-1 h-full overflow-auto p-4 font-mono text-sm leading-relaxed">
+                                <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                                    <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"></path>
+                                    </svg>
+                                    <p class="text-lg font-medium mb-2">Ready to Beautify</p>
+                                    <p class="text-sm">Enter JSON and click "Beautify JSON" to see the formatted result</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Output Stats -->
+                    <div class="flex items-center justify-between text-sm text-slate-500 dark:text-slate-400">
+                        <span id="output-stats">0 characters, 0 lines</span>
+                        <span id="formatting-improvement" class="text-green-600 dark:text-green-400 font-medium"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formatting Statistics -->
+            <div id="stats-section" class="hidden mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
+                        </svg>
+                        Formatting Statistics
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-4 gap-6">
+                        <div class="text-center p-4 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <div class="text-2xl font-bold text-purple-600 dark:text-purple-400" id="stat-size-change">+0%</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Size Change</div>
+                        </div>
+                        <div class="text-center p-4 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <div class="text-2xl font-bold text-green-600 dark:text-green-400" id="stat-lines-added">+0</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Lines Added</div>
+                        </div>
+                        <div class="text-center p-4 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <div class="text-2xl font-bold text-blue-600 dark:text-blue-400" id="stat-format-time">0ms</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Format Time</div>
+                        </div>
+                        <div class="text-center p-4 bg-slate-50 dark:bg-slate-800 rounded-lg">
+                            <div class="text-2xl font-bold text-indigo-600 dark:text-indigo-400" id="stat-readability">+0%</div>
+                            <div class="text-sm text-slate-600 dark:text-slate-400">Readability</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-formatter.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400">JSON Formatter</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Basic JSON formatting with standard indentation</p>
+                        </a>
+                        
+                        <a href="json-minifier.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-orange-500 to-red-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-orange-600 dark:group-hover:text-orange-400">JSON Minifier</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Compress JSON by removing whitespace and formatting</p>
+                        </a>
+                        
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax with detailed error reporting</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Advanced JSON Beautifier & Code Formatter</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Transform messy, compressed JSON into beautifully formatted, readable code with our advanced JSON beautifier. 
+                    Featuring customizable indentation, multiple color schemes, and a powerful before/after comparison view, 
+                    this tool is essential for developers working with JSON data, APIs, and configuration files.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced Beautification Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Customizable Indentation</strong> - Choose between spaces or tabs with adjustable size</li>
+                            <li>✓ <strong>Multiple Color Schemes</strong> - Default, Dark, Monokai, GitHub, and VS Code themes</li>
+                            <li>✓ <strong>Before/After Comparison</strong> - Side-by-side view showing formatting improvements</li>
+                            <li>✓ <strong>Syntax Highlighting</strong> - Color-coded JSON elements for better readability</li>
+                            <li>✓ <strong>Key Sorting</strong> - Alphabetically organize object keys</li>
+                            <li>✓ <strong>Smart Formatting</strong> - Compact arrays and intelligent line breaks</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Choose Our JSON Beautifier?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🎨 <strong>Professional Themes</strong> - Multiple color schemes for different preferences</li>
+                            <li>⚡ <strong>Real-time Preview</strong> - Instant formatting with live comparison</li>
+                            <li>📊 <strong>Detailed Statistics</strong> - Size changes, readability improvements, and performance metrics</li>
+                            <li>🔧 <strong>Flexible Options</strong> - Customize every aspect of JSON formatting</li>
+                            <li>📱 <strong>Mobile Optimized</strong> - Works perfectly on all devices and screen sizes</li>
+                            <li>🔒 <strong>Privacy First</strong> - All processing happens locally in your browser</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Use the JSON Beautifier</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Configure your preferences</strong> - Choose indentation type, size, and color scheme</li>
+                    <li><strong>Paste or upload your JSON</strong> - Add your compressed or unformatted JSON data</li>
+                    <li><strong>Click "Beautify JSON"</strong> - Transform your JSON with the selected options</li>
+                    <li><strong>Compare the results</strong> - View before/after comparison with formatting statistics</li>
+                    <li><strong>Copy or download</strong> - Save the beautifully formatted JSON to your clipboard or file</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">JSON Beautification Best Practices</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Consistent Indentation</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Use consistent indentation throughout your JSON files</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">2 spaces or 4 spaces consistently ✓</code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Logical Key Ordering</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Sort keys alphabetically for better organization</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">Alphabetical sorting improves readability ✓</code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Appropriate Line Breaks</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Use line breaks to separate logical sections</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">Each property on its own line ✓</code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-green-600 dark:text-green-400">Syntax Highlighting</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Use color coding to distinguish data types</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">Colors help identify strings, numbers, booleans ✓</code>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-6">Frequently Asked Questions</h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What's the difference between JSON beautifier and formatter?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            While both tools format JSON, a beautifier offers advanced customization options like color schemes, 
+                            indentation preferences, key sorting, and visual enhancements. Our beautifier provides professional-grade 
+                            formatting with multiple themes and detailed before/after comparisons.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I customize the indentation style?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! You can choose between spaces or tabs for indentation, and select from 1, 2, 3, 4, or 8 character widths. 
+                            You can also enable key sorting, compact arrays for small datasets, and control whether to insert a final newline.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What color schemes are available?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Our beautifier includes five professional color schemes: Default Light, Dark Theme, Monokai, GitHub, and VS Code. 
+                            Each theme provides syntax highlighting with different color palettes to match your preferred development environment.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">How does the before/after comparison work?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            The side-by-side comparison shows your original JSON on the left and the beautified version on the right. 
+                            You can see real-time statistics including size changes, lines added, formatting time, and readability improvements.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Does the beautifier validate JSON syntax?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes, the beautifier automatically validates your JSON before formatting. If there are syntax errors, 
+                            it will display helpful error messages. For detailed validation with auto-fix suggestions, 
+                            use our dedicated JSON Validator tool.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I save my formatting preferences?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Your formatting preferences are automatically saved in your browser's local storage, so they'll be 
+                            remembered the next time you visit. You can also reset to default settings at any time using the "Reset Options" button.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    <script>
+        // JSON Beautifier Implementation
+        class JSONBeautifierApp {
+            constructor() {
+                this.formatter = new JSONFormatter();
+                this.validator = new JSONValidator();
+                this.currentOptions = {
+                    indent: 2,
+                    indentType: 'spaces',
+                    sortKeys: false,
+                    insertFinalNewline: true,
+                    syntaxHighlight: true,
+                    theme: 'default',
+                    compactArrays: false
+                };
+                this.init();
+            }
+
+            init() {
+                this.loadSavedOptions();
+                this.bindEvents();
+                this.updateLineNumbers();
+                this.loadSampleData();
+            }
+
+            loadSavedOptions() {
+                const saved = localStorage.getItem('json-beautifier-options');
+                if (saved) {
+                    this.currentOptions = { ...this.currentOptions, ...JSON.parse(saved) };
+                    this.applyOptionsToUI();
+                }
+            }
+
+            saveOptions() {
+                localStorage.setItem('json-beautifier-options', JSON.stringify(this.currentOptions));
+            }
+
+            applyOptionsToUI() {
+                document.getElementById('indent-size').value = this.currentOptions.indent;
+                document.querySelector(`input[name="indent-type"][value="${this.currentOptions.indentType}"]`).checked = true;
+                document.getElementById('color-scheme').value = this.currentOptions.theme;
+                document.getElementById('syntax-highlight').checked = this.currentOptions.syntaxHighlight;
+                document.getElementById('sort-keys').checked = this.currentOptions.sortKeys;
+                document.getElementById('final-newline').checked = this.currentOptions.insertFinalNewline;
+                document.getElementById('compact-arrays').checked = this.currentOptions.compactArrays;
+            }
+
+            bindEvents() {
+                // Input events
+                document.getElementById('json-input').addEventListener('input', () => {
+                    this.updateInputStats();
+                    this.updateLineNumbers();
+                });
+
+                // Option change events
+                document.getElementById('indent-size').addEventListener('change', (e) => {
+                    this.currentOptions.indent = parseInt(e.target.value);
+                    this.saveOptions();
+                });
+
+                document.querySelectorAll('input[name="indent-type"]').forEach(radio => {
+                    radio.addEventListener('change', (e) => {
+                        this.currentOptions.indentType = e.target.value;
+                        this.saveOptions();
+                    });
+                });
+
+                document.getElementById('color-scheme').addEventListener('change', (e) => {
+                    this.currentOptions.theme = e.target.value;
+                    this.saveOptions();
+                });
+
+                document.getElementById('syntax-highlight').addEventListener('change', (e) => {
+                    this.currentOptions.syntaxHighlight = e.target.checked;
+                    this.saveOptions();
+                });
+
+                document.getElementById('sort-keys').addEventListener('change', (e) => {
+                    this.currentOptions.sortKeys = e.target.checked;
+                    this.saveOptions();
+                });
+
+                document.getElementById('final-newline').addEventListener('change', (e) => {
+                    this.currentOptions.insertFinalNewline = e.target.checked;
+                    this.saveOptions();
+                });
+
+                document.getElementById('compact-arrays').addEventListener('change', (e) => {
+                    this.currentOptions.compactArrays = e.target.checked;
+                    this.saveOptions();
+                });
+
+                // Action buttons
+                document.getElementById('beautify-btn').addEventListener('click', () => this.beautifyJSON());
+                document.getElementById('reset-options-btn').addEventListener('click', () => this.resetOptions());
+                document.getElementById('upload-btn').addEventListener('click', () => document.getElementById('file-upload').click());
+                document.getElementById('paste-btn').addEventListener('click', () => this.pasteFromClipboard());
+                document.getElementById('sample-btn').addEventListener('click', () => this.loadSampleData());
+                document.getElementById('clear-input-btn').addEventListener('click', () => this.clearInput());
+                document.getElementById('copy-result-btn').addEventListener('click', () => this.copyResult());
+                document.getElementById('download-result-btn').addEventListener('click', () => this.downloadResult());
+
+                // File upload
+                document.getElementById('file-upload').addEventListener('change', (e) => this.handleFileUpload(e));
+            }
+
+            updateInputStats() {
+                const input = document.getElementById('json-input').value;
+                const lines = input.split('\n').length;
+                const chars = input.length;
+                
+                document.getElementById('input-stats').textContent = `${chars} characters, ${lines} lines`;
+                
+                // Update status
+                const statusEl = document.getElementById('input-status');
+                if (input.trim()) {
+                    try {
+                        JSON.parse(input);
+                        statusEl.innerHTML = '<div class="w-2 h-2 bg-green-500 rounded-full mr-2"></div>Valid JSON';
+                    } catch (e) {
+                        statusEl.innerHTML = '<div class="w-2 h-2 bg-red-500 rounded-full mr-2"></div>Invalid JSON';
+                    }
+                } else {
+                    statusEl.innerHTML = '<div class="w-2 h-2 bg-gray-400 rounded-full mr-2"></div>Ready';
+                }
+            }
+
+            updateLineNumbers() {
+                const input = document.getElementById('json-input').value;
+                const lines = input.split('\n').length;
+                
+                const inputLineNumbers = document.getElementById('input-line-numbers');
+                const outputLineNumbers = document.getElementById('output-line-numbers');
+                
+                let lineNumbersHTML = '';
+                for (let i = 1; i <= lines; i++) {
+                    lineNumbersHTML += `<div>${i}</div>`;
+                }
+                inputLineNumbers.innerHTML = lineNumbersHTML;
+            }
+
+            loadSampleData() {
+                const sampleJSON = {
+                    "name": "John Doe",
+                    "age": 30,
+                    "email": "john@example.com",
+                    "address": {
+                        "street": "123 Main St",
+                        "city": "New York",
+                        "zip": "10001"
+                    },
+                    "skills": ["JavaScript", "Python", "React"],
+                    "active": true,
+                    "projects": [
+                        {
+                            "name": "E-commerce Platform",
+                            "status": "completed",
+                            "technologies": ["React", "Node.js", "MongoDB"]
+                        },
+                        {
+                            "name": "Mobile App",
+                            "status": "in-progress",
+                            "technologies": ["React Native", "Firebase"]
+                        }
+                    ]
+                };
+                
+                document.getElementById('json-input').value = JSON.stringify(sampleJSON);
+                this.updateInputStats();
+                this.updateLineNumbers();
+            }
+
+            async pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    document.getElementById('json-input').value = text;
+                    this.updateInputStats();
+                    this.updateLineNumbers();
+                } catch (err) {
+                    console.error('Failed to read clipboard:', err);
+                }
+            }
+
+            clearInput() {
+                document.getElementById('json-input').value = '';
+                document.getElementById('json-output').innerHTML = `
+                    <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a2 2 0 002-2V5z"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Ready to Beautify</p>
+                        <p class="text-sm">Enter JSON and click "Beautify JSON" to see the formatted result</p>
+                    </div>
+                `;
+                this.updateInputStats();
+                this.updateLineNumbers();
+                this.hideStats();
+                this.disableOutputButtons();
+            }
+
+            handleFileUpload(event) {
+                const file = event.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        document.getElementById('json-input').value = e.target.result;
+                        this.updateInputStats();
+                        this.updateLineNumbers();
+                    };
+                    reader.readAsText(file);
+                }
+            }
+
+            beautifyJSON() {
+                const input = document.getElementById('json-input').value.trim();
+                
+                if (!input) {
+                    this.showError('Please enter some JSON to beautify');
+                    return;
+                }
+
+                const startTime = performance.now();
+                const result = this.formatter.format(input, this.currentOptions);
+                const endTime = performance.now();
+
+                if (result.success) {
+                    this.displayResult(result.formatted, result.stats, endTime - startTime);
+                    this.showStats(result.stats, endTime - startTime);
+                    this.enableOutputButtons();
+                } else {
+                    this.showError(result.error.message);
+                }
+            }
+
+            displayResult(formatted, stats, formatTime) {
+                const outputEl = document.getElementById('json-output');
+                
+                if (this.currentOptions.syntaxHighlight) {
+                    outputEl.innerHTML = `<pre class="whitespace-pre-wrap">${this.applySyntaxHighlighting(formatted)}</pre>`;
+                } else {
+                    outputEl.innerHTML = `<pre class="whitespace-pre-wrap text-slate-900 dark:text-slate-100">${this.escapeHtml(formatted)}</pre>`;
+                }
+
+                // Update output line numbers
+                const lines = formatted.split('\n').length;
+                let lineNumbersHTML = '';
+                for (let i = 1; i <= lines; i++) {
+                    lineNumbersHTML += `<div>${i}</div>`;
+                }
+                document.getElementById('output-line-numbers').innerHTML = lineNumbersHTML;
+
+                // Update output stats
+                const outputStats = document.getElementById('output-stats');
+                outputStats.textContent = `${formatted.length} characters, ${lines} lines`;
+
+                // Show improvement
+                const improvement = document.getElementById('formatting-improvement');
+                const sizeIncrease = ((formatted.length - stats.originalSize) / stats.originalSize * 100).toFixed(1);
+                improvement.textContent = `+${sizeIncrease}% size (improved readability)`;
+            }
+
+            applySyntaxHighlighting(jsonString) {
+                const themes = {
+                    default: {
+                        key: '#0451a5',
+                        string: '#a31515',
+                        number: '#098658',
+                        boolean: '#0000ff',
+                        null: '#795e26',
+                        punctuation: '#000000'
+                    },
+                    dark: {
+                        key: '#9cdcfe',
+                        string: '#ce9178',
+                        number: '#b5cea8',
+                        boolean: '#569cd6',
+                        null: '#569cd6',
+                        punctuation: '#d4d4d4'
+                    },
+                    monokai: {
+                        key: '#f92672',
+                        string: '#e6db74',
+                        number: '#ae81ff',
+                        boolean: '#66d9ef',
+                        null: '#66d9ef',
+                        punctuation: '#f8f8f2'
+                    },
+                    github: {
+                        key: '#005cc5',
+                        string: '#032f62',
+                        number: '#005cc5',
+                        boolean: '#d73a49',
+                        null: '#6f42c1',
+                        punctuation: '#24292e'
+                    },
+                    vscode: {
+                        key: '#9cdcfe',
+                        string: '#ce9178',
+                        number: '#b5cea8',
+                        boolean: '#569cd6',
+                        null: '#569cd6',
+                        punctuation: '#cccccc'
+                    }
+                };
+
+                const colors = themes[this.currentOptions.theme] || themes.default;
+
+                return this.escapeHtml(jsonString)
+                    .replace(/"([^"]+)"(\s*:)/g, `<span style="color: ${colors.key}">"$1"</span>$2`)
+                    .replace(/"([^"]*)"(?!\s*:)/g, `<span style="color: ${colors.string}">"$1"</span>`)
+                    .replace(/\b(\d+\.?\d*)\b/g, `<span style="color: ${colors.number}">$1</span>`)
+                    .replace(/\b(true|false)\b/g, `<span style="color: ${colors.boolean}">$1</span>`)
+                    .replace(/\bnull\b/g, `<span style="color: ${colors.null}">null</span>`)
+                    .replace(/([{}[\],:])/g, `<span style="color: ${colors.punctuation}">$1</span>`);
+            }
+
+            escapeHtml(text) {
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+
+            showStats(stats, formatTime) {
+                const statsSection = document.getElementById('stats-section');
+                statsSection.classList.remove('hidden');
+
+                const sizeChange = ((stats.formattedSize - stats.originalSize) / stats.originalSize * 100).toFixed(1);
+                const linesAdded = stats.formattedSize > stats.originalSize ? 
+                    Math.floor((stats.formattedSize - stats.originalSize) / 20) : 0; // Rough estimate
+                const readabilityImprovement = Math.min(100, Math.max(0, sizeChange * 2)).toFixed(0);
+
+                document.getElementById('stat-size-change').textContent = `+${sizeChange}%`;
+                document.getElementById('stat-lines-added').textContent = `+${linesAdded}`;
+                document.getElementById('stat-format-time').textContent = `${formatTime.toFixed(1)}ms`;
+                document.getElementById('stat-readability').textContent = `+${readabilityImprovement}%`;
+            }
+
+            hideStats() {
+                document.getElementById('stats-section').classList.add('hidden');
+            }
+
+            enableOutputButtons() {
+                document.getElementById('copy-result-btn').disabled = false;
+                document.getElementById('download-result-btn').disabled = false;
+            }
+
+            disableOutputButtons() {
+                document.getElementById('copy-result-btn').disabled = true;
+                document.getElementById('download-result-btn').disabled = true;
+            }
+
+            async copyResult() {
+                const outputEl = document.getElementById('json-output');
+                const text = outputEl.textContent || outputEl.innerText;
+                
+                try {
+                    await navigator.clipboard.writeText(text);
+                    this.showSuccess('Beautified JSON copied to clipboard!');
+                } catch (err) {
+                    console.error('Failed to copy:', err);
+                    this.showError('Failed to copy to clipboard');
+                }
+            }
+
+            downloadResult() {
+                const outputEl = document.getElementById('json-output');
+                const text = outputEl.textContent || outputEl.innerText;
+                
+                const blob = new Blob([text], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'beautified.json';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                
+                this.showSuccess('Beautified JSON downloaded!');
+            }
+
+            resetOptions() {
+                this.currentOptions = {
+                    indent: 2,
+                    indentType: 'spaces',
+                    sortKeys: false,
+                    insertFinalNewline: true,
+                    syntaxHighlight: true,
+                    theme: 'default',
+                    compactArrays: false
+                };
+                this.applyOptionsToUI();
+                this.saveOptions();
+                this.showSuccess('Options reset to defaults');
+            }
+
+            showError(message) {
+                // Simple error display - could be enhanced with a toast system
+                alert('Error: ' + message);
+            }
+
+            showSuccess(message) {
+                // Simple success display - could be enhanced with a toast system
+                console.log('Success: ' + message);
+            }
+        }
+
+        // Initialize the app when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONBeautifierApp();
+        });
+    </script>
+</body>
+</html>

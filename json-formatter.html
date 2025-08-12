@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Formatter Online Free | Validate, Beautify & Pretty Print JSON - FunTools</title>
+    <meta name="description" content="Free online JSON formatter and validator. Format, beautify, validate, minify and pretty print JSON with real-time error detection. Professional JSON editor with syntax highlighting.">
+    <meta name="keywords" content="json formatter, json validator, json beautifier, json pretty print, json parser, json editor, json viewer, json minifier, online json formatter, format json online, json validator online, json beautify online, json syntax checker, json lint">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-formatter.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Formatter Online Free | Validate, Beautify & Pretty Print JSON">
+    <meta property="og:description" content="Free online JSON formatter and validator. Format, beautify, validate, minify and pretty print JSON with real-time error detection.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-formatter.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Formatter Online Free | Validate, Beautify & Pretty Print JSON">
+    <meta name="twitter:description" content="Free online JSON formatter and validator. Format, beautify, validate, minify and pretty print JSON with real-time error detection.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON Formatter Online",
+      "description": "Free online JSON formatter, validator and beautifier tool with real-time error detection",
+      "url": "https://funtools.tech/json-formatter.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON Formatting",
+        "JSON Validation", 
+        "JSON Beautification",
+        "JSON Minification",
+        "JSON Pretty Print",
+        "Syntax Highlighting",
+        "Error Detection",
+        "Tree View",
+        "Search and Replace"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/design-system.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    <!-- Performance optimizations -->
+    
+    <!-- Resource hints -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
+    <!-- Critical JavaScript -->
+    <script src="assets/js/asset-loader.js"></script>
+    
+    <!-- Deferred JavaScript (loaded by asset loader) -->
+    <link rel="preload" href="assets/js/shared.min.js" as="script">
+    <link rel="preload" href="assets/js/json-tools.min.js" as="script">
+    <link rel="preload" href="assets/js/performance-monitor.js" as="script">
+    <link rel="preload" href="assets/js/lazy-loading.js" as="script">
+    <link rel="preload" href="assets/js/image-optimization.js" as="script">
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-white">
+
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Tool Layout -->
+    <div class="tool-layout">
+        <!-- Tool Header -->
+        <header class="tool-header">
+            <div class="tool-header-content">
+                <div>
+                    <h1 class="tool-title">JSON Formatter & Validator</h1>
+                    <p class="tool-description">Format, validate, beautify and minify JSON with real-time error detection</p>
+                </div>
+                <div class="tool-actions">
+                    <button id="format-btn" class="btn btn-primary">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                        </svg>
+                        Format JSON
+                    </button>
+                    <button id="validate-btn" class="btn btn-secondary">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        Validate
+                    </button>
+                    <button id="clear-btn" class="btn btn-ghost">Clear</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Tool Main Content -->
+        <main class="tool-main">
+            <!-- Quick Actions -->
+            <div class="card mb-8">
+                <div class="card-body">
+                    <div class="flex flex-wrap items-center justify-between gap-4">
+                        <div class="flex items-center gap-3">
+                            <button id="minify-btn" class="btn btn-ghost btn-sm">Minify</button>
+                            <button id="sort-keys-btn" class="btn btn-ghost btn-sm">Sort Keys</button>
+                            <button id="fix-json-btn" class="btn btn-warning btn-sm">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+                                </svg>
+                                Fix JSON
+                            </button>
+                        </div>
+                        
+                        <div class="flex items-center gap-4">
+                            <div class="flex items-center gap-2">
+                                <div id="status-indicator" class="w-2.5 h-2.5 bg-gray-400 rounded-full"></div>
+                                <span id="status-text" class="text-sm text-gray-600">Ready</span>
+                            </div>
+                            
+                            <div class="text-sm text-gray-500">
+                                <span id="size-count">0 B</span>
+                            </div>
+                            
+                            <select id="indent-size" class="form-select text-sm">
+                                <option value="2">2 spaces</option>
+                                <option value="4">4 spaces</option>
+                                <option value="\t">Tab</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Editor Section -->
+            <div class="tool-workspace">
+                <!-- Input Panel -->
+                <div class="tool-panel">
+                    <div class="tool-panel-header">
+                        <h2 class="tool-panel-title">Input JSON</h2>
+                        <div class="tool-panel-actions">
+                            <button id="upload-btn" class="btn btn-icon-sm" title="Upload file">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                            </button>
+                            <button id="paste-btn" class="btn btn-icon-sm" title="Paste">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                            </button>
+                            <button id="sample-btn" class="btn btn-icon-sm" title="Sample JSON">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="tool-panel-body">
+                        <textarea 
+                            id="json-input" 
+                            class="code-editor"
+                            placeholder="Enter or paste your JSON here...
+
+{
+  &quot;name&quot;: &quot;John Doe&quot;,
+  &quot;age&quot;: 30,
+  &quot;skills&quot;: [&quot;JavaScript&quot;, &quot;Python&quot;, &quot;React&quot;]
+}"
+                            spellcheck="false"
+                            autocomplete="off"
+                        ></textarea>
+                        <div id="input-errors" class="mt-2"></div>
+                        <input type="file" id="file-upload" accept=".json,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Output Panel -->
+                <div class="tool-panel">
+                    <div class="tool-panel-header">
+                        <h2 class="tool-panel-title">Formatted Output</h2>
+                        <div class="tool-panel-actions">
+                            <button id="copy-btn" class="btn btn-icon-sm" title="Copy">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                            </button>
+                            <button id="download-btn" class="btn btn-icon-sm" title="Download">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="tool-panel-body">
+                        <div id="json-output" class="code-output">
+                            <div class="text-gray-400 italic">Formatted JSON will appear here...</div>
+                        </div>
+                        <div id="output-overlay" class="absolute inset-0 flex items-center justify-center bg-white/80 backdrop-blur-sm rounded-xl pointer-events-none opacity-0 transition-opacity">
+                            <div class="text-center">
+                                <div class="loading-spinner mb-2"></div>
+                                <p class="text-sm text-gray-600">Processing JSON...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tree View & Quick Tools -->
+            <div class="grid lg:grid-cols-4 gap-6">
+                <!-- JSON Tree View -->
+                <div class="lg:col-span-3">
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="flex items-center justify-between">
+                                <h3 class="card-title">JSON Structure</h3>
+                                <div class="flex items-center gap-2">
+                                    <button id="expand-all-btn" class="btn btn-ghost btn-sm">Expand</button>
+                                    <button id="collapse-all-btn" class="btn btn-ghost btn-sm">Collapse</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div id="json-tree" class="max-h-64 overflow-auto text-sm font-mono bg-gray-50 rounded-lg p-3">
+                                <div class="text-gray-400 text-center py-8 text-sm">
+                                    Enter valid JSON to explore its structure
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Utilities -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Quick Utils</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="space-y-2">
+                            <button id="remove-whitespace-btn" class="w-full text-left text-sm px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded transition-colors">
+                                Compress
+                            </button>
+                            <button id="escape-strings-btn" class="w-full text-left text-sm px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded transition-colors">
+                                Escape Strings
+                            </button>
+                            <button id="unescape-strings-btn" class="w-full text-left text-sm px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded transition-colors">
+                                Unescape Strings
+                            </button>
+                            <button id="remove-duplicates-btn" class="w-full text-left text-sm px-3 py-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded transition-colors">
+                                Remove Duplicates
+                            </button>
+                        </div>
+                        
+                        <!-- JSON Stats -->
+                        <div class="mt-6 pt-4 border-t border-gray-200">
+                            <div id="json-info" class="space-y-1 text-xs text-gray-500">
+                                <div class="flex justify-between">
+                                    <span>Type:</span>
+                                    <span id="json-type" class="font-mono">-</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Depth:</span>
+                                    <span id="json-depth" class="font-mono">-</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Objects:</span>
+                                    <span id="json-objects" class="font-mono">-</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span>Arrays:</span>
+                                    <span id="json-arrays" class="font-mono">-</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Free Online JSON Formatter & Validator</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our professional JSON formatter is the ultimate tool for developers who need to format, validate, and beautify JSON data quickly and efficiently. Whether you're debugging APIs, working with configuration files, or processing data, our online JSON formatter provides everything you need.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Key Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>JSON Validation</strong> - Real-time syntax checking</li>
+                            <li>✓ <strong>JSON Beautifier</strong> - Pretty print with proper indentation</li>
+                            <li>✓ <strong>JSON Minifier</strong> - Compress JSON for production</li>
+                            <li>✓ <strong>Error Detection</strong> - Intelligent error highlighting</li>
+                            <li>✓ <strong>Tree View</strong> - Visual JSON structure explorer</li>
+                            <li>✓ <strong>Search & Replace</strong> - Find and modify JSON data</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Choose Our JSON Formatter?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🚀 <strong>Lightning Fast</strong> - Instant processing</li>
+                            <li>🔒 <strong>Privacy First</strong> - All processing happens locally</li>
+                            <li>💻 <strong>Developer Friendly</strong> - Built by developers for developers</li>
+                            <li>🎨 <strong>Modern Interface</strong> - Clean, intuitive design</li>
+                            <li>📱 <strong>Mobile Responsive</strong> - Works on all devices</li>
+                            <li>🆓 <strong>Completely Free</strong> - No registration required</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Use the JSON Formatter</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Paste or type your JSON</strong> into the input area</li>
+                    <li><strong>Click "Format"</strong> to beautify and validate your JSON</li>
+                    <li><strong>Use "Fix JSON"</strong> for automatic error correction</li>
+                    <li><strong>Copy the formatted result</strong> or download as a file</li>
+                    <li><strong>Explore the tree view</strong> to understand JSON structure</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Common JSON Operations</h3>
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Format JSON</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Transform minified JSON into readable, properly indented format</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Validate JSON</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Check JSON syntax and identify errors with detailed feedback</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Minify JSON</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300">Remove whitespace and compress JSON for production use</p>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">Frequently Asked Questions</h3>
+                <div class="space-y-4">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Is this JSON formatter free to use?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">Yes, our JSON formatter is completely free with no registration required. All features are available without any limitations.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Is my JSON data secure?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">Absolutely. All JSON processing happens locally in your browser. Your data never leaves your device or gets sent to our servers.</p>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2">Can I format large JSON files?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">Yes, our formatter can handle large JSON files efficiently. The tool is optimized for performance and can process complex JSON structures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notification Container -->
+    <div id="notification-container" class="fixed top-20 right-4 z-50 space-y-2"></div>
+
+        <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Tool-specific JavaScript will be loaded by asset loader -->
+    <script>
+        // Initialize tool when assets are loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.assetLoader) {
+                window.assetLoader.loadAsset('assets/js/json-tools.min.js').then(() => {
+                    // Initialize JSON formatter tool
+                    if (window.JSONFormatter) {
+                        window.jsonFormatter = new JSONFormatter();
+                    }
+                });
+            }
+        });
+    </script>
+    
+    <!-- ADSENSE AD SLOT PLACEMENT - ABOVE FOOTER -->
+    <!-- Large Banner Ad (728x90 or responsive) -->
+    <!--
+    <div class="ad-container text-center py-6 bg-slate-50 dark:bg-slate-800">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXX"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+    -->
+    
+    <script src="assets/js/analytics.js"></script>
+    <script>
+        // Load header and footer
+        loadComponent('header-placeholder', '../components/header.html');
+        loadComponent('footer-placeholder', '../components/footer.html');
+    </script>
+    
+    <!-- Load Analytics -->
+    <script src="assets/js/analytics.js"></script>
+</body>
+</html>

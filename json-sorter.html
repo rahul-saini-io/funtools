@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Sorter Online Free | Sort JSON Keys Alphabetically - FunTools</title>
+    <meta name="description" content="Free online JSON sorter tool to alphabetically sort JSON object keys with nested object support. Organize JSON data with custom sorting options including ascending, descending, and by value sorting.">
+    <meta name="keywords" content="json sorter, sort json keys, json key sorter, alphabetical json sort, json organizer, sort json alphabetically, json key ordering, nested json sort, json data organization">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <link rel="canonical" href="https://funtools.tech/json-sorter.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="JSON Sorter Online Free | Sort JSON Keys Alphabetically">
+    <meta property="og:description" content="Free online JSON sorter tool to alphabetically sort JSON object keys with nested object support. Organize JSON data with custom sorting options.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/json-sorter.html">
+    <meta property="og:site_name" content="FunTools">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JSON Sorter Online Free | Sort JSON Keys Alphabetically">
+    <meta name="twitter:description" content="Free online JSON sorter tool to alphabetically sort JSON object keys with nested object support.">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JSON Sorter Online",
+      "description": "Free online JSON sorter tool to alphabetically sort JSON object keys with nested object support and custom sorting options",
+      "url": "https://funtools.tech/json-sorter.html",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Alphabetical Key Sorting",
+        "Nested Object Support", 
+        "Custom Sort Options",
+        "Ascending/Descending Sort",
+        "Sort by Value",
+        "Sort Preview",
+        "Undo Functionality",
+        "JSON Organization"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "FunTools"
+      }
+    }
+    </script>    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                        'mono': ['JetBrains Mono', 'Monaco', 'Consolas', 'monospace'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'bounce-subtle': 'bounceSubtle 0.6s ease-out',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="modern-2025-theme.css">
+    <link rel="stylesheet" href="assets/css/accessibility.css">
+    
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+    
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-slate-900 dark:via-slate-800 dark:to-indigo-950">
+    <!-- Include Header -->
+    <div id="header-placeholder"></div>
+
+    <!-- Main Content -->
+    <main class="pt-20 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <!-- Hero Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center mb-4">
+                    <div class="w-16 h-16 bg-gradient-to-br from-amber-500 to-orange-600 rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4h13M3 8h9m-9 4h9m5-4v12m0 0l-4-4m4 4l4-4"></path>
+                        </svg>
+                    </div>
+                </div>
+                <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">JSON Sorter Online</h1>
+                <p class="text-xl text-slate-600 dark:text-slate-300 max-w-3xl mx-auto">
+                    Sort JSON object keys alphabetically with support for nested objects. Organize your JSON data with custom sorting options including ascending, descending, and value-based sorting.
+                </p>
+            </div>
+
+            <!-- Sorting Options Bar -->
+            <div class="mb-6">
+                <div class="glass rounded-xl p-4">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-4">
+                        <!-- Sort Options -->
+                        <div class="flex items-center space-x-4">
+                            <div class="flex items-center space-x-2">
+                                <label class="text-sm font-medium text-slate-700 dark:text-slate-300">Sort By:</label>
+                                <select id="sort-type" class="px-3 py-1.5 bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                    <option value="keys">Keys</option>
+                                    <option value="values">Values</option>
+                                </select>
+                            </div>
+                            
+                            <div class="w-px h-6 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="flex items-center space-x-2">
+                                <label class="text-sm font-medium text-slate-700 dark:text-slate-300">Order:</label>
+                                <select id="sort-order" class="px-3 py-1.5 bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-amber-500">
+                                    <option value="asc">Ascending (A-Z)</option>
+                                    <option value="desc">Descending (Z-A)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="w-px h-6 bg-slate-300 dark:bg-slate-600"></div>
+                            
+                            <div class="flex items-center space-x-2">
+                                <input type="checkbox" id="nested-sort" class="w-4 h-4 text-amber-600 bg-gray-100 border-gray-300 rounded focus:ring-amber-500 dark:focus:ring-amber-600 dark:ring-offset-gray-800 focus:ring-2 dark:bg-gray-700 dark:border-gray-600">
+                                <label for="nested-sort" class="text-sm font-medium text-slate-700 dark:text-slate-300">Sort Nested Objects</label>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="flex items-center space-x-3">
+                            <button id="preview-sort-btn" class="px-4 py-2 bg-gradient-to-r from-blue-500 to-indigo-500 text-white rounded-lg hover:from-blue-600 hover:to-indigo-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                                </svg>
+                                Preview
+                            </button>
+                            
+                            <button id="sort-btn" class="btn-primary px-6 py-2 font-medium">
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4h13M3 8h9m-9 4h9m5-4v12m0 0l-4-4m4 4l4-4"></path>
+                                </svg>
+                                Sort JSON
+                            </button>
+                            
+                            <button id="undo-btn" class="px-4 py-2 bg-gradient-to-r from-gray-500 to-slate-500 text-white rounded-lg hover:from-gray-600 hover:to-slate-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium disabled:opacity-50 disabled:cursor-not-allowed" disabled>
+                                <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h10a8 8 0 018 8v2M3 10l6 6m-6-6l6-6"></path>
+                                </svg>
+                                Undo
+                            </button>
+                            
+                            <button id="clear-all-btn" class="btn-ghost px-4 py-2">Clear</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Sorting Interface -->
+            <div class="grid xl:grid-cols-2 gap-8 mb-8">
+                <!-- JSON Input Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">JSON Input</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="upload-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path>
+                                </svg>
+                                Upload
+                            </button>
+                            <button id="paste-btn" class="btn-ghost px-3 py-1.5 text-sm">
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v10a2 2 0 002 2h8a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                                </svg>
+                                Paste
+                            </button>
+                            <button id="sample-btn" class="btn-ghost px-3 py-1.5 text-sm">Sample</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <div class="glass-intense rounded-xl overflow-hidden">
+                            <textarea 
+                                id="json-input" 
+                                class="w-full h-[500px] p-4 bg-transparent border-0 resize-none focus:outline-none font-mono text-sm leading-relaxed text-slate-900 dark:text-slate-100 placeholder-slate-400"
+                                placeholder="Enter or paste your JSON here...
+
+{
+  &quot;zebra&quot;: &quot;animal&quot;,
+  &quot;apple&quot;: &quot;fruit&quot;,
+  &quot;car&quot;: &quot;vehicle&quot;,
+  &quot;nested&quot;: {
+    &quot;zebra&quot;: 1,
+    &quot;apple&quot;: 2,
+    &quot;banana&quot;: 3
+  },
+  &quot;banana&quot;: &quot;yellow fruit&quot;
+}"
+                                spellcheck="false"
+                                autocomplete="off"
+                            ></textarea>
+                        </div>
+                        
+                        <input type="file" id="file-upload" accept=".json,.txt" class="hidden" />
+                    </div>
+                </div>
+
+                <!-- Sorted Output Panel -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-lg font-semibold text-slate-900 dark:text-white">Sorted Output</h2>
+                        <div class="flex items-center space-x-2">
+                            <button id="copy-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                                </svg>
+                                Copy
+                            </button>
+                            <button id="download-output-btn" class="btn-ghost px-3 py-1.5 text-sm" disabled>
+                                <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                </svg>
+                                Download
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="glass-intense rounded-xl h-[500px] overflow-hidden">
+                        <div id="sorted-output" class="h-full overflow-auto p-4">
+                            <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                                <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4h13M3 8h9m-9 4h9m5-4v12m0 0l-4-4m4 4l4-4"></path>
+                                </svg>
+                                <p class="text-lg font-medium mb-2">Ready to Sort</p>
+                                <p class="text-sm">Enter JSON and click "Sort JSON" to organize your data</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sort Preview Section -->
+            <div id="sort-preview-section" class="hidden mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4 flex items-center">
+                        <svg class="w-5 h-5 mr-2 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                        </svg>
+                        Sort Preview
+                    </h3>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">Before (Original Order)</h4>
+                            <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4 max-h-64 overflow-auto">
+                                <pre id="preview-before" class="text-sm font-mono text-slate-600 dark:text-slate-300"></pre>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-2">After (Sorted)</h4>
+                            <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4 max-h-64 overflow-auto">
+                                <pre id="preview-after" class="text-sm font-mono text-slate-600 dark:text-slate-300"></pre>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 flex items-center justify-between">
+                        <div class="text-sm text-slate-500 dark:text-slate-400">
+                            <span id="sort-stats">Changes will be applied when you click "Sort JSON"</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <button id="apply-sort-btn" class="px-4 py-2 bg-gradient-to-r from-green-500 to-emerald-500 text-white rounded-lg hover:from-green-600 hover:to-emerald-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium text-sm">
+                                Apply Sort
+                            </button>
+                            <button id="cancel-preview-btn" class="px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600 transition-all duration-200 shadow-md hover:shadow-lg font-medium text-sm">
+                                Cancel
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Tools -->
+            <div class="mb-8">
+                <div class="glass rounded-xl p-6">
+                    <h3 class="text-lg font-semibold text-slate-900 dark:text-white mb-4">Related JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <a href="json-formatter.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400">JSON Formatter</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Format and beautify JSON with proper indentation</p>
+                        </a>
+                        
+                        <a href="json-validator.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-red-600 dark:group-hover:text-red-400">JSON Validator</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Validate JSON syntax with detailed error reporting</p>
+                        </a>
+                        
+                        <a href="json-diff.html" class="group p-4 bg-slate-50 dark:bg-slate-800 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+                            <div class="flex items-center space-x-3 mb-2">
+                                <div class="w-8 h-8 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-lg flex items-center justify-center">
+                                    <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"></path>
+                                    </svg>
+                                </div>
+                                <h4 class="font-medium text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400">JSON Diff Checker</h4>
+                            </div>
+                            <p class="text-sm text-slate-600 dark:text-slate-400">Compare JSON objects and highlight differences</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SEO Content Section -->
+    <section class="py-16 px-6 bg-white/50 dark:bg-slate-900/50 backdrop-blur-xl">
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-slate dark:prose-invert max-w-none">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mb-6">Professional JSON Sorter & Key Organizer</h2>
+                
+                <p class="text-lg text-slate-600 dark:text-slate-300 mb-8">
+                    Our advanced JSON sorter is the most comprehensive tool for organizing JSON object keys alphabetically with full support for nested objects. 
+                    Whether you're standardizing API responses, organizing configuration files, or preparing data for analysis, our sorter provides flexible sorting options with preview and undo functionality.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 mb-12">
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Advanced Sorting Features</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>✓ <strong>Alphabetical Key Sorting</strong> - Sort object keys A-Z or Z-A</li>
+                            <li>✓ <strong>Nested Object Support</strong> - Deep sorting of all nested objects</li>
+                            <li>✓ <strong>Sort by Value</strong> - Organize by property values instead of keys</li>
+                            <li>✓ <strong>Custom Sort Options</strong> - Ascending, descending, and mixed sorting</li>
+                            <li>✓ <strong>Sort Preview</strong> - See changes before applying them</li>
+                            <li>✓ <strong>Undo Functionality</strong> - Revert changes with one click</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-slate-900 dark:text-white mb-4">Why Use Our JSON Sorter?</h3>
+                        <ul class="space-y-2 text-slate-600 dark:text-slate-300">
+                            <li>🚀 <strong>Lightning Fast</strong> - Instant sorting of large JSON files</li>
+                            <li>🔒 <strong>Privacy Focused</strong> - All processing happens locally in your browser</li>
+                            <li>🎯 <strong>Precise Control</strong> - Choose exactly how to sort your data</li>
+                            <li>🛠️ <strong>Smart Preview</strong> - See changes before committing</li>
+                            <li>📱 <strong>Mobile Friendly</strong> - Works perfectly on all devices</li>
+                            <li>🆓 <strong>Completely Free</strong> - No limits, no registration required</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">How to Use the JSON Sorter</h3>
+                <ol class="list-decimal list-inside space-y-2 text-slate-600 dark:text-slate-300 mb-8">
+                    <li><strong>Paste your JSON</strong> into the input area or upload a JSON file</li>
+                    <li><strong>Choose sort options</strong> - by keys or values, ascending or descending</li>
+                    <li><strong>Enable nested sorting</strong> if you want to sort all nested objects</li>
+                    <li><strong>Click "Preview"</strong> to see the changes before applying</li>
+                    <li><strong>Click "Sort JSON"</strong> to apply the sorting</li>
+                    <li><strong>Use "Undo"</strong> to revert changes if needed</li>
+                </ol>
+
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-4">JSON Sorting Use Cases</h3>
+                <div class="grid md:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-amber-600 dark:text-amber-400">API Response Standardization</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Organize API responses for consistent data structure</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">{"name": "John", "age": 30, "email": "john@example.com"}</code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-amber-600 dark:text-amber-400">Configuration Files</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Sort configuration keys for better readability</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">{"database": {...}, "logging": {...}, "server": {...}}</code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-amber-600 dark:text-amber-400">Data Analysis Preparation</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Organize data before analysis or visualization</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">{"analytics": {...}, "metrics": {...}, "reports": {...}}</code>
+                    </div>
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-4">
+                        <h4 class="font-semibold text-slate-900 dark:text-white mb-2 text-amber-600 dark:text-amber-400">Documentation Generation</h4>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 mb-2">Sort JSON schemas for documentation purposes</p>
+                        <code class="text-xs bg-slate-200 dark:bg-slate-700 p-2 rounded block">{"properties": {...}, "required": [...], "type": "object"}</code>
+                    </div>
+                </div>
+
+                <!-- FAQ Section -->
+                <h3 class="text-2xl font-semibold text-slate-900 dark:text-white mb-6">Frequently Asked Questions</h3>
+                
+                <div class="space-y-6">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What is JSON key sorting?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            JSON key sorting is the process of organizing object properties in alphabetical order. This makes JSON data more readable, 
+                            standardizes data structure, and helps with version control by ensuring consistent key ordering across different systems.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Does the sorter handle nested objects?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! Our JSON sorter can recursively sort all nested objects when you enable the "Sort Nested Objects" option. 
+                            This ensures that every level of your JSON structure is properly organized according to your sorting preferences.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I sort by values instead of keys?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Absolutely! You can choose to sort by either keys or values. When sorting by values, the tool organizes properties 
+                            based on their values in ascending or descending order, which is useful for data analysis and prioritization.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">What is the sort preview feature?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            The sort preview shows you exactly how your JSON will look after sorting, side-by-side with the original. 
+                            This allows you to verify the changes before applying them, ensuring you get the exact organization you want.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Is my JSON data secure when using this sorter?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! All JSON sorting happens locally in your browser - your data never leaves your device. 
+                            We don't store, transmit, or have access to any JSON content you sort, ensuring complete privacy and security.
+                        </p>
+                    </div>
+                    
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-lg p-6">
+                        <h4 class="text-lg font-semibold text-slate-900 dark:text-white mb-2">Can I undo sorting changes?</h4>
+                        <p class="text-slate-600 dark:text-slate-300">
+                            Yes! The undo functionality allows you to revert to the original JSON structure with one click. 
+                            This is particularly useful when experimenting with different sorting options or when you need to compare sorted and unsorted versions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Include Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Include shared JavaScript -->
+    <script src="assets/js/shared.js"></script>
+    <script src="assets/js/json-tools.js"></script>
+    
+    <!-- JSON Sorter specific JavaScript -->
+    <script>
+        class JSONSorter {
+            constructor() {
+                this.originalData = null;
+                this.currentData = null;
+                this.previewData = null;
+                this.initializeEventListeners();
+            }
+
+            initializeEventListeners() {
+                // Main action buttons
+                document.getElementById('sort-btn').addEventListener('click', () => this.sortJSON());
+                document.getElementById('preview-sort-btn').addEventListener('click', () => this.previewSort());
+                document.getElementById('undo-btn').addEventListener('click', () => this.undoSort());
+                document.getElementById('clear-all-btn').addEventListener('click', () => this.clearAll());
+
+                // Preview section buttons
+                document.getElementById('apply-sort-btn').addEventListener('click', () => this.applySortFromPreview());
+                document.getElementById('cancel-preview-btn').addEventListener('click', () => this.cancelPreview());
+
+                // File operations
+                document.getElementById('upload-btn').addEventListener('click', () => document.getElementById('file-upload').click());
+                document.getElementById('file-upload').addEventListener('change', (e) => this.handleFileUpload(e));
+                document.getElementById('paste-btn').addEventListener('click', () => this.pasteFromClipboard());
+                document.getElementById('sample-btn').addEventListener('click', () => this.loadSample());
+
+                // Output operations
+                document.getElementById('copy-output-btn').addEventListener('click', () => this.copyOutput());
+                document.getElementById('download-output-btn').addEventListener('click', () => this.downloadOutput());
+
+                // Input change detection
+                document.getElementById('json-input').addEventListener('input', () => this.onInputChange());
+            }
+
+            sortJSON() {
+                const input = document.getElementById('json-input').value.trim();
+                if (!input) {
+                    this.showError('Please enter JSON data to sort');
+                    return;
+                }
+
+                try {
+                    const data = JSON.parse(input);
+                    this.originalData = JSON.parse(JSON.stringify(data)); // Deep copy
+                    
+                    const sortType = document.getElementById('sort-type').value;
+                    const sortOrder = document.getElementById('sort-order').value;
+                    const sortNested = document.getElementById('nested-sort').checked;
+
+                    const sortedData = this.performSort(data, sortType, sortOrder, sortNested);
+                    this.currentData = sortedData;
+
+                    this.displaySortedOutput(sortedData);
+                    this.enableUndoButton();
+                    this.hidePreview();
+
+                } catch (error) {
+                    this.showError('Invalid JSON: ' + error.message);
+                }
+            }
+
+            previewSort() {
+                const input = document.getElementById('json-input').value.trim();
+                if (!input) {
+                    this.showError('Please enter JSON data to preview');
+                    return;
+                }
+
+                try {
+                    const data = JSON.parse(input);
+                    
+                    const sortType = document.getElementById('sort-type').value;
+                    const sortOrder = document.getElementById('sort-order').value;
+                    const sortNested = document.getElementById('nested-sort').checked;
+
+                    const sortedData = this.performSort(JSON.parse(JSON.stringify(data)), sortType, sortOrder, sortNested);
+                    this.previewData = sortedData;
+
+                    this.showPreview(data, sortedData);
+
+                } catch (error) {
+                    this.showError('Invalid JSON: ' + error.message);
+                }
+            }
+
+            performSort(data, sortType, sortOrder, sortNested) {
+                if (Array.isArray(data)) {
+                    // For arrays, sort each element if it's an object
+                    return data.map(item => {
+                        if (typeof item === 'object' && item !== null && !Array.isArray(item)) {
+                            return this.sortObject(item, sortType, sortOrder, sortNested);
+                        }
+                        return item;
+                    });
+                } else if (typeof data === 'object' && data !== null) {
+                    return this.sortObject(data, sortType, sortOrder, sortNested);
+                }
+                
+                return data;
+            }
+
+            sortObject(obj, sortType, sortOrder, sortNested) {
+                const entries = Object.entries(obj);
+                
+                // Sort entries based on type and order
+                entries.sort((a, b) => {
+                    let compareA, compareB;
+                    
+                    if (sortType === 'keys') {
+                        compareA = a[0];
+                        compareB = b[0];
+                    } else { // sort by values
+                        compareA = this.getComparableValue(a[1]);
+                        compareB = this.getComparableValue(b[1]);
+                    }
+                    
+                    // Handle different data types
+                    if (typeof compareA !== typeof compareB) {
+                        compareA = String(compareA);
+                        compareB = String(compareB);
+                    }
+                    
+                    let result;
+                    if (typeof compareA === 'string') {
+                        result = compareA.localeCompare(compareB);
+                    } else {
+                        result = compareA < compareB ? -1 : compareA > compareB ? 1 : 0;
+                    }
+                    
+                    return sortOrder === 'desc' ? -result : result;
+                });
+
+                // Create sorted object
+                const sortedObj = {};
+                entries.forEach(([key, value]) => {
+                    if (sortNested && typeof value === 'object' && value !== null) {
+                        if (Array.isArray(value)) {
+                            sortedObj[key] = value.map(item => {
+                                if (typeof item === 'object' && item !== null && !Array.isArray(item)) {
+                                    return this.sortObject(item, sortType, sortOrder, sortNested);
+                                }
+                                return item;
+                            });
+                        } else {
+                            sortedObj[key] = this.sortObject(value, sortType, sortOrder, sortNested);
+                        }
+                    } else {
+                        sortedObj[key] = value;
+                    }
+                });
+
+                return sortedObj;
+            }
+
+            getComparableValue(value) {
+                if (value === null) return 'null';
+                if (value === undefined) return 'undefined';
+                if (typeof value === 'object') return JSON.stringify(value);
+                return value;
+            }
+
+            showPreview(original, sorted) {
+                document.getElementById('preview-before').textContent = JSON.stringify(original, null, 2);
+                document.getElementById('preview-after').textContent = JSON.stringify(sorted, null, 2);
+                
+                // Calculate changes
+                const originalKeys = this.countKeys(original);
+                const sortedKeys = this.countKeys(sorted);
+                document.getElementById('sort-stats').textContent = `${originalKeys} keys will be reorganized`;
+                
+                document.getElementById('sort-preview-section').classList.remove('hidden');
+            }
+
+            hidePreview() {
+                document.getElementById('sort-preview-section').classList.add('hidden');
+            }
+
+            applySortFromPreview() {
+                if (this.previewData) {
+                    this.originalData = JSON.parse(document.getElementById('json-input').value);
+                    this.currentData = this.previewData;
+                    this.displaySortedOutput(this.previewData);
+                    this.enableUndoButton();
+                    this.hidePreview();
+                }
+            }
+
+            cancelPreview() {
+                this.previewData = null;
+                this.hidePreview();
+            }
+
+            countKeys(obj, count = 0) {
+                if (typeof obj === 'object' && obj !== null && !Array.isArray(obj)) {
+                    count += Object.keys(obj).length;
+                    Object.values(obj).forEach(value => {
+                        count = this.countKeys(value, count);
+                    });
+                } else if (Array.isArray(obj)) {
+                    obj.forEach(item => {
+                        count = this.countKeys(item, count);
+                    });
+                }
+                return count;
+            }
+
+            displaySortedOutput(data) {
+                const outputElement = document.getElementById('sorted-output');
+                const formattedJSON = JSON.stringify(data, null, 2);
+                
+                outputElement.innerHTML = `<pre class="text-sm font-mono text-slate-900 dark:text-slate-100 whitespace-pre-wrap">${this.escapeHtml(formattedJSON)}</pre>`;
+                
+                // Enable output buttons
+                document.getElementById('copy-output-btn').disabled = false;
+                document.getElementById('download-output-btn').disabled = false;
+            }
+
+            undoSort() {
+                if (this.originalData) {
+                    this.currentData = null;
+                    this.displayOriginalOutput();
+                    this.disableUndoButton();
+                    this.hidePreview();
+                }
+            }
+
+            displayOriginalOutput() {
+                const outputElement = document.getElementById('sorted-output');
+                outputElement.innerHTML = `
+                    <div class="text-center py-16 text-slate-400 dark:text-slate-500">
+                        <svg class="w-16 h-16 mx-auto mb-4 opacity-50" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4h13M3 8h9m-9 4h9m5-4v12m0 0l-4-4m4 4l4-4"></path>
+                        </svg>
+                        <p class="text-lg font-medium mb-2">Ready to Sort</p>
+                        <p class="text-sm">Enter JSON and click "Sort JSON" to organize your data</p>
+                    </div>
+                `;
+                
+                // Disable output buttons
+                document.getElementById('copy-output-btn').disabled = true;
+                document.getElementById('download-output-btn').disabled = true;
+            }
+
+            enableUndoButton() {
+                document.getElementById('undo-btn').disabled = false;
+            }
+
+            disableUndoButton() {
+                document.getElementById('undo-btn').disabled = true;
+            }
+
+            clearAll() {
+                document.getElementById('json-input').value = '';
+                this.originalData = null;
+                this.currentData = null;
+                this.previewData = null;
+                this.displayOriginalOutput();
+                this.disableUndoButton();
+                this.hidePreview();
+            }
+
+            onInputChange() {
+                // Reset state when input changes
+                this.originalData = null;
+                this.currentData = null;
+                this.previewData = null;
+                this.disableUndoButton();
+                this.hidePreview();
+            }
+
+            handleFileUpload(event) {
+                const file = event.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        document.getElementById('json-input').value = e.target.result;
+                        this.onInputChange();
+                    };
+                    reader.readAsText(file);
+                }
+            }
+
+            async pasteFromClipboard() {
+                try {
+                    const text = await navigator.clipboard.readText();
+                    document.getElementById('json-input').value = text;
+                    this.onInputChange();
+                } catch (err) {
+                    this.showError('Failed to paste from clipboard');
+                }
+            }
+
+            loadSample() {
+                const sampleJSON = {
+                    "zebra": "animal",
+                    "apple": "fruit",
+                    "car": "vehicle",
+                    "nested": {
+                        "zebra": 1,
+                        "apple": 2,
+                        "banana": 3
+                    },
+                    "banana": "yellow fruit",
+                    "data": {
+                        "users": [
+                            {
+                                "name": "John",
+                                "age": 30,
+                                "city": "New York"
+                            },
+                            {
+                                "name": "Alice",
+                                "age": 25,
+                                "city": "London"
+                            }
+                        ],
+                        "settings": {
+                            "theme": "dark",
+                            "language": "en",
+                            "notifications": true
+                        }
+                    }
+                };
+                
+                document.getElementById('json-input').value = JSON.stringify(sampleJSON, null, 2);
+                this.onInputChange();
+            }
+
+            copyOutput() {
+                if (this.currentData) {
+                    const formattedJSON = JSON.stringify(this.currentData, null, 2);
+                    navigator.clipboard.writeText(formattedJSON).then(() => {
+                        this.showSuccess('Sorted JSON copied to clipboard');
+                    }).catch(() => {
+                        this.showError('Failed to copy to clipboard');
+                    });
+                }
+            }
+
+            downloadOutput() {
+                if (this.currentData) {
+                    const formattedJSON = JSON.stringify(this.currentData, null, 2);
+                    const blob = new Blob([formattedJSON], { type: 'application/json' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = 'sorted-json.json';
+                    document.body.appendChild(a);
+                    a.click();
+                    document.body.removeChild(a);
+                    URL.revokeObjectURL(url);
+                }
+            }
+
+            escapeHtml(text) {
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+
+            showError(message) {
+                // Create or update error notification
+                this.showNotification(message, 'error');
+            }
+
+            showSuccess(message) {
+                // Create or update success notification
+                this.showNotification(message, 'success');
+            }
+
+            showNotification(message, type) {
+                // Remove existing notification
+                const existing = document.querySelector('.notification');
+                if (existing) {
+                    existing.remove();
+                }
+
+                // Create new notification
+                const notification = document.createElement('div');
+                notification.className = `notification fixed top-4 right-4 z-50 px-6 py-3 rounded-lg shadow-lg transition-all duration-300 ${
+                    type === 'error' 
+                        ? 'bg-red-500 text-white' 
+                        : 'bg-green-500 text-white'
+                }`;
+                notification.textContent = message;
+
+                document.body.appendChild(notification);
+
+                // Auto remove after 3 seconds
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.remove();
+                    }
+                }, 3000);
+            }
+        }
+
+        // Initialize the JSON Sorter when the page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            new JSONSorter();
+        });
+    </script>
+</body>
+</html>

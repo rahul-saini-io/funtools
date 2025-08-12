@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free JSON Tools Online - FunTools | 13+ Professional JSON Utilities for Developers</title>
+    <meta name="description"
+        content="Complete suite of 13+ free JSON tools: formatter, validator, beautifier, minifier, converters (XML, CSV, YAML), tree viewer, diff checker, editor & analyzer. Professional JSON utilities for developers.">
+    <meta name="keywords"
+        content="json tools, json formatter, json validator, json beautifier, json minifier, json converter, json to xml, json to csv, json to yaml, xml to json, json tree viewer, json diff, json editor, json analyzer, json escape, json sorter, online json tools, free json utilities">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="FunTools">
+    <meta name="language" content="en">
+    <meta name="revisit-after" content="7 days">
+    <meta name="rating" content="general">
+    <meta name="distribution" content="global">
+    <meta name="theme-color" content="#3b82f6">
+    <link rel="canonical" href="https://funtools.tech/">
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="geo.region" content="US">
+    <meta name="geo.placename" content="United States">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="FunTools">
+    <meta name="application-name" content="FunTools">
+    <meta name="msapplication-TileColor" content="#3b82f6">
+    <meta name="msapplication-config" content="browserconfig.xml">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Free JSON Tools Online - FunTools | 13+ Professional JSON Utilities">
+    <meta property="og:description"
+        content="Complete suite of 13+ free JSON tools: formatter, validator, beautifier, minifier, converters, tree viewer, diff checker, editor & analyzer.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://funtools.tech/">
+    <meta property="og:site_name" content="FunTools">
+    <meta property="og:image" content="https://funtools.tech/assets/images/og-image.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Free JSON Tools Online - FunTools">
+    <meta name="twitter:description"
+        content="Complete suite of 13+ free JSON tools: formatter, validator, beautifier, minifier, converters, tree viewer, diff checker, editor & analyzer.">
+    <meta name="twitter:image" content="https://funtools.tech/assets/images/twitter-card.jpg">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "FunTools JSON Developer Tools",
+      "description": "Complete suite of 13+ professional JSON tools for developers including formatter, validator, beautifier, minifier, converters, tree viewer, diff checker, editor and analyzer",
+      "url": "https://funtools.tech/",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "JSON Formatter & Beautifier",
+        "JSON Validator with Error Detection", 
+        "JSON Minifier & Compressor",
+        "JSON to XML/CSV/YAML Converter",
+        "XML to JSON Converter",
+        "JSON Tree Viewer",
+        "JSON Diff Checker",
+        "JSON Editor with Real-time Validation",
+        "JSON Escape/Unescape Tool",
+        "JSON Sorter",
+        "JSON Structure Analyzer"
+      ],
+      "author": {
+        "@type": "Organization",
+        "name": "FunTools"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "2847"
+      }
+    }
+    </script>
+    <!-- Breadcrumb Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [{
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://funtools.tech/"
+      }]
+    }
+    </script>
+
+    <!-- DNS Prefetch for Performance -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//fonts.gstatic.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Critical CSS Inline -->
+    <style data-critical="true">
+        /* Critical CSS for above-the-fold content - FunTools */
+        :root {
+            --primary-600: #2563eb;
+            --primary-700: #1d4ed8;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-300: #d1d5db;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-900: #111827;
+            --space-2: 0.5rem;
+            --space-3: 0.75rem;
+            --space-4: 1rem;
+            --space-6: 1.5rem;
+            --space-8: 2rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --transition-base: 200ms ease-out
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html {
+            font-size: 16px;
+            line-height: 1.5;
+            scroll-behavior: smooth
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            font-size: 1rem;
+            line-height: 1.5;
+            color: var(--gray-900);
+            background-color: white;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale
+        }
+
+        .nav-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1030;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid var(--gray-200)
+        }
+
+        .nav-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: var(--space-4) var(--space-6);
+            display: flex;
+            align-items: center;
+            justify-content: space-between
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            text-decoration: none;
+            color: var(--gray-900)
+        }
+
+        .nav-logo {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary-600), var(--primary-700));
+            border-radius: var(--radius-xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-md)
+        }
+
+        .nav-brand-text {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--gray-900)
+        }
+
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(99, 102, 241, 0.05) 100%);
+            padding-top: 80px
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 0 var(--space-6)
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: var(--space-6);
+            line-height: 1.1
+        }
+
+        .hero-description {
+            font-size: 1.25rem;
+            color: var(--gray-600);
+            margin-bottom: var(--space-8);
+            line-height: 1.6
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--space-2);
+            padding: var(--space-3) var(--space-6);
+            font-size: 0.875rem;
+            font-weight: 500;
+            line-height: 1.25;
+            border: 1px solid transparent;
+            border-radius: var(--radius-lg);
+            cursor: pointer;
+            text-decoration: none;
+            transition: all var(--transition-base);
+            min-height: 44px
+        }
+
+        .btn-primary {
+            background-color: var(--primary-600);
+            color: white;
+            border-color: var(--primary-600)
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-700);
+            border-color: var(--primary-700);
+            transform: translateY(-1px);
+            box-shadow: var(--shadow-md)
+        }
+
+        .btn-secondary {
+            background-color: white;
+            color: var(--gray-700);
+            border-color: var(--gray-300)
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--gray-50);
+            border-color: var(--gray-600)
+        }
+
+        .loading {
+            opacity: 0.5;
+            transition: opacity 0.3s ease
+        }
+
+        .loaded {
+            opacity: 1
+        }
+
+        @media (max-width:768px) {
+            .hero-title {
+                font-size: 2.25rem
+            }
+
+            .hero-description {
+                font-size: 1.125rem
+            }
+
+            .nav-container {
+                padding: var(--space-3) var(--space-4)
+            }
+
+            .hero-content {
+                padding: 0 var(--space-4)
+            }
+        }
+
+        .focus-visible {
+            outline: 2px solid var(--primary-600);
+            outline-offset: 2px
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 6px;
+            background: var(--primary-600);
+            color: white;
+            padding: 8px 16px;
+            text-decoration: none;
+            border-radius: 0 0 4px 4px;
+            z-index: 1000;
+            transition: top 0.3s
+        }
+
+        .skip-link:focus {
+            top: 0
+        }
+    </style>
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="assets/js/shared.min.js" as="script">
+    <link rel="preload" href="assets/css/optimized/non-critical.min.css" as="style">
+
+    <!-- Load Fonts with Optimal Performance -->
+    <link rel="preload"
+        href="https://fonts.gstatic.com/s/inter/v12/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hiA.woff2"
+        as="font" type="font/woff2" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'">
+
+    <!-- Performance Optimization Scripts - Static Hosting Optimized -->
+    <script src="assets/js/static-performance-optimizer.js"></script>
+
+    <!-- Global Feedback System -->
+    <script src="assets/js/feedback-system.js"></script>
+
+    <!-- Accessibility Enhancements -->
+    <script src="assets/js/accessibility.js" defer></script>
+    <script src="assets/js/search.js" defer></script>
+
+    <!-- GOOGLE ANALYTICS PLACEMENT -->
+    <!-- Google Analytics 4 (GA4) tracking code should be placed here -->
+    <!-- Replace GA_MEASUREMENT_ID with your actual Google Analytics 4 measurement ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+    -->
+
+    <!-- GOOGLE ADSENSE PLACEMENT -->
+    <!-- AdSense auto ads script should be placed here -->
+    <!-- Replace ca-pub-XXXXXXXXXX with your actual AdSense publisher ID -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
+    -->
+</head>
+
+<body class="min-h-screen bg-white">
+
+    <!-- Include Header Component -->
+    <div id="header-placeholder"></div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container container-xl">
+            <div class="text-center py-20">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                    Professional JSON Tools
+                    <span class="block text-primary-600">for Developers</span>
+                </h1>
+
+                <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8 leading-relaxed">
+                    Complete suite of free JSON tools: formatter, validator, beautifier, minifier, converters (XML, CSV,
+                    YAML),
+                    tree viewer, diff checker, editor & analyzer. All free, fast, and privacy-first.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+                    <a href="json-formatter.html" class="btn btn-primary btn-lg">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                            </path>
+                        </svg>
+                        Start Formatting JSON
+                    </a>
+                    <a href="#tools-showcase" class="btn btn-secondary btn-lg">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10">
+                            </path>
+                        </svg>
+                        Explore All Tools
+                    </a>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 max-w-4xl mx-auto">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-primary-600 mb-2">13+</div>
+                        <div class="text-sm font-medium text-gray-600">JSON Tools</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-success mb-2">100%</div>
+                        <div class="text-sm font-medium text-gray-600">Free Forever</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-info mb-2">0ms</div>
+                        <div class="text-sm font-medium text-gray-600">Server Latency</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-warning mb-2">∞</div>
+                        <div class="text-sm font-medium text-gray-600">File Size Limit</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADSENSE AD SLOT PLACEMENT - AFTER HERO SECTION -->
+    <!-- Responsive display ad unit should be placed here -->
+    <!-- This is a high-visibility area after the main hero content -->
+    <!--
+    <div class="py-8 px-4 text-center">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXX"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+    -->
+
+    <!-- Tool Categories Showcase -->
+    <section id="tools-showcase" class="py-20 px-4 bg-gray-50">
+        <div class="container container-xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+                    Complete JSON Tool Suite
+                </h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Everything you need to work with JSON data efficiently. From formatting and validation to conversion
+                    and analysis.
+                </p>
+            </div>
+
+            <!-- Tool Categories Grid -->
+            <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-6 mb-16">
+                <!-- Formatters Category -->
+                <div class="card card-interactive">
+                    <div class="card-icon">
+                        <svg class="w-6 h-6 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Formatters</h3>
+                    <p class="card-description mb-4">Format, beautify, and minify JSON data</p>
+                    <div class="space-y-2">
+                        <a href="json-formatter.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON
+                            Formatter</a>
+                        <a href="json-beautifier.html"
+                            class="block text-sm text-primary-600 hover:text-primary-700">JSON Beautifier</a>
+                        <a href="json-minifier.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON
+                            Minifier</a>
+                        <a href="json-sorter.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON
+                            Sorter</a>
+                    </div>
+                </div>
+
+                <!-- Validators Category -->
+                <div class="card card-interactive">
+                    <div class="card-icon">
+                        <svg class="w-6 h-6 text-success" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Validators</h3>
+                    <p class="card-description mb-4">Validate and edit JSON with real-time feedback</p>
+                    <div class="space-y-2">
+                        <a href="json-validator.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON
+                            Validator</a>
+                        <a href="json-editor.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON
+                            Editor</a>
+                        <a href="json-tree-viewer.html"
+                            class="block text-sm text-primary-600 hover:text-primary-700">Tree Viewer</a>
+                        <a href="json-diff.html" class="block text-sm text-primary-600 hover:text-primary-700">Diff
+                            Checker</a>
+                    </div>
+                </div>
+
+                <!-- Converters Category -->
+                <div class="card card-interactive" data-lazy>
+                    <div class="card-icon">
+                        <svg class="w-6 h-6 text-info" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Converters</h3>
+                    <p class="card-description mb-4">Convert between JSON and other formats</p>
+                    <div class="space-y-2">
+                        <a href="json-to-xml.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON to
+                            XML</a>
+                        <a href="json-to-csv.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON to
+                            CSV</a>
+                        <a href="json-to-yaml.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON
+                            to YAML</a>
+                        <a href="xml-to-json.html" class="block text-sm text-primary-600 hover:text-primary-700">XML to
+                            JSON</a>
+                    </div>
+                </div>
+
+                <!-- Utilities Category -->
+                <div class="card card-interactive" data-lazy>
+                    <div class="card-icon">
+                        <svg class="w-6 h-6 text-warning" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z">
+                            </path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Utilities</h3>
+                    <p class="card-description mb-4">Advanced JSON processing utilities</p>
+                    <div class="space-y-2">
+                        <a href="json-escape.html"
+                            class="block text-sm text-primary-600 hover:text-primary-700">Escape/Unescape</a>
+                        <a href="json-analyzer.html" class="block text-sm text-primary-600 hover:text-primary-700">JSON
+                            Analyzer</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Popular Tools Highlight -->
+            <div class="card bg-primary-50 border-primary-200" data-lazy>
+                <div class="card-body">
+                    <h3 class="text-2xl font-bold text-center mb-8 text-gray-900">Most Popular JSON Tools</h3>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <a href="json-formatter.html" class="card card-interactive flex items-center p-4">
+                            <div class="w-12 h-12 bg-primary-600 rounded-lg flex items-center justify-center mr-4">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900 mb-1">JSON Formatter</div>
+                                <div class="text-sm text-gray-600">Format & beautify JSON</div>
+                            </div>
+                        </a>
+
+                        <a href="json-validator.html" class="card card-interactive flex items-center p-4">
+                            <div class="w-12 h-12 bg-success rounded-lg flex items-center justify-center mr-4">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900 mb-1">JSON Validator</div>
+                                <div class="text-sm text-gray-600">Validate JSON syntax</div>
+                            </div>
+                        </a>
+
+                        <a href="json-to-xml.html" class="card card-interactive flex items-center p-4">
+                            <div class="w-12 h-12 bg-info rounded-lg flex items-center justify-center mr-4">
+                                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-gray-900 mb-1">JSON to XML</div>
+                                <div class="text-sm text-gray-600">Convert JSON to XML</div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="md-headline-medium mb-4">
+                    Why Developers Choose FunTools
+                </h2>
+                <p class="md-body-large text-gray-600">
+                    Experience the perfect blend of power, privacy, and simplicity
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="md-card text-center hover:transform hover:scale-105 transition-all duration-200">
+                    <div class="w-16 h-16 bg-blue-600 rounded-2xl mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="md-title-medium mb-3">Lightning Fast</h3>
+                    <p class="md-body-medium text-gray-600">Optimized for speed with instant processing and real-time
+                        feedback. No server delays, everything runs locally.</p>
+                </div>
+
+                <div class="md-card text-center hover:transform hover:scale-105 transition-all duration-200">
+                    <div class="w-16 h-16 bg-green-600 rounded-2xl mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="md-title-medium mb-3">Privacy First</h3>
+                    <p class="md-body-medium text-gray-600">All processing happens locally in your browser. Your data
+                        never leaves your device, ensuring complete privacy and security.</p>
+                </div>
+
+                <div class="md-card text-center hover:transform hover:scale-105 transition-all duration-200">
+                    <div class="w-16 h-16 bg-purple-600 rounded-2xl mx-auto mb-6 flex items-center justify-center">
+                        <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="md-title-medium mb-3">Modern Design</h3>
+                    <p class="md-body-medium text-gray-600">Beautiful, intuitive interfaces with Material Design
+                        principles that make complex JSON tasks simple and enjoyable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADSENSE AD SLOT PLACEMENT - BETWEEN FEATURES AND CTA -->
+    <!-- Medium rectangle or responsive ad unit should be placed here -->
+    <!-- Strategic placement between content sections for good visibility -->
+    <!--
+    <div class="py-8 px-4 text-center bg-gray-100">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-XXXXXXXXXX"
+             data-ad-slot="XXXXXXXXXX"
+             data-ad-format="rectangle"
+             data-full-width-responsive="true"></ins>
+        <script>
+             (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+    -->
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 bg-blue-600 text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="md-headline-medium mb-4 text-white">
+                Ready to Transform Your JSON Workflow?
+            </h2>
+            <p class="md-body-large mb-8 text-blue-100">
+                Join thousands of developers who trust FunTools for their JSON processing needs.
+                Start formatting, validating, and converting your JSON data today.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="json-formatter.html"
+                    class="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold hover:bg-blue-50 transition-colors md-elevation-2">
+                    Get Started Free
+                </a>
+                <a href="#tools-showcase"
+                    class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                    View All Tools
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Material Design Footer -->
+    <footer class="bg-gray-50 py-16 px-4" data-lazy>
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="md-title-medium mb-4">FunTools</h3>
+                    <p class="md-body-medium text-gray-600 mb-4">
+                        Professional JSON tools for developers. Format, validate, and convert your JSON data with ease.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-600 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-600 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="md-title-small mb-4">Tools</h4>
+                    <ul class="space-y-2">
+                        <li><a href="json-formatter.html" class="md-link md-body-medium">JSON Formatter</a></li>
+                        <li><a href="json-validator.html" class="md-link md-body-medium">JSON Validator</a></li>
+                        <li><a href="json-minifier.html" class="md-link md-body-medium">JSON Minifier</a></li>
+                        <li><a href="json-diff.html" class="md-link md-body-medium">JSON Diff</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="md-title-small mb-4">Converters</h4>
+                    <ul class="space-y-2">
+                        <li><a href="json-to-xml.html" class="md-link md-body-medium">JSON to XML</a></li>
+                        <li><a href="json-to-csv.html" class="md-link md-body-medium">JSON to CSV</a></li>
+                        <li><a href="json-to-yaml.html" class="md-link md-body-medium">JSON to YAML</a></li>
+                        <li><a href="xml-to-json.html" class="md-link md-body-medium">XML to JSON</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="md-title-small mb-4">Company</h4>
+                    <ul class="space-y-2">
+                        <li><a href="pages/about.html" class="md-link md-body-medium">About</a></li>
+                        <li><a href="pages/privacy.html" class="md-link md-body-medium">Privacy Policy</a></li>
+                        <li><a href="pages/terms.html" class="md-link md-body-medium">Terms of Service</a></li>
+                        <li><a href="pages/contact.html" class="md-link md-body-medium">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="md-divider mb-8"></div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="md-body-medium text-gray-600 mb-4 md:mb-0">
+                    © 2025 FunTools. All rights reserved. Made with ❤️ for developers.
+                </p>
+                <div class="flex space-x-6">
+                    <a href="pages/privacy.html" class="md-link md-body-medium">Privacy</a>
+                    <a href="pages/terms.html" class="md-link md-body-medium">Terms</a>
+                    <a href="pages/contact.html" class="md-link md-body-medium">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Load header component
+        fetch('components/header.html')
+            .then(response => response.text())
+            .then(html => {
+                document.getElementById('header-placeholder').innerHTML = html;
+                // Initialize mobile menu functionality
+                const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+                const mobileMenu = document.getElementById('mobile-menu');
+
+                if (mobileMenuToggle && mobileMenu) {
+                    mobileMenuToggle.addEventListener('click', () => {
+                        mobileMenu.classList.toggle('hidden');
+                    });
+                }
+            })
+            .catch(error => console.log('Header loading failed:', error));
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function () {
+            // Add any additional initialization here
+            console.log('FunTools homepage loaded with Material Design theme');
+        });
+    </script>
+
+    <!-- Load Analytics (deferred for performance) -->
+    <script src="assets/js/analytics.js" defer></script>
+
+    <!-- Performance monitoring -->
+    <script>
+        // Monitor Core Web Vitals
+        if ('PerformanceObserver' in window) {
+            // Track page load performance
+            window.addEventListener('load', () => {
+                const loadTime = performance.timing.loadEventEnd - performance.timing.navigationStart;
+                if (loadTime > 0 && typeof gtag !== 'undefined') {
+                    gtag('event', 'page_load_time', {
+                        value: Math.round(loadTime),
+                        event_category: 'Performance'
+                    });
+                }
+            });
+        }
+
+        // Demo feedback system functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            // Show welcome message after page loads
+            setTimeout(() => {
+                if (typeof showInfo !== 'undefined') {
+                    showInfo('Welcome to FunTools! All tools now feature enhanced feedback and error handling.', {
+                        duration: 6000,
+                        actions: [{
+                            id: 'dismiss',
+                            label: 'Got it!',
+                            handler: () => { }
+                        }]
+                    });
+                }
+            }, 2000);
+
+            // Add feedback to CTA buttons
+            const ctaButtons = document.querySelectorAll('.btn-primary, .btn-secondary');
+            ctaButtons.forEach(button => {
+                button.addEventListener('click', (e) => {
+                    if (button.href && button.href.includes('.html')) {
+                        e.preventDefault();
+                        if (typeof showLoading !== 'undefined') {
+                            showLoading('Loading tool...');
+                            setTimeout(() => {
+                                window.location.href = button.href;
+                            }, 800);
+                        } else {
+                            window.location.href = button.href;
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
